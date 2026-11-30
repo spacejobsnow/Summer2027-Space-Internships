@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import os
 import urllib.request
+import urllib.error
 
 STORE = "https://v4jmgkewgmoxqrya.public.blob.vercel-storage.com/internship-pages"
 SITE = "https://spacejobs.now"
@@ -52,9 +53,17 @@ STATE_NAMES = {"AL": "alabama", "AZ": "arizona", "CA": "california", "CO": "colo
 
 
 def get(name):
+    # The index lists every facet, and one with too few jobs for a page of its own (page: false) has no file: a missing
+    # file is read as empty rather than failing the whole rebuild (it failed 28-30 Nov 2026 on the new country facets).
     req = urllib.request.Request(f"{STORE}/{name}.json", headers={"User-Agent": "spacejobsnow-github-list"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            print(f"no file for {name}: skipped")
+            return {}
+        raise
 
 
 def link(path):
@@ -178,7 +187,7 @@ def rows(jobs):
 
 def main():
     index = get("index")
-    names = [f"kind-{k['kind']}" for k in index["kinds"]] + [s["code"] for s in index["states"]] + [f"facet-{f['facet']}" for f in index.get("facets", [])]
+    names = [f"kind-{k['kind']}" for k in index["kinds"]] + [s["code"] for s in index["states"]] + [f"facet-{f['facet']}" for f in index.get("facets", []) if f.get("page", True)]
     jobs = {}
     for name in names:
         for j in get(name).get("jobs") or []:
