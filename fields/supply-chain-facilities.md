@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "23 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Ursa Major, Axiom Space, Virginia Space and more), updated daily."
+description: "20 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Varda Space Industries, Northwood Space, Virginia Space and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**23 open in the United States at 13 companies, most at Rocket Lab, Ursa Major, Axiom Space, Virginia Space, Varda Space Industries. Updated 27 Nov 2026.**
+**20 open in the United States at 11 companies, most at Rocket Lab, Varda Space Industries, Northwood Space, Virginia Space, Ursa Major. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,15 +16,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Impulse Space** | [Supply Chain Data Analytics Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-data-analytics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Nov 21 |
 | **Lockheed Martin** | [Production Supply Chain Management Intern](https://spacejobs.now/jobs/lockheed-martin/production-supply-chain-management-intern?utm_source=github&utm_medium=internship-list) | Courtland, AL | $24.37–$28.15/hr |  | Nov 19 |
 | **Astranis** | [Procurement Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/procurement-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Oct 29 |
-| **Amentum** | [SkillBridge Intern - NASA Front Door Support](https://spacejobs.now/jobs/amentum/skillbridge-intern-nasa-front-door-support?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Oct 29 |
 | **Ursa Major** | [2027 Summer Business Process & ERP Documentation Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-business-process-erp-documentation-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 22 |
 | **Varda Space Industries** | [Construction Management Internship – Spring 2027](https://spacejobs.now/jobs/varda/construction-management-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Oct 22 |
 | **Northwood Space** | [Supply Chain Operations Intern (2027 Summer Internship)](https://spacejobs.now/jobs/northwood-space/supply-chain-operations-intern-2027-summer-internship?utm_source=github&utm_medium=internship-list) | Torrance, CA | $32/hr |  | Oct 22 |
 | **Northwood Space** | [Supply Chain Data & Analytics Intern (2027 Summer Internship)](https://spacejobs.now/jobs/northwood-space/supply-chain-data-analytics-intern-2027-summer-internship?utm_source=github&utm_medium=internship-list) | Torrance, CA | $32/hr |  | Oct 22 |
 | **Ursa Major** | [2027 Summer Facilities & Capital Projects Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-facilities-capital-projects-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 19 |
 | **Rocket Lab** | [Supply Chain Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $22–$25/hr | Summer 2027, with-housing | Oct 16 |
-| **Axiom Space** | [Production & Logistics Intern (Summer 2027)](https://spacejobs.now/jobs/axiom-space/production-logistics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027 | Oct 15 |
-| **Axiom Space** | [Supply Chain Intern (Summer 2027)](https://spacejobs.now/jobs/axiom-space/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027 | Oct 15 |
 | **Rocket Lab** | [Supply Chain Intern](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | with-housing | Oct 5 |
 | **Virginia Space** | [Facilities Management Engineering Intern](https://spacejobs.now/jobs/virginia-space/facilities-management-engineering-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA |  |  | Sep 30 |
 | **Virginia Space** | [Logistics Support Intern](https://spacejobs.now/jobs/virginia-space/logistics-support-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "32 open space internships and co-ops in Virginia (Virginia Space, The Aerospace Corporation, Blue Origin, Rocket Lab and more), updated daily."
+description: "21 open space internships and co-ops in Virginia (Virginia Space, Rocket Lab, Muon Space, Iridium and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**32 open at 10 companies, most at Virginia Space, The Aerospace Corporation, Blue Origin, Rocket Lab, Muon Space. Updated 27 Nov 2026.**
+**21 open at 8 companies, most at Virginia Space, Rocket Lab, Muon Space, Iridium, Elveo Mobile. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -15,15 +15,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 |---|---|---|---|---|---|
 | **Scout Space** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/scout-space/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Reston, VA | $30/hr | Summer 2027 | Nov 19 |
 | **Lockheed Martin** | [Cyber Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Herndon, VA | $22.66–$31.67/hr | Summer 2027 | Nov 11 |
-| **The Aerospace Corporation** | [2027 Enterprise REsiliency Modeling and Simulation Graduate Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-enterprise-resiliency-modeling-and-simulation-graduate-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | graduate-students, with-housing | Nov 5 |
-| **The Aerospace Corporation** | [2027 Trajectory Optimization Graduate Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-trajectory-optimization-graduate-intern?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | graduate-students, with-housing | Nov 5 |
-| **The Aerospace Corporation** | [2027 Software Engineering Grad Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-software-engineering-grad-intern?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 1 more |  | with-housing | Nov 2 |
 | **Iridium** | [Iridium Software Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/iridium-software-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $31/hr | Summer 2027 | Oct 30 |
-| **The Aerospace Corporation** | [2027 Risk and Reliability Graduate Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-risk-and-reliability-graduate-intern?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 1 more |  | graduate-students, with-housing | Oct 30 |
-| **The Aerospace Corporation** | [2027 Sensor Modeling and Simulation Grad Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-sensor-modeling-and-simulation-grad-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | with-housing | Oct 14 |
-| **The Aerospace Corporation** | [2027 Sensor Modeling and Simulation Undergrad Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-sensor-modeling-and-simulation-undergrad-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | with-housing | Oct 14 |
-| **The Aerospace Corporation** | [2027 Space Systems Architect Graduate Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-space-systems-architect-graduate-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | graduate-students, with-housing | Oct 8 |
-| **The Aerospace Corporation** | [2027 Systems Integration and Test Engineer Graduate Intern](https://spacejobs.now/jobs/aerospace-corporation/2027-systems-integration-and-test-engineer-graduate-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | graduate-students | Oct 1 |
 | **Virginia Space** | [Facilities Management Engineering Intern](https://spacejobs.now/jobs/virginia-space/facilities-management-engineering-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA |  |  | Sep 30 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Virginia Space** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/virginia-space/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
@@ -42,6 +34,3 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Elveo Mobile** | [Engineering Internship](https://spacejobs.now/jobs/elveo-mobile/engineering-internship?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Sep 11 |
-| **Blue Origin** | [Summer 2027 Corporate Strategy Intern - Graduate](https://spacejobs.now/jobs/blue-origin/summer-2027-corporate-strategy-intern-graduate?utm_source=github&utm_medium=internship-list) | Arlington, VA | $34–$50/hr | Summer 2027, graduate-students, with-housing | Sep 1 |
-| **Blue Origin** | [2026 Intern Conversion - Fluid Systems Engineer I](https://spacejobs.now/jobs/blue-origin/2026-intern-conversion-fluid-systems-engineer-i?utm_source=github&utm_medium=internship-list) | Seattle, WA and 8 more | $81,313–$113,838/yr |  | Aug 12 |
-| **Blue Origin** | [2026 Intern Conversion - Guidance, Navigation & Control Engineer I](https://spacejobs.now/jobs/blue-origin/2026-intern-conversion-guidance-navigation-control-engineer-i?utm_source=github&utm_medium=internship-list) | Seattle, WA and 8 more | $87,816–$122,942/yr |  | Aug 11 |

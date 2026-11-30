@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Florida (2027)"
-description: "13 open space internships and co-ops in Florida (Blue Origin, CesiumAstro, Lockheed Martin, Stoke Space and more), updated daily."
+description: "7 open space internships and co-ops in Florida (CesiumAstro, Lockheed Martin, Stoke Space and more), updated daily."
 ---
 
 # Space and aerospace internships in Florida (2027)
 
-**13 open at 4 companies, most at Blue Origin, CesiumAstro, Lockheed Martin, Stoke Space. Updated 27 Nov 2026.**
+**7 open at 3 companies, most at CesiumAstro, Lockheed Martin, Stoke Space. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/florida?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -19,10 +19,4 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **CesiumAstro** | [Summer 2027 - Embedded Software Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-embedded-software-engineering-internship?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 2 more |  | Summer 2027 | Nov 9 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, FPGA](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-fpga?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Nov 9 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, Hardware](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-hardware?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 1 more |  | Summer 2027 | Nov 9 |
-| **Lockheed Martin** | [Mechanical Test Engineer-INTERN](https://spacejobs.now/jobs/lockheed-martin/mechanical-test-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Nov 3 |
-| **Blue Origin** | [Summer 2027 Non-Destructive Test Inspector – Internship](https://spacejobs.now/jobs/blue-origin/summer-2027-non-destructive-test-inspector-internship?utm_source=github&utm_medium=internship-list) | Space Coast, FL | $22/hr | Summer 2027, with-housing | Oct 30 |
-| **Blue Origin** | [Summer 2027 Marine Mechanical & Test Engineering Internship - Undergraduate](https://spacejobs.now/jobs/blue-origin/summer-2027-marine-mechanical-test-engineering-internship-undergraduate?utm_source=github&utm_medium=internship-list) | Space Coast, FL | $32/hr | Summer 2027, freshmen-and-sophomores, with-housing | Oct 14 |
-| **Blue Origin** | [Summer 2027 Manufacturing Engineering Internship - Undergraduate](https://spacejobs.now/jobs/blue-origin/summer-2027-manufacturing-engineering-internship-undergraduate?utm_source=github&utm_medium=internship-list) | Space Coast, FL | $32/hr | Summer 2027, freshmen-and-sophomores, with-housing | Oct 13 |
 | **Stoke Space** | [Summer 2027 Internship - Engineering](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Cape Canaveral, Florida and 2 more | $28.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |
-| **Blue Origin** | [2026 Intern Conversion - Fluid Systems Engineer I](https://spacejobs.now/jobs/blue-origin/2026-intern-conversion-fluid-systems-engineer-i?utm_source=github&utm_medium=internship-list) | Seattle, WA and 8 more | $81,313–$113,838/yr |  | Aug 12 |
-| **Blue Origin** | [2026 Intern Conversion - Guidance, Navigation & Control Engineer I](https://spacejobs.now/jobs/blue-origin/2026-intern-conversion-guidance-navigation-control-engineer-i?utm_source=github&utm_medium=internship-list) | Seattle, WA and 8 more | $87,816–$122,942/yr |  | Aug 11 |
