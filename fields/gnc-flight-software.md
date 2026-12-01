@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "32 open flight software and gnc internships and co-ops at space companies in the US (Varda Space Industries, Astranis, CesiumAstro, Apex and more), updated daily."
+description: "32 open flight software and gnc internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Apex, CesiumAstro and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**32 open in the United States at 16 companies, most at Varda Space Industries, Astranis, CesiumAstro, Apex, Intuitive Machines. Updated 30 Nov 2026.**
+**32 open in the United States at 16 companies, most at Varda Space Industries, Astranis, Apex, CesiumAstro, Inversion Space. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

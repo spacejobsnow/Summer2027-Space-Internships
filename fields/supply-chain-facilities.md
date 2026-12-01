@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "20 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Varda Space Industries, Northwood Space, Virginia Space and more), updated daily."
+description: "20 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Northwood Space, Varda Space Industries, Ursa Major and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**20 open in the United States at 11 companies, most at Rocket Lab, Varda Space Industries, Northwood Space, Virginia Space, Ursa Major. Updated 30 Nov 2026.**
+**20 open in the United States at 11 companies, most at Rocket Lab, Northwood Space, Varda Space Industries, Ursa Major, Virginia Space. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

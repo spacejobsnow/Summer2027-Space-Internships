@@ -1,11 +1,11 @@
 ---
 title: "Propulsion internships at space companies (2027)"
-description: "12 open propulsion internships and co-ops at space companies in the US (Rocket Lab, Ursa Major, Impulse Space, Intuitive Machines and more), updated daily."
+description: "11 open propulsion internships and co-ops at space companies in the US (Rocket Lab, Ursa Major, Intuitive Machines, Impulse Space and more), updated daily."
 ---
 
 # Propulsion internships at space companies (2027)
 
-**12 open in the United States at 6 companies, most at Rocket Lab, Ursa Major, Impulse Space, Intuitive Machines, Agile Space Industries. Updated 30 Nov 2026.**
+**11 open in the United States at 5 companies, most at Rocket Lab, Ursa Major, Intuitive Machines, Impulse Space, Varda Space Industries. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/propulsion?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Agile Space Industries** | [Summer Intern 2027 / Propulsion Design Engineer](https://spacejobs.now/jobs/agile-space-industries/summer-intern-2027-propulsion-design-engineer?utm_source=github&utm_medium=internship-list) | Durango, CO | $21–$25/hr | with-housing | Nov 21 |
 | **Ursa Major** | [2027 Summer Ballistics Analyst Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-ballistics-analyst-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Nov 13 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Impulse Space** | [Propulsion Test Engineering Intern (Mojave - Summer 2027)](https://spacejobs.now/jobs/impulse-space/propulsion-test-engineering-intern-mojave-summer-2027?utm_source=github&utm_medium=internship-list) | Mojave, California | $30/hr | Summer 2027 | Oct 30 |

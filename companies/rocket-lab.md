@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab internships 2027: open roles, pay and how to apply"
-description: "36 open Rocket Lab internships and co-ops (32 in the US) (Business and programs; Propulsion; Supply chain and facilities), updated daily."
+description: "35 open Rocket Lab internships and co-ops (31 in the US) (Business and programs; Propulsion; Supply chain and facilities), updated daily."
 ---
 
 # Rocket Lab internships (2027)
 
-**36 open, 32 of them in the United States. Updated 30 Nov 2026.**
+**35 open, 31 of them in the United States. Updated 1 Dec 2026.**
 
 How Rocket Lab's internship program works, who may apply and when: [Rocket Lab internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -41,7 +41,6 @@ How Rocket Lab's internship program works, who may apply and when: [Rocket Lab i
 | **Rocket Lab** | [Indirect Procurement Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/indirect-procurement-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Sep 11 |
 | **Rocket Lab** | [People & Culture Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/people-culture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Sep 11 |
 | **Rocket Lab** | [Turbomachinery Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/turbomachinery-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
-| **Rocket Lab** | [HITL Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/hitl-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Fluid Systems Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/fluid-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Fluid Component Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/fluid-component-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Flight Software Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Littleton, CO | $27.00/hr | Summer 2027, with-housing | Sep 9 |

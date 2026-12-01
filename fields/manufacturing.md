@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "25 open manufacturing internships and co-ops at space companies in the US (Astranis, Rocket Lab, Rendezvous Robotics, Agile Space Industries and more), updated daily."
+description: "24 open manufacturing internships and co-ops at space companies in the US (Astranis, Rocket Lab, Firefly Aerospace, Varda Space Industries and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**25 open in the United States at 17 companies, most at Astranis, Rocket Lab, Rendezvous Robotics, Agile Space Industries, Firefly Aerospace. Updated 30 Nov 2026.**
+**24 open in the United States at 17 companies, most at Astranis, Rocket Lab, Firefly Aerospace, Varda Space Industries, Rendezvous Robotics. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,9 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Space Dynamics Laboratory** | [Quantum-Optical Technician Intern](https://spacejobs.now/jobs/space-dynamics-laboratory/quantum-optical-technician-intern?utm_source=github&utm_medium=internship-list) | North Logan, UT |  |  | Nov 30 |
 | **Astrolab** | [Production Engineering Intern](https://spacejobs.now/jobs/astrolab/production-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $30/hr |  | Nov 26 |
-| **Agile Space Industries** | [Summer Intern 2027 / Manufacturing Engineer](https://spacejobs.now/jobs/agile-space-industries/summer-intern-2027-manufacturing-engineer?utm_source=github&utm_medium=internship-list) | Durango, CO |  | with-housing | Nov 21 |
-| **Agile Space Industries** | [Summer Intern 2027 / Additive Engineer](https://spacejobs.now/jobs/agile-space-industries/summer-intern-2027-additive-engineer?utm_source=github&utm_medium=internship-list) | Durango, CO |  | with-housing | Nov 21 |
 | **Lockheed Martin** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Courtland, AL | $20.14–$28.15/hr | freshmen-and-sophomores | Nov 16 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $25.96–$67.07/hr | with-housing | Nov 6 |

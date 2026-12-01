@@ -1,11 +1,11 @@
 ---
 title: "Varda Space Industries internships 2027: open roles, pay and how to apply"
-description: "25 open Varda Space Industries internships and co-ops in the US (Mechanical, structures and thermal; Flight software and GNC; Science, imaging and Earth data), updated daily."
+description: "24 open Varda Space Industries internships and co-ops in the US (Mechanical, structures and thermal; Flight software and GNC; Science, imaging and Earth data), updated daily."
 ---
 
 # Varda Space Industries internships (2027)
 
-**25 open in the United States. Updated 30 Nov 2026.**
+**24 open in the United States. Updated 1 Dec 2026.**
 
 How Varda Space Industries's internship program works, who may apply and when: [Varda Space Industries internships on SpaceJobs.Now](https://spacejobs.now/employers/varda/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -36,5 +36,4 @@ How Varda Space Industries's internship program works, who may apply and when: [
 | **Varda Space Industries** | [Guidance, Navigation & Controls (GNC) Internship - Spring 2027](https://spacejobs.now/jobs/varda/guidance-navigation-controls-gnc-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Biologics Formulation Research Internship - Spring 2027](https://spacejobs.now/jobs/varda/biologics-formulation-research-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Flight Software Internship - Spring 2027](https://spacejobs.now/jobs/varda/flight-software-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $37.00/hr | Spring 2027, with-housing | Aug 7 |
-| **Varda Space Industries** | [Environmental Health & Safety (EHS) Internship - Spring 2027](https://spacejobs.now/jobs/varda/environmental-health-safety-ehs-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Environmental Health & Safety (EHS) Internship – Summer 2027](https://spacejobs.now/jobs/varda/environmental-health-safety-ehs-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California |  | Summer 2027 | Nov 13 |

@@ -37,10 +37,9 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-fac
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/muon-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ohb
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/cesiumastro
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spacex
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/impulse-space
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spacex
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/virginia-space
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/agile-space-industries
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/firefly-aerospace
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/apex
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/lunar-outpost

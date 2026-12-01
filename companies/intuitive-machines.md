@@ -1,11 +1,11 @@
 ---
 title: "Intuitive Machines internships 2027: open roles, pay and how to apply"
-description: "22 open Intuitive Machines internships and co-ops in the US (Mechanical, structures and thermal; Launch and mission operations; Systems, integration and test), updated daily."
+description: "21 open Intuitive Machines internships and co-ops in the US (Mechanical, structures and thermal; Systems, integration and test; Launch and mission operations), updated daily."
 ---
 
 # Intuitive Machines internships (2027)
 
-**22 open in the United States. Updated 30 Nov 2026.**
+**21 open in the United States. Updated 1 Dec 2026.**
 
 How Intuitive Machines's internship program works, who may apply and when: [Intuitive Machines internships on SpaceJobs.Now](https://spacejobs.now/employers/intuitive-machines/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -34,4 +34,3 @@ How Intuitive Machines's internship program works, who may apply and when: [Intu
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Nov 12 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
-| **Intuitive Machines** | [Intern](https://spacejobs.now/jobs/intuitive-machines/intern?utm_source=github&utm_medium=internship-list) | Greenbelt, MD | $16–$19.50/hr |  | Nov 3 |
