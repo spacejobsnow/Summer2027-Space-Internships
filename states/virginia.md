@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "21 open space internships and co-ops in Virginia (Virginia Space, Rocket Lab, Muon Space, Elveo Mobile and more), updated daily."
+description: "20 open space internships and co-ops in Virginia (Virginia Space, Rocket Lab, Muon Space, Elveo Mobile and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**21 open at 8 companies, most at Virginia Space, Rocket Lab, Muon Space, Elveo Mobile, HawkEye 360. Updated 1 Dec 2026.**
+**20 open at 8 companies, most at Virginia Space, Rocket Lab, Muon Space, Elveo Mobile, Lockheed Martin. Updated 2 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -29,7 +29,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Virginia Space** | [Financial Analyst Intern](https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Muon Space** | [Mission Architecture Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/mission-architecture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 30 |
 | **Muon Space** | [International Business Development Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/international-business-development-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 28 |
-| **Rocket Lab** | [Test Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/test-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $25.00/hr | Spring 2027, with-housing | Sep 24 |
 | **HawkEye 360** | [Space Team Intern](https://spacejobs.now/jobs/hawkeye-360/space-team-intern?utm_source=github&utm_medium=internship-list) | Herndon, VA | $25/hr |  | Sep 21 |
 | **Rocket Lab** | [Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |

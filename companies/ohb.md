@@ -1,11 +1,11 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "14 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Software and IT; Supply chain and facilities), updated daily."
+description: "15 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Business and programs; Software and IT), updated daily."
 ---
 
 # OHB internships (2027)
 
-**14 open. Updated 1 Dec 2026.**
+**15 open. Updated 2 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,13 +13,14 @@ How OHB's internship program works, who may apply and when: [OHB internships on 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **OHB** | [Intern in Digitalization (m/f/d) - copy](https://spacejobs.now/jobs/ohb/intern-in-digitalization-m-f-d-copy?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Dec 1 |
+| **OHB** | [Intern Industrialization (m/f/d) - copy](https://spacejobs.now/jobs/ohb/intern-industrialization-m-f-d-copy?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Dec 1 |
 | **OHB** | [Intern Mechanisms and Robotics – Exploration Mechanisms (m/f/d) (m/f/d)](https://spacejobs.now/jobs/ohb/intern-mechanisms-and-robotics-exploration-mechanisms-m-f-d-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Nov 26 |
 | **OHB** | [Internship (m/f/d) Construction & BMK](https://spacejobs.now/jobs/ohb/internship-m-f-d-construction-bmk?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 23 |
 | **OHB** | [Pupil internship Technology Workshop Augsburg - 12.07.2027 - 16.07.2027](https://spacejobs.now/jobs/ohb/pupil-internship-technology-workshop-augsburg-12-07-2027-16-07-2027?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 19 |
 | **OHB** | [Pupil internship Technology Workshop Augsburg - 18.05.2027 - 21.05.2027](https://spacejobs.now/jobs/ohb/pupil-internship-technology-workshop-augsburg-18-05-2027-21-05-2027?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 19 |
 | **OHB** | [Pupil internship Technology Workshop Augsburg - 19.07.2027 - 23.07.2027](https://spacejobs.now/jobs/ohb/pupil-internship-technology-workshop-augsburg-19-07-2027-23-07-2027?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 19 |
 | **OHB** | [Pupil internship Technology Workshop Augsburg 22.03.2027 - 25.03.2027](https://spacejobs.now/jobs/ohb/pupil-internship-technology-workshop-augsburg-22-03-2027-25-03-2027?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 19 |
-| **OHB** | [Systems Engineer Intern - Image Simulation & Processing (m/f/d)](https://spacejobs.now/jobs/ohb/systems-engineer-intern-image-simulation-processing-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Oct 6 |
 | **OHB** | [Intern unsolicited (m/f/d)](https://spacejobs.now/jobs/ohb/intern-unsolicited-m-f-d?utm_source=github&utm_medium=internship-list) | Mainz, Germany and 1 more |  | in-germany | Aug 20 |
 | **OHB** | [Students (working students, internships, thesis) unsolicited (m/f/d)](https://spacejobs.now/jobs/ohb/students-working-students-internships-thesis-unsolicited-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Jul 13 |
 | **OHB** | [Intern (m/f/d) Analysis & calculation of fibre composite structures](https://spacejobs.now/jobs/ohb/intern-m-f-d-analysis-calculation-of-fibre-composite-structures?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Feb 4 |

@@ -29,13 +29,13 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/thales-ale
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/cnes
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/astranis
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-lab
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/dlr
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/lockheed-martin
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/varda
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/dlr
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/intuitive-machines
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-factory-augsburg
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/muon-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ohb
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/muon-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/cesiumastro
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/impulse-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spacex
@@ -48,8 +48,8 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/scout-spac
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ursa-major
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/inversion-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/voyager
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/jpl
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rendezvous-robotics
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/eutelsat
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/jpl
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spaceium
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rendezvous-robotics
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/reflect-orbital

@@ -1,11 +1,11 @@
 ---
 title: "Rendezvous Robotics internships 2027: open roles, pay and how to apply"
-description: "6 open Rendezvous Robotics internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Manufacturing), updated daily."
+description: "5 open Rendezvous Robotics internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Manufacturing), updated daily."
 ---
 
 # Rendezvous Robotics internships (2027)
 
-**6 open in the United States. Updated 1 Dec 2026.**
+**5 open in the United States. Updated 2 Dec 2026.**
 
 How Rendezvous Robotics's internship program works, who may apply and when: [Rendezvous Robotics internships on SpaceJobs.Now](https://spacejobs.now/employers/rendezvous-robotics/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -17,5 +17,4 @@ How Rendezvous Robotics's internship program works, who may apply and when: [Ren
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **Rendezvous Robotics** | [GNC Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **Rendezvous Robotics** | [GNC Intern (Spring 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Spring 2027 | Jul 27 |
-| **Rendezvous Robotics** | [Manufacturing and Test Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/rendezvous-robotics/manufacturing-and-test-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Spring 2027 | Jul 27 |
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/rendezvous-robotics/mechanical-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Spring 2027 | Jul 22 |
