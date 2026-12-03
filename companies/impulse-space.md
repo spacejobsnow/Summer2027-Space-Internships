@@ -1,11 +1,11 @@
 ---
 title: "Impulse Space internships 2027: open roles, pay and how to apply"
-description: "12 open Impulse Space internships and co-ops in the US (Software and IT; Avionics and electrical; Systems, integration and test), updated daily."
+description: "12 open Impulse Space internships and co-ops in the US (Software and IT; Systems, integration and test; Avionics and electrical), updated daily."
 ---
 
 # Impulse Space internships (2027)
 
-**12 open in the United States. Updated 2 Dec 2026.**
+**12 open in the United States. Updated 3 Dec 2026.**
 
 How Impulse Space's internship program works, who may apply and when: [Impulse Space internships on SpaceJobs.Now](https://spacejobs.now/employers/impulse-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,7 @@ How Impulse Space's internship program works, who may apply and when: [Impulse S
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Impulse Space** | [Supply Chain Data Analytics Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-data-analytics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Nov 21 |
-| **Impulse Space** | [Digital Design (FPGA/ASIC) Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-design-fpga-asic-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $34/hr | Summer 2027 | Nov 17 |
+| **Impulse Space** | [Digital Design (FPGA/ASIC) Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-design-fpga-asic-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Nov 17 |
 | **Impulse Space** | [Digital Signal Processing Graduate Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-signal-processing-graduate-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $34/hr | Summer 2027, graduate-students | Nov 17 |
 | **Impulse Space** | [Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/assembly-integration-and-test-ai-t-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |

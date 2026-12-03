@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "40 open software and it internships and co-ops at space companies in the US (Lockheed Martin, Astranis, Impulse Space, Varda Space Industries and more), updated daily."
+description: "38 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Impulse Space, Astranis, Apex and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**40 open in the United States at 25 companies, most at Lockheed Martin, Astranis, Impulse Space, Varda Space Industries, The Exploration Company. Updated 2 Dec 2026.**
+**38 open in the United States at 24 companies, most at Varda Space Industries, Impulse Space, Astranis, Apex, Muon Space. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,16 +13,15 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
 | **Xona Space Systems** | [Software Engineering (Engineering Productivity) Intern](https://spacejobs.now/jobs/xona-space/software-engineering-engineering-productivity-intern?utm_source=github&utm_medium=internship-list) | Burlingame, California | $40–$45/hr |  | Nov 25 |
+| **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Software Engineer, Test Automation Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineer-test-automation-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |
-| **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO and 1 more | $22.66–$34.84/hr | Summer 2027 | Nov 17 |
+| **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO | $30.16–$34.84/hr | Summer 2027 | Nov 17 |
 | **Intuitive Machines** | [Simulation and Modeling Software Intern](https://spacejobs.now/jobs/intuitive-machines/simulation-and-modeling-software-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Muon Space** | [Software Engineering Intern-Information Systems (Summer 2027)](https://spacejobs.now/jobs/muon-space/software-engineering-intern-information-systems-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr | Summer 2027 | Nov 12 |
-| **Lockheed Martin** | [Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr | Summer 2027 | Nov 12 |
-| **Lockheed Martin** | [Software Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $30.16–$34.84/hr |  | Nov 12 |
 | **Ursa Major** | [2027 Summer IT Operations & Asset Management Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-it-operations-asset-management-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Nov 12 |
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Nov 12 |
-| **Lockheed Martin** | [Cyber Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Herndon, VA | $22.66–$31.67/hr | Summer 2027 | Nov 11 |
 | **Barrios Technology** | [Data and Computer Eng/Sci Intern - Summer 2027](https://spacejobs.now/jobs/barrios-technology/data-and-computer-eng-sci-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
 | **Varda Space Industries** | [Site Reliability Internship - Summer 2027](https://spacejobs.now/jobs/varda/site-reliability-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Nov 6 |
 | **Apex** | [Ground Software Engineering Internship (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/ground-software-engineering-internship-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
@@ -33,7 +32,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **United Launch Alliance** | [Information Technology Internship Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/information-technology-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Centennial, CO | $23.10–$37.95/hr | Summer 2027, freshmen-and-sophomores | Oct 30 |
 | **Firefly Aerospace** | [Internship - Software Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Spring 2027 | Oct 20 |
 | **Reflect Orbital** | [IT Support Specialist Intern](https://spacejobs.now/jobs/reflect-orbital/it-support-specialist-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Oct 19 |
-| **Inversion Space** | [AI & Internal Tools Software Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/ai-internal-tools-software-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 19 |
 | **Varda Space Industries** | [Cybersecurity Internship - Summer 2027](https://spacejobs.now/jobs/varda/cybersecurity-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Virginia Space** | [IT Intern](https://spacejobs.now/jobs/virginia-space/it-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Voyager Technologies** | [2027 Software Engineering Intern](https://spacejobs.now/jobs/voyager/2027-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |

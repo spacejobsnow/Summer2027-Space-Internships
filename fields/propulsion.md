@@ -1,11 +1,11 @@
 ---
 title: "Propulsion internships at space companies (2027)"
-description: "10 open propulsion internships and co-ops at space companies in the US (Rocket Lab, Ursa Major, Varda Space Industries, Intuitive Machines and more), updated daily."
+description: "10 open propulsion internships and co-ops at space companies in the US (Rocket Lab, Ursa Major, Intuitive Machines, Varda Space Industries and more), updated daily."
 ---
 
 # Propulsion internships at space companies (2027)
 
-**10 open in the United States at 4 companies, most at Rocket Lab, Ursa Major, Varda Space Industries, Intuitive Machines. Updated 2 Dec 2026.**
+**10 open in the United States at 4 companies, most at Rocket Lab, Ursa Major, Intuitive Machines, Varda Space Industries. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/propulsion?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

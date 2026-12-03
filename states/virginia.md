@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "20 open space internships and co-ops in Virginia (Virginia Space, Rocket Lab, Muon Space, Elveo Mobile and more), updated daily."
+description: "19 open space internships and co-ops in Virginia (Virginia Space, Rocket Lab, Muon Space, Elveo Mobile and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**20 open at 8 companies, most at Virginia Space, Rocket Lab, Muon Space, Elveo Mobile, Lockheed Martin. Updated 2 Dec 2026.**
+**19 open at 7 companies, most at Virginia Space, Rocket Lab, Muon Space, Elveo Mobile, Iridium. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Scout Space** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/scout-space/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Reston, VA | $30/hr | Summer 2027 | Nov 19 |
-| **Lockheed Martin** | [Cyber Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Herndon, VA | $22.66–$31.67/hr | Summer 2027 | Nov 11 |
 | **Iridium** | [Iridium Software Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/iridium-software-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $31/hr | Summer 2027 | Oct 30 |
 | **Virginia Space** | [Facilities Management Engineering Intern](https://spacejobs.now/jobs/virginia-space/facilities-management-engineering-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA |  |  | Sep 30 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |

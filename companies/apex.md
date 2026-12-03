@@ -1,11 +1,11 @@
 ---
 title: "Apex internships 2027: open roles, pay and how to apply"
-description: "9 open Apex internships and co-ops in the US (Systems, integration and test; Flight software and GNC; Software and IT), updated daily."
+description: "9 open Apex internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Apex internships (2027)
 
-**9 open in the United States. Updated 2 Dec 2026.**
+**9 open in the United States. Updated 3 Dec 2026.**
 
 How Apex's internship program works, who may apply and when: [Apex internships on SpaceJobs.Now](https://spacejobs.now/employers/apex/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

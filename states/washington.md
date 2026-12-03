@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Washington (2027)"
-description: "7 open space internships and co-ops in Washington (Stoke Space, Cowboy Space, Starfish Space, Constellation Space and more), updated daily."
+description: "7 open space internships and co-ops in Washington (Stoke Space, Gravitics, Constellation Space, Cowboy Space and more), updated daily."
 ---
 
 # Space and aerospace internships in Washington (2027)
 
-**7 open at 5 companies, most at Stoke Space, Cowboy Space, Starfish Space, Constellation Space, Gravitics. Updated 2 Dec 2026.**
+**7 open at 5 companies, most at Stoke Space, Gravitics, Constellation Space, Cowboy Space, Starfish Space. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/washington?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
