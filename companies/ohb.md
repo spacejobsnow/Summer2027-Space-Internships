@@ -5,7 +5,7 @@ description: "17 open OHB internships and co-ops outside the US (Mechanical, str
 
 # OHB internships (2027)
 
-**17 open. Updated 3 Dec 2026.**
+**17 open. Updated 4 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

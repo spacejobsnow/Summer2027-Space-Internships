@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "38 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Impulse Space, Astranis, Apex and more), updated daily."
+description: "36 open software and it internships and co-ops at space companies in the US (Impulse Space, Astranis, Varda Space Industries, Intuitive Machines and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**38 open in the United States at 24 companies, most at Varda Space Industries, Impulse Space, Astranis, Apex, Muon Space. Updated 3 Dec 2026.**
+**36 open in the United States at 23 companies, most at Impulse Space, Astranis, Varda Space Industries, Intuitive Machines, The Exploration Company. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -17,7 +17,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Xona Space Systems** | [Software Engineering (Engineering Productivity) Intern](https://spacejobs.now/jobs/xona-space/software-engineering-engineering-productivity-intern?utm_source=github&utm_medium=internship-list) | Burlingame, California | $40–$45/hr |  | Nov 25 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Software Engineer, Test Automation Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineer-test-automation-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |
-| **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO | $30.16–$34.84/hr | Summer 2027 | Nov 17 |
 | **Intuitive Machines** | [Simulation and Modeling Software Intern](https://spacejobs.now/jobs/intuitive-machines/simulation-and-modeling-software-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Muon Space** | [Software Engineering Intern-Information Systems (Summer 2027)](https://spacejobs.now/jobs/muon-space/software-engineering-intern-information-systems-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr | Summer 2027 | Nov 12 |
 | **Ursa Major** | [2027 Summer IT Operations & Asset Management Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-it-operations-asset-management-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Nov 12 |
@@ -46,7 +45,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Summer 2027 | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Spring 2027 | Sep 3 |
 | **Stoke Space** | [Summer 2027 Internship - Software](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | Kent, Washington | $28.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |
-| **CesiumAstro** | [Summer 2027 - Software Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-software-engineering-internship?utm_source=github&utm_medium=internship-list) | Austin, TX |  | Summer 2027 | Aug 27 |
 | **Varda Space Industries** | [Site Reliability Internship - Spring 2027](https://spacejobs.now/jobs/varda/site-reliability-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **SpaceX** | [Summer 2027 Software Engineering Internship/Co-op](https://spacejobs.now/jobs/spacex/summer-2027-software-engineering-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $30.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Aug 3 |
 | **SpaceX** | [Spring 2027 Software Engineering Internship/Co-op](https://spacejobs.now/jobs/spacex/spring-2027-software-engineering-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $30.00/hr | Spring 2027, freshmen-and-sophomores, with-housing | Aug 3 |

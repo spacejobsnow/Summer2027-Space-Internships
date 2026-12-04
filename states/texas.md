@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Texas (2027)"
-description: "38 open space internships and co-ops in Texas (Intuitive Machines, Firefly Aerospace, CesiumAstro, The Exploration Company and more), updated daily."
+description: "36 open space internships and co-ops in Texas (Intuitive Machines, Firefly Aerospace, CesiumAstro, Barrios Technology and more), updated daily."
 ---
 
 # Space and aerospace internships in Texas (2027)
 
-**38 open at 7 companies, most at Intuitive Machines, Firefly Aerospace, CesiumAstro, The Exploration Company, Barrios Technology. Updated 3 Dec 2026.**
+**36 open at 7 companies, most at Intuitive Machines, Firefly Aerospace, CesiumAstro, Barrios Technology, The Exploration Company. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/texas?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -33,9 +33,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Venus Aerospace** | [Summer 2027 Internship](https://spacejobs.now/jobs/venus-aerospace/summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, TX | $26/hr to $30/hr | Summer 2027 | Nov 9 |
-| **CesiumAstro** | [Summer 2027 - Embedded Software Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-embedded-software-engineering-internship?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 2 more |  | Summer 2027 | Nov 9 |
-| **Barrios Technology** | [Engineering Intern - Summer 2027](https://spacejobs.now/jobs/barrios-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
 | **Barrios Technology** | [Data and Computer Eng/Sci Intern - Summer 2027](https://spacejobs.now/jobs/barrios-technology/data-and-computer-eng-sci-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
+| **Barrios Technology** | [Engineering Intern - Summer 2027](https://spacejobs.now/jobs/barrios-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-spring-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Spring 2027 | Oct 23 |
 | **Firefly Aerospace** | [Internship - Mechanical Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mechanical-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Spring 2027 | Oct 23 |
 | **Firefly Aerospace** | [Internship - Software Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Spring 2027 | Oct 20 |
@@ -50,4 +49,3 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=internship-list) | Arlington, TX |  |  | Sep 11 |
 | **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Spring 2027 | Sep 3 |
-| **CesiumAstro** | [Summer 2027 - Software Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-software-engineering-internship?utm_source=github&utm_medium=internship-list) | Austin, TX |  | Summer 2027 | Aug 27 |

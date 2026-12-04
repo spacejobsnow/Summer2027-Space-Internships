@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Washington (2027)"
-description: "7 open space internships and co-ops in Washington (Stoke Space, Gravitics, Constellation Space, Cowboy Space and more), updated daily."
+description: "11 open space internships and co-ops in Washington (Starfish Space, Stoke Space, Gravitics, Constellation Space and more), updated daily."
 ---
 
 # Space and aerospace internships in Washington (2027)
 
-**7 open at 5 companies, most at Stoke Space, Gravitics, Constellation Space, Cowboy Space, Starfish Space. Updated 3 Dec 2026.**
+**11 open at 5 companies, most at Starfish Space, Stoke Space, Gravitics, Constellation Space, Cowboy Space. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/washington?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Starfish Space** | [Guidance, Navigation and Control (GNC) Engineering Intern](https://spacejobs.now/jobs/starfish-space/guidance-navigation-and-control-gnc-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk |  | Dec 3 |
+| **Starfish Space** | [Satellite Systems Engineering Intern](https://spacejobs.now/jobs/starfish-space/satellite-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk | freshmen-and-sophomores | Dec 3 |
+| **Starfish Space** | [Mechanical Engineering Intern](https://spacejobs.now/jobs/starfish-space/mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk | freshmen-and-sophomores | Dec 3 |
+| **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk | freshmen-and-sophomores | Dec 3 |
 | **Cowboy Space** | [Internship 2027](https://spacejobs.now/jobs/cowboy-space/internship-2027?utm_source=github&utm_medium=internship-list) | Kent, Washington | $1,800/wk |  | Sep 16 |
 | **Gravitics** | [Mechanical Engineering Intern (2027)](https://spacejobs.now/jobs/gravitics/mechanical-engineering-intern-2027?utm_source=github&utm_medium=internship-list) | Seattle, WA | $28–$35/hr | with-housing | Sep 4 |
 | **Stoke Space** | [Summer 2027 Internship - Operations](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-operations?utm_source=github&utm_medium=internship-list) | Kent, Washington | $28.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |

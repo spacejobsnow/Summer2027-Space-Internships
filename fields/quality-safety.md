@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance internships at space companies (2027)"
-description: "7 open quality and mission assurance internships and co-ops at space companies in the US (Astranis, Virginia Space, Rocket Lab, Varda Space Industries and more), updated daily."
+description: "6 open quality and mission assurance internships and co-ops at space companies in the US (Astranis, Scout Space, Virginia Space, Varda Space Industries and more), updated daily."
 ---
 
 # Quality and mission assurance internships at space companies (2027)
 
-**7 open in the United States at 5 companies, most at Astranis, Virginia Space, Rocket Lab, Varda Space Industries, Scout Space. Updated 3 Dec 2026.**
+**6 open in the United States at 5 companies, most at Astranis, Scout Space, Virginia Space, Varda Space Industries, Rocket Lab. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/quality-safety?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -18,5 +18,4 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Virginia Space** | [Safety and Quality Intern](https://spacejobs.now/jobs/virginia-space/safety-and-quality-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA |  |  | Sep 30 |
 | **Astranis** | [Supplier Quality Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/supplier-quality-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Astranis** | [Electrical Reliability Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-reliability-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
-| **Astranis** | [Production Quality Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/production-quality-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 19 |
 | **Varda Space Industries** | [Environmental Health & Safety (EHS) Internship – Summer 2027](https://spacejobs.now/jobs/varda/environmental-health-safety-ehs-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California |  | Summer 2027 | Nov 13 |
