@@ -1,11 +1,11 @@
 ---
 title: "Varda Space Industries internships 2027: open roles, pay and how to apply"
-description: "18 open Varda Space Industries internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Manufacturing), updated daily."
+description: "17 open Varda Space Industries internships and co-ops in the US (Software and IT; Systems, integration and test; Manufacturing), updated daily."
 ---
 
 # Varda Space Industries internships (2027)
 
-**18 open in the United States. Updated 4 Dec 2026.**
+**17 open in the United States. Updated 5 Dec 2026.**
 
 How Varda Space Industries's internship program works, who may apply and when: [Varda Space Industries internships on SpaceJobs.Now](https://spacejobs.now/employers/varda/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -21,7 +21,6 @@ How Varda Space Industries's internship program works, who may apply and when: [
 | **Varda Space Industries** | [Cybersecurity Internship - Summer 2027](https://spacejobs.now/jobs/varda/cybersecurity-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Varda Space Industries** | [Flight Software Internship - Summer 2027](https://spacejobs.now/jobs/varda/flight-software-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $37.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Varda Space Industries** | [Manufacturing Engineering Internship - Summer 2027](https://spacejobs.now/jobs/varda/manufacturing-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
-| **Varda Space Industries** | [Mechanisms & Payload Internship - Summer 2027](https://spacejobs.now/jobs/varda/mechanisms-payload-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Varda Space Industries** | [Vehicle Integration & Test Internship - Summer 2027](https://spacejobs.now/jobs/varda/vehicle-integration-test-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Varda Space Industries** | [Vehicle Integration & Test Internship - Spring 2027](https://spacejobs.now/jobs/varda/vehicle-integration-test-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Supply Chain Internship - Spring 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |

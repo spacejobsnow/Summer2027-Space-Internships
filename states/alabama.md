@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Alabama (2027)"
-description: "4 open space internships and co-ops in Alabama (Lockheed Martin, CesiumAstro, United Launch Alliance and more), updated daily."
+description: "3 open space internships and co-ops in Alabama (Lockheed Martin, CesiumAstro, United Launch Alliance and more), updated daily."
 ---
 
 # Space and aerospace internships in Alabama (2027)
 
-**4 open at 3 companies, most at Lockheed Martin, CesiumAstro, United Launch Alliance. Updated 4 Dec 2026.**
+**3 open at 3 companies, most at Lockheed Martin, CesiumAstro, United Launch Alliance. Updated 5 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/alabama?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,6 +14,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 4 more | $20.14–$35.19/hr |  | Dec 2 |
-| **Lockheed Martin** | [Production Supply Chain Management Intern](https://spacejobs.now/jobs/lockheed-martin/production-supply-chain-management-intern?utm_source=github&utm_medium=internship-list) | Courtland, AL | $24.37–$28.15/hr |  | Nov 19 |
 | **United Launch Alliance** | [Weld Engineering Internship - Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/weld-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Decatur, AL |  | Summer 2027, freshmen-and-sophomores | Oct 30 |
 | **CesiumAstro** | [Summer 2027 - Flight Dynamics Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-flight-dynamics-internship?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | Summer 2027 | Oct 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "32 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, Impulse Space, Lockheed Martin and more), updated daily."
+description: "30 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, Muon Space, Impulse Space and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**32 open in the United States at 18 companies, most at Astranis, CesiumAstro, Impulse Space, Lockheed Martin, Muon Space. Updated 4 Dec 2026.**
+**30 open in the United States at 18 companies, most at Astranis, CesiumAstro, Muon Space, Impulse Space, SpaceX. Updated 5 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,10 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk | freshmen-and-sophomores | Dec 3 |
+| **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |
 | **Lockheed Martin** | [Electrical Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Dec 2 |
 | **Muon Space** | [Harness Design Co-Op](https://spacejobs.now/jobs/muon-space/harness-design-co-op?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr |  | Nov 21 |
-| **Lockheed Martin** | [Electrical Test Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-test-engineer-intern?utm_source=github&utm_medium=internship-list) | FL | $26.81–$30.97/hr |  | Nov 19 |
 | **Impulse Space** | [Digital Design (FPGA/ASIC) Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-design-fpga-asic-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Nov 17 |
 | **Impulse Space** | [Digital Signal Processing Graduate Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-signal-processing-graduate-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $34/hr | Summer 2027, graduate-students | Nov 17 |
 | **Intuitive Machines** | [Avionics Engineer – EE Design Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-ee-design-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
@@ -24,7 +23,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, Hardware](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-hardware?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 1 more |  | Summer 2027 | Nov 9 |
 | **Sierra Lobo** | [Electrical Engineering Intern - Spring 2027](https://spacejobs.now/jobs/sierra-lobo/electrical-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Milan, OH |  | Spring 2027 | Nov 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electrical & Computer Engineering Academic Part Time Intern](https://spacejobs.now/jobs/jpl/electrical-computer-engineering-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA | $21/hr | freshmen-and-sophomores | Nov 4 |
-| **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Firefly Aerospace** | [Internship - Electrical Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Spring 2027 | Oct 20 |
 | **AstroForge** | [Electrical Engineering Intern](https://spacejobs.now/jobs/astroforge/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Seal Beach | $30.00/hr |  | Oct 5 |
 | **CesiumAstro** | [Summer 2027 – Power Electronics Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-power-electronics-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA |  | Summer 2027 | Oct 2 |

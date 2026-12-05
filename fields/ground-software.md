@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "36 open software and it internships and co-ops at space companies in the US (Impulse Space, Astranis, Varda Space Industries, Intuitive Machines and more), updated daily."
+description: "37 open software and it internships and co-ops at space companies in the US (Astranis, Varda Space Industries, Impulse Space, Apex and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**36 open in the United States at 23 companies, most at Impulse Space, Astranis, Varda Space Industries, Intuitive Machines, The Exploration Company. Updated 4 Dec 2026.**
+**37 open in the United States at 24 companies, most at Astranis, Varda Space Industries, Impulse Space, Apex, Lunar Outpost. Updated 5 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Starfish Space** | [Software Engineering Intern](https://spacejobs.now/jobs/starfish-space/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
 | **Xona Space Systems** | [Software Engineering (Engineering Productivity) Intern](https://spacejobs.now/jobs/xona-space/software-engineering-engineering-productivity-intern?utm_source=github&utm_medium=internship-list) | Burlingame, California | $40–$45/hr |  | Nov 25 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |

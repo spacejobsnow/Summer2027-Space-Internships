@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "25 open flight software and gnc internships and co-ops at space companies in the US (Astranis, Apex, CesiumAstro, Muon Space and more), updated daily."
+description: "25 open flight software and gnc internships and co-ops at space companies in the US (Apex, Astranis, Reflect Orbital, Rendezvous Robotics and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**25 open in the United States at 14 companies, most at Astranis, Apex, CesiumAstro, Muon Space, Intuitive Machines. Updated 4 Dec 2026.**
+**25 open in the United States at 14 companies, most at Apex, Astranis, Reflect Orbital, Rendezvous Robotics, CesiumAstro. Updated 5 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Starfish Space** | [Guidance, Navigation and Control (GNC) Engineering Intern](https://spacejobs.now/jobs/starfish-space/guidance-navigation-and-control-gnc-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200/wk |  | Dec 3 |
+| **Starfish Space** | [Guidance, Navigation and Control (GNC) Engineering Intern](https://spacejobs.now/jobs/starfish-space/guidance-navigation-and-control-gnc-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 3 |
 | **Apex** | [Software Engineering, Operating Systems Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-operating-systems-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Flight Software Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/apex/flight-software-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 25 |
 | **Lockheed Martin** | [Embedded Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/embedded-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO | $22.66–$31.67/hr | Summer 2027 | Nov 24 |
