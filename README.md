@@ -2,12 +2,12 @@
 
 Every open internship and co-op at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list), a free job board for the space industry.
 
-**304 open in the United States, 408 in Europe, Canada and Asia-Pacific, at 75 companies. 130 name Summer 2027 so far. Updated 5 Dec 2026.**
+**304 open in the United States, 405 in Europe, Canada and Asia-Pacific, at 75 companies. 130 name Summer 2027 so far. Updated 6 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
 - United States: the table below
-- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more (408 roles)
+- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more (405 roles)
 - Graduating? Entry-level roles have their own list: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)
 - The same list as data: [data/internships.json](data/internships.json) (CC BY 4.0)
 - Track your applications: [Space Internship Tracker 2027](https://west-jet-aee.notion.site/Space-Internship-Tracker-2027-41aa3227c17f80eea5b6e2c782d07180), a free Notion template with every company on this list and the deadlines
@@ -32,7 +32,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 ## By state
 
-[California](states/california.md) (156), [Colorado](states/colorado.md) (37), [Texas](states/texas.md) (36), [Virginia](states/virginia.md) (21), [Washington](states/washington.md) (13), [Maryland](states/maryland.md) (10), [Florida](states/florida.md) (7), [Arizona](states/arizona.md) (5), [New Mexico](states/new-mexico.md) (4), [Alabama](states/alabama.md) (3), [Pennsylvania](states/pennsylvania.md) (1)
+[California](states/california.md) (156), [Colorado](states/colorado.md) (37), [Texas](states/texas.md) (36), [Virginia](states/virginia.md) (21), [Washington](states/washington.md) (13), [Maryland](states/maryland.md) (10), [Florida](states/florida.md) (7), [Arizona](states/arizona.md) (5), [New Mexico](states/new-mexico.md) (4), [Alabama](states/alabama.md) (2), [Pennsylvania](states/pennsylvania.md) (1)
 
 ## By company
 
@@ -60,7 +60,7 @@ How each program works, what it pays and who may apply, read from the employer's
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Impulse Space** | [Materials Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/materials-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 5 |
-| **Iridium** | [Procurement Contracts Internship – Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027, freshmen-and-sophomores | Dec 5 |
+| **Iridium** | [Procurement Contracts Internship - Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027, freshmen-and-sophomores | Dec 5 |
 | **Starfish Space** | [Finance Intern](https://spacejobs.now/jobs/starfish-space/finance-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Starfish Space** | [Software Engineering Intern](https://spacejobs.now/jobs/starfish-space/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Redwire** | [Mechanical Engineering Intern - Summer 2027 - Albuquerque, NM](https://spacejobs.now/jobs/redwire/mechanical-engineering-intern-summer-2027-albuquerque-nm?utm_source=github&utm_medium=internship-list) | Albuquerque, NM |  | Summer 2027 | Dec 4 |
@@ -75,7 +75,7 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Lockheed Martin** | [AI Research Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/ai-research-engineer-intern?utm_source=github&utm_medium=internship-list) | MI and 1 more | $20.14–$28.15/hr |  | Dec 2 |
 | **Viasat** | [Antenna Engineer Intern](https://spacejobs.now/jobs/viasat/antenna-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | with-housing | Dec 2 |
 | **Lockheed Martin** | [Electrical Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Dec 2 |
-| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 4 more | $20.14–$35.19/hr |  | Dec 2 |
+| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 2 more | $22.66–$35.19/hr |  | Dec 2 |
 | **Rocket Lab** | [RF Design Intern](https://spacejobs.now/jobs/rocket-lab/rf-design-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28/hr |  | Dec 1 |
 | **Space Dynamics Laboratory** | [Quantum-Optical Technician Intern](https://spacejobs.now/jobs/space-dynamics-laboratory/quantum-optical-technician-intern?utm_source=github&utm_medium=internship-list) | North Logan, UT |  |  | Nov 30 |
 | **Xona Space Systems** | [Software Engineering (Engineering Productivity) Intern](https://spacejobs.now/jobs/xona-space/software-engineering-engineering-productivity-intern?utm_source=github&utm_medium=internship-list) | Burlingame, California | $40–$45/hr |  | Nov 25 |

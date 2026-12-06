@@ -25,8 +25,8 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/states/texas
 https://spacejobsnow.github.io/Summer2027-Space-Internships/states/virginia
 https://spacejobsnow.github.io/Summer2027-Space-Internships/states/washington
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/esa
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/thales-alenia-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/cnes
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/thales-alenia-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/astranis
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-lab
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/dlr

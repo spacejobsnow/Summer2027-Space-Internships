@@ -1,9 +1,9 @@
 European Space Agency (ESA)	esa	164
-Thales Alenia Space	thales-alenia-space	74
 CNES (French space agency)	cnes	72
+Thales Alenia Space	thales-alenia-space	67
 Astranis	astranis	38
 Rocket Lab	rocket-lab	30
-German Aerospace Center (DLR)	dlr	23
+German Aerospace Center (DLR)	dlr	27
 Intuitive Machines	intuitive-machines	21
 Rocket Factory Augsburg	rocket-factory-augsburg	18
 OHB	ohb	17

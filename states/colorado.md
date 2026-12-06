@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "37 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, Lockheed Martin, Rendezvous Robotics and more), updated daily."
+description: "37 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**37 open at 10 companies, most at Lunar Outpost, Ursa Major, Lockheed Martin, Rendezvous Robotics, CesiumAstro. Updated 5 Dec 2026.**
+**37 open at 10 companies, most at Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin, Rendezvous Robotics. Updated 6 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -15,7 +15,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 |---|---|---|---|---|---|
 | **Redwire** | [Mechanical Engineering Intern - Summer 2027 - Longmont, CO](https://spacejobs.now/jobs/redwire/mechanical-engineering-intern-summer-2027-longmont-co?utm_source=github&utm_medium=internship-list) | Longmont, CO |  | Summer 2027 | Dec 4 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
-| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 4 more | $20.14–$35.19/hr |  | Dec 2 |
+| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 2 more | $22.66–$35.19/hr |  | Dec 2 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [Crew Systems Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/crew-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |

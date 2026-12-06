@@ -1,11 +1,11 @@
 ---
 title: "German Aerospace Center (DLR) internships 2027: open roles, pay and how to apply"
-description: "23 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Science, imaging and Earth data; Systems, integration and test), updated daily."
+description: "27 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Science, imaging and Earth data; Flight software and GNC), updated daily."
 ---
 
 # German Aerospace Center (DLR) internships (2027)
 
-**23 open. Updated 5 Dec 2026.**
+**27 open. Updated 6 Dec 2026.**
 
 How German Aerospace Center (DLR)'s internship program works, who may apply and when: [German Aerospace Center (DLR) internships on SpaceJobs.Now](https://spacejobs.now/employers/dlr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,10 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **German Aerospace Center (DLR)** | [Praktikant (Geo-) Informatik - Softwareentwicklung und Datenintegration (w/m/d)](https://spacejobs.now/jobs/dlr/praktikant-geo-informatik-softwareentwicklung-und-datenintegration-w-m-d?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 5 |
+| **German Aerospace Center (DLR)** | [Abschlussarbeit / Studentische Tätigkeit (w/m/d) - Werkstoffstudie faserkeramischer Düsenhälse](https://spacejobs.now/jobs/dlr/abschlussarbeit-studentische-tatigkeit-w-m-d-werkstoffstudie-faserkeramischer-dusenhalse?utm_source=github&utm_medium=internship-list) | Stuttgart, Germany |  | in-germany | Dec 5 |
+| **German Aerospace Center (DLR)** | [Bachelor/Masterarbeit: Konzeptstudie für neuartige Optische Bodenstationen (w/m/d)](https://spacejobs.now/jobs/dlr/bachelor-masterarbeit-konzeptstudie-fur-neuartige-optische-bodenstationen-w-m-d?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 5 |
+| **German Aerospace Center (DLR)** | [Bachelor's/ Master's thesis: Development of a concept study for novel optical ground stations(f/m/d)](https://spacejobs.now/jobs/dlr/bachelor-s-master-s-thesis-development-of-a-concept-study-for-novel-optical-ground?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | graduate-students, in-germany | Dec 5 |
 | **German Aerospace Center (DLR)** | [Masterarbeit (w/m/d) Elektrotechnik oder Physik](https://spacejobs.now/jobs/dlr/masterarbeit-w-m-d-elektrotechnik-oder-physik?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Nov 8 |
 | **German Aerospace Center (DLR)** | [Bachelorthesis (f/m/x) - Sensor Highlighting on Airplanes in AR](https://spacejobs.now/jobs/dlr/bachelorthesis-f-m-x-sensor-highlighting-on-airplanes-in-ar?utm_source=github&utm_medium=internship-list) | Braunschweig, Germany |  | in-germany | Nov 6 |
 | **German Aerospace Center (DLR)** | [Student/in Masterarbeit (w/m/d) - Entwicklung eines Flugzustandsschätzers](https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-entwicklung-eines-flugzustandsschatzers?utm_source=github&utm_medium=internship-list) | Lampoldshausen, Germany |  | in-germany | Nov 4 |

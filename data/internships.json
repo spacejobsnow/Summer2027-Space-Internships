@@ -1,8 +1,56 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "internships": [
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Praktikant (Geo-) Informatik - Softwareentwicklung und Datenintegration (w/m/d)",
+   "location": "Oberpfaffenhofen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "ground-software",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/dlr/praktikant-geo-informatik-softwareentwicklung-und-datenintegration-w-m-d?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Abschlussarbeit / Studentische T\u00e4tigkeit (w/m/d) - Werkstoffstudie faserkeramischer D\u00fcsenh\u00e4lse",
+   "location": "Stuttgart, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "mechanical-structures",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/dlr/abschlussarbeit-studentische-tatigkeit-w-m-d-werkstoffstudie-faserkeramischer-dusenhalse?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Bachelor/Masterarbeit: Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (w/m/d)",
+   "location": "Oberpfaffenhofen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "rf-communications",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/dlr/bachelor-masterarbeit-konzeptstudie-fur-neuartige-optische-bodenstationen-w-m-d?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Bachelor's/ Master's thesis: Development of a concept study for novel optical ground stations(f/m/d)",
+   "location": "Oberpfaffenhofen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "graduate-students, in-germany",
+   "field": "rf-communications",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/dlr/bachelor-s-master-s-thesis-development-of-a-concept-study-for-novel-optical-ground?utm_source=github&utm_medium=internship-list"
+  },
   {
    "company": "Impulse Space",
    "title": "Materials Engineering Internship (Summer 2027)",
@@ -19,7 +67,7 @@
   },
   {
    "company": "Iridium",
-   "title": "Procurement Contracts Internship \u2013 Summer 2027",
+   "title": "Procurement Contracts Internship - Summer 2027",
    "location": "Chandler, AZ",
    "in_us": true,
    "states": [
@@ -254,15 +302,14 @@
   {
    "company": "Lockheed Martin",
    "title": "College Student - Technical - Summer Intern",
-   "location": "Littleton, CO and 4 more",
+   "location": "Littleton, CO and 2 more",
    "in_us": true,
    "states": [
     "CO",
     "PA",
-    "CA",
-    "AL"
+    "CA"
    ],
-   "pay": "$20.14\u2013$35.19/hr",
+   "pay": "$22.66\u2013$35.19/hr",
    "term": null,
    "field": "other",
    "posted": "2026-12-02",
@@ -960,18 +1007,6 @@
    "url": "https://spacejobs.now/jobs/scout-space/gnc-and-astrodynamics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "Thales Alenia Space",
-   "title": "STAGE \u2013 Ing\u00e9nieur Data Analyse & Data Science \u2013 F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "science-imaging",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-data-analyse-data-science-f-h?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "OHB",
    "title": "Pupil internship Technology Workshop Augsburg - 12.07.2027 - 16.07.2027",
    "location": "Augsburg, Germany",
@@ -1626,18 +1661,6 @@
    "field": "quality-safety",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-optimisation-du-referentiel-qualite-du-secteur-controle-galvanoplastie-f-h?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "Stage \u2013 Ing\u00e9nieur Category Buyer \u2013 (H/F)",
-   "location": "Cannes, Alpes-Maritimes, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "supply-chain-facilities",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-category-buyer-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "CNES (French space agency)",
@@ -5291,18 +5314,6 @@
   },
   {
    "company": "Thales Alenia Space",
-   "title": "STAGE \u2013 Ing\u00e9nieur - Etude de faisabilit\u00e9 d'un banc dynamique avec image infinie - H/F",
-   "location": "Cannes, Alpes-Maritimes, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "systems-test",
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-etude-de-faisabilite-d-un-banc-dynamique-avec-image-infinie-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
    "title": "Stage \u2013 Compression de donn\u00e9es hyperspectrales : conception, simulation et performances \u2013 application aux missions CHIME et/ou S3NGO \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
    "in_us": false,
@@ -5615,30 +5626,6 @@
   },
   {
    "company": "Thales Alenia Space",
-   "title": "STAGE - Ing\u00e9nieur Edge Computing Spatial et IA Embarqu\u00e9e \u2013 F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "gnc-flight-software",
-   "posted": "2026-10-25",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-edge-computing-spatial-et-ia-embarquee-f-h?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "STAGE \u2013 Ing\u00e9nieur Int\u00e9gration et validation simulateur spatial -F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "systems-test",
-   "posted": "2026-10-24",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-integration-et-validation-simulateur-spatial-f-h?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
    "title": "Stage \u2013 Am\u00e9lioration de l\u2019accessibilit\u00e9 des ressources m\u00e9tier Analyse de Mission et AOCS \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
    "in_us": false,
@@ -5660,18 +5647,6 @@
    "field": "rf-communications",
    "posted": "2026-10-24",
    "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-solutions-ia-systeme-satcom-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "Stage \u2013 Ing\u00e9nieur moyens d'essais thermique \u2013 (H/F)",
-   "location": "Cannes, Alpes-Maritimes, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "systems-test",
-   "posted": "2026-10-23",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-moyens-d-essais-thermique-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -5766,18 +5741,6 @@
    "field": "science-imaging",
    "posted": "2026-10-22",
    "url": "https://spacejobs.now/jobs/varda/pharmaceutical-lab-internship-crystallization-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "STAGE - Ing\u00e9nierie Data et KPI maturit\u00e9 ing\u00e9nierie Satcom - F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "business-programs",
-   "posted": "2026-10-22",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenierie-data-et-kpi-maturite-ingenierie-satcom-f-h?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
