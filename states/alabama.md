@@ -5,7 +5,7 @@ description: "2 open space internships and co-ops in Alabama (United Launch Alli
 
 # Space and aerospace internships in Alabama (2027)
 
-**2 open at 2 companies, most at United Launch Alliance, CesiumAstro. Updated 6 Dec 2026.**
+**2 open at 2 companies, most at United Launch Alliance, CesiumAstro. Updated 7 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/alabama?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

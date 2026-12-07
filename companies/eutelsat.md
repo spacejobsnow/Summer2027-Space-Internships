@@ -1,11 +1,11 @@
 ---
 title: "Eutelsat internships 2027: open roles, pay and how to apply"
-description: "6 open Eutelsat internships and co-ops outside the US (Systems, integration and test; RF, communications and payloads; Supply chain and facilities), updated daily."
+description: "6 open Eutelsat internships and co-ops outside the US (RF, communications and payloads; Systems, integration and test; Supply chain and facilities), updated daily."
 ---
 
 # Eutelsat internships (2027)
 
-**6 open. Updated 6 Dec 2026.**
+**6 open. Updated 7 Dec 2026.**
 
 How Eutelsat's internship program works, who may apply and when: [Eutelsat internships on SpaceJobs.Now](https://spacejobs.now/employers/eutelsat/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
