@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "41 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab and more), updated daily."
+description: "42 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**41 open in the United States at 22 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Rendezvous Robotics. Updated 7 Dec 2026.**
+**42 open in the United States at 24 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Varda Space Industries. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,9 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Impulse Space** | [Materials Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/materials-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 5 |
 | **Redwire** | [Mechanical Engineering Intern - Summer 2027 - Albuquerque, NM](https://spacejobs.now/jobs/redwire/mechanical-engineering-intern-summer-2027-albuquerque-nm?utm_source=github&utm_medium=internship-list) | Albuquerque, NM |  | Summer 2027 | Dec 4 |
-| **Redwire** | [Mechanical Engineering Intern - Summer 2027 - Longmont, CO](https://spacejobs.now/jobs/redwire/mechanical-engineering-intern-summer-2027-longmont-co?utm_source=github&utm_medium=internship-list) | Longmont, CO |  | Summer 2027 | Dec 4 |
 | **Starfish Space** | [Mechanical Engineering Intern](https://spacejobs.now/jobs/starfish-space/mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |
 | **Apex** | [Mechanical Ground Systems Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/apex/mechanical-ground-systems-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |
 | **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | Summer 2027 | Nov 20 |
@@ -26,6 +26,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Loads and Dynamics Intern](https://spacejobs.now/jobs/intuitive-machines/loads-and-dynamics-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 17 |
 | **Intuitive Machines** | [Thermal Analysis Intern](https://spacejobs.now/jobs/intuitive-machines/thermal-analysis-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 17 |
 | **Intuitive Machines** | [Logistics and Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/logistics-and-mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 13 |
+| **Venus Aerospace** | [Summer 2027 Internship](https://spacejobs.now/jobs/venus-aerospace/summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, TX | $26/hr to $30/hr | Summer 2027 | Nov 9 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Summer 2027, with-housing | Nov 2 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Spring 2027, with-housing | Nov 2 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-spring-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Spring 2027 | Oct 23 |

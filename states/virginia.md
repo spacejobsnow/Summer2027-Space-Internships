@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "21 open space internships and co-ops in Virginia (Virginia Space, Iridium, Rocket Lab, Muon Space and more), updated daily."
+description: "20 open space internships and co-ops in Virginia (Virginia Space, Iridium, Rocket Lab, Muon Space and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**21 open at 8 companies, most at Virginia Space, Iridium, Rocket Lab, Muon Space, National Radio Astronomy Observatory. Updated 7 Dec 2026.**
+**20 open at 8 companies, most at Virginia Space, Iridium, Rocket Lab, Muon Space, Elveo Mobile. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,10 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Iridium** | [Product Management (Sales & Marketing) Internship – Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | with-housing | Dec 4 |
 | **Scout Space** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/scout-space/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Reston, VA | $30/hr | Summer 2027 | Nov 19 |
-| **Iridium** | [Iridium Software Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/iridium-software-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $31/hr | Summer 2027 | Oct 30 |
 | **Virginia Space** | [Facilities Management Engineering Intern](https://spacejobs.now/jobs/virginia-space/facilities-management-engineering-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA |  |  | Sep 30 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Virginia Space** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/virginia-space/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
@@ -29,7 +29,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Virginia Space** | [Logistics Support Intern](https://spacejobs.now/jobs/virginia-space/logistics-support-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Virginia Space** | [Financial Analyst Intern](https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Muon Space** | [Mission Architecture Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/mission-architecture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 30 |
-| **Muon Space** | [International Business Development Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/international-business-development-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 28 |
 | **HawkEye 360** | [Space Team Intern](https://spacejobs.now/jobs/hawkeye-360/space-team-intern?utm_source=github&utm_medium=internship-list) | Herndon, VA | $25/hr |  | Sep 21 |
 | **Rocket Lab** | [Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |

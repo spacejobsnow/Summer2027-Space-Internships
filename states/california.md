@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in California (2027)"
-description: "156 open space internships and co-ops in California (Astranis, Rocket Lab, Varda Space Industries, Impulse Space and more), updated daily."
+description: "157 open space internships and co-ops in California (Astranis, Rocket Lab, Varda Space Industries, Impulse Space and more), updated daily."
 ---
 
 # Space and aerospace internships in California (2027)
 
-**156 open at 23 companies, most at Astranis, Rocket Lab, Varda Space Industries, Impulse Space, Muon Space. Updated 7 Dec 2026.**
+**157 open at 23 companies, most at Astranis, Rocket Lab, Varda Space Industries, Impulse Space, Muon Space. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/california?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 7 |
+| **Varda Space Industries** | [Supply Chain Internship - Summer 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Dec 7 |
 | **Impulse Space** | [Materials Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/materials-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 5 |
+| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 3 |
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 2 more | $22.66–$35.19/hr |  | Dec 2 |
 | **Rocket Lab** | [RF Design Intern](https://spacejobs.now/jobs/rocket-lab/rf-design-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28/hr |  | Dec 1 |
 | **Xona Space Systems** | [Software Engineering (Engineering Productivity) Intern](https://spacejobs.now/jobs/xona-space/software-engineering-engineering-productivity-intern?utm_source=github&utm_medium=internship-list) | Burlingame, California | $40–$45/hr |  | Nov 25 |
@@ -50,6 +53,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Impulse Space** | [Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/assembly-integration-and-test-ai-t-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Development Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/development-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
+| **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Manufacturing Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Supply Chain Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Astranis** | [Procurement Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/procurement-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Oct 29 |
@@ -97,7 +101,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Voyager Technologies** | [2027 Mechanical Engineering Intern](https://spacejobs.now/jobs/voyager/2027-mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Voyager Technologies** | [2027 Growth & Business Development Intern](https://spacejobs.now/jobs/voyager/2027-growth-business-development-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Voyager Technologies** | [2027 Electrical Engineer Intern](https://spacejobs.now/jobs/voyager/2027-electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $27.00–$37.00/hr |  | Sep 28 |
-| **K2 Space** | [Supply Chain Internship - Summer 2027](https://spacejobs.now/jobs/k2-space/supply-chain-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $30–$40/hr | Summer 2027 | Sep 28 |
 | **CesiumAstro** | [Summer 2027 - Systems Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-systems-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 1 more |  | Summer 2027 | Sep 25 |
 | **Reflect Orbital** | [Mission Operations Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/mission-operations-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |
 | **Astranis** | [Thermal Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/thermal-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
@@ -158,12 +161,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [CAD Engineer Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/cad-engineer-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Spring 2027 | Aug 15 |
 | **Astranis** | [CAD Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/cad-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Aug 15 |
 | **Varda Space Industries** | [Vehicle Integration & Test Internship - Spring 2027](https://spacejobs.now/jobs/varda/vehicle-integration-test-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
-| **Varda Space Industries** | [Supply Chain Internship - Spring 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/structures-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Site Reliability Internship - Spring 2027](https://spacejobs.now/jobs/varda/site-reliability-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Propulsion Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/propulsion-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
 | **Varda Space Industries** | [Manufacturing Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/manufacturing-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Aug 7 |
-| **Varda Space Industries** | [Flight Software Internship - Spring 2027](https://spacejobs.now/jobs/varda/flight-software-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $37.00/hr | Spring 2027, with-housing | Aug 7 |
 | **GITAI** | [Mechanical Engineering Intern / Co-op, Rocket Motors](https://spacejobs.now/jobs/gitai/mechanical-engineering-intern-co-op-rocket-motors?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $25–$40/hr |  | Aug 6 |
 | **GITAI** | [Startup Operator Apprentice, Intern / Co-op](https://spacejobs.now/jobs/gitai/startup-operator-apprentice-intern-co-op?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $22–$25/hr |  | Aug 1 |
 | **GITAI** | [Mechanical Engineering Intern / Co-op, Satellite Bus](https://spacejobs.now/jobs/gitai/mechanical-engineering-intern-co-op-satellite-bus?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $25–$40/hr |  | Jul 31 |

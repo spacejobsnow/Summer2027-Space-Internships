@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "36 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Apex, Lunar Outpost, Intuitive Machines and more), updated daily."
+description: "39 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Muon Space, Lockheed Martin, Intuitive Machines and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**36 open in the United States at 17 companies, most at Astranis, Apex, Lunar Outpost, Intuitive Machines, Impulse Space. Updated 7 Dec 2026.**
+**39 open in the United States at 18 companies, most at Astranis, Muon Space, Lockheed Martin, Intuitive Machines, Lunar Outpost. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Test Engineering Intern - Littleton, CO](https://spacejobs.now/jobs/redwire/test-engineering-intern-littleton-co?utm_source=github&utm_medium=internship-list) | Littleton, CO |  | freshmen-and-sophomores | Dec 7 |
 | **Starfish Space** | [Satellite Systems Engineering Intern](https://spacejobs.now/jobs/starfish-space/satellite-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |
+| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 3 |
+| **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL and 1 more | $20.14–$34.84/hr |  | Dec 3 |
 | **Lunar Outpost** | [Crew Systems Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/crew-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **GITAI** | [Field Test Operations Intern (January 2027 Start)](https://spacejobs.now/jobs/gitai/field-test-operations-intern-january-2027-start?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $28–$35/hr |  | Nov 24 |
 | **ASRC Federal** | [Engineering Intern](https://spacejobs.now/jobs/asrc-federal/engineering-intern?utm_source=github&utm_medium=internship-list) | Merritt Island, FL | $23/hr | with-housing | Nov 23 |

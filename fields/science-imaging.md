@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data internships at space companies (2027)"
-description: "3 open science, imaging and earth data internships and co-ops at space companies in the US (Anduril, Varda Space Industries, Lockheed Martin and more), updated daily."
+description: "3 open science, imaging and earth data internships and co-ops at space companies in the US (Varda Space Industries, Anduril, Lockheed Martin and more), updated daily."
 ---
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**3 open in the United States at 3 companies, most at Anduril, Varda Space Industries, Lockheed Martin. Updated 7 Dec 2026.**
+**3 open in the United States at 3 companies, most at Varda Space Industries, Anduril, Lockheed Martin. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

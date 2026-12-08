@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Arizona (2027)"
-description: "5 open space internships and co-ops in Arizona (Rocket Lab, Intuitive Machines, Viasat, Iridium and more), updated daily."
+description: "6 open space internships and co-ops in Arizona (Rocket Lab, Viasat, Iridium, Intuitive Machines and more), updated daily."
 ---
 
 # Space and aerospace internships in Arizona (2027)
 
-**5 open at 4 companies, most at Rocket Lab, Intuitive Machines, Viasat, Iridium. Updated 7 Dec 2026.**
+**6 open at 4 companies, most at Rocket Lab, Viasat, Iridium, Intuitive Machines. Updated 8 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/arizona?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Iridium** | [Procurement Contracts Internship - Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027, freshmen-and-sophomores | Dec 5 |
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Nov 12 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |

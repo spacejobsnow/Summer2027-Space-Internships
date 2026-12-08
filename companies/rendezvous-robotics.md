@@ -1,11 +1,11 @@
 ---
 title: "Rendezvous Robotics internships 2027: open roles, pay and how to apply"
-description: "5 open Rendezvous Robotics internships and co-ops in the US (Mechanical, structures and thermal; Flight software and GNC; Manufacturing), updated daily."
+description: "5 open Rendezvous Robotics internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Manufacturing), updated daily."
 ---
 
 # Rendezvous Robotics internships (2027)
 
-**5 open in the United States. Updated 7 Dec 2026.**
+**5 open in the United States. Updated 8 Dec 2026.**
 
 How Rendezvous Robotics's internship program works, who may apply and when: [Rendezvous Robotics internships on SpaceJobs.Now](https://spacejobs.now/employers/rendezvous-robotics/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

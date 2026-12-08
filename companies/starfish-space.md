@@ -1,11 +1,11 @@
 ---
 title: "Starfish Space internships 2027: open roles, pay and how to apply"
-description: "7 open Starfish Space internships and co-ops in the US (Mechanical, structures and thermal; Software and IT; Avionics and electrical), updated daily."
+description: "7 open Starfish Space internships and co-ops in the US (Mechanical, structures and thermal; Systems, integration and test; Business and programs), updated daily."
 ---
 
 # Starfish Space internships (2027)
 
-**7 open in the United States. Updated 7 Dec 2026.**
+**7 open in the United States. Updated 8 Dec 2026.**
 
 How Starfish Space's internship program works, who may apply and when: [Starfish Space internships on SpaceJobs.Now](https://spacejobs.now/employers/starfish-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

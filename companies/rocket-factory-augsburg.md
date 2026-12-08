@@ -1,11 +1,11 @@
 ---
 title: "Rocket Factory Augsburg internships 2027: open roles, pay and how to apply"
-description: "18 open Rocket Factory Augsburg internships and co-ops outside the US (Flight software and GNC; Launch and mission operations; Manufacturing), updated daily."
+description: "19 open Rocket Factory Augsburg internships and co-ops outside the US (Flight software and GNC; Business and programs; Launch and mission operations), updated daily."
 ---
 
 # Rocket Factory Augsburg internships (2027)
 
-**18 open. Updated 7 Dec 2026.**
+**19 open. Updated 8 Dec 2026.**
 
 How Rocket Factory Augsburg's internship program works, who may apply and when: [Rocket Factory Augsburg internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-factory-augsburg/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,7 @@ How Rocket Factory Augsburg's internship program works, who may apply and when: 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Rocket Factory Augsburg** | [Intern (m/f/d) Electrical Engineering Launch](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-electrical-engineering-launch?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Dec 7 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Manufacturing Engineer](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-manufacturing-engineer?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Nov 6 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Accounting](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-accounting?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Sep 2 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Redundant Flight Software Development](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-redundant-flight-software-development?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Aug 26 |
