@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "34 open business and programs internships and co-ops at space companies in the US (Virginia Space, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Lunar Outpost and more), updated daily."
+description: "37 open business and programs internships and co-ops at space companies in the US (NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space, Iridium and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**34 open in the United States at 16 companies, most at Virginia Space, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Lunar Outpost, Iridium. Updated 8 Dec 2026.**
+**37 open in the United States at 17 companies, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space, Iridium, Voyager Technologies. Updated 9 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Iridium** | [Product Management (Sales & Marketing) Internship – Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
+| **Iridium** | [Product Management (Sales & Marketing) Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Task Order Management Intern](https://spacejobs.now/jobs/jpl/task-order-management-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 8 |
+| **Firefly Aerospace** | [Internship - Accounting - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-accounting-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Human Resources - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-human-resources-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Iridium** | [Procurement Contracts Internship - Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027, freshmen-and-sophomores | Dec 5 |
 | **Starfish Space** | [Finance Intern](https://spacejobs.now/jobs/starfish-space/finance-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |

@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data internships at space companies (2027)"
-description: "3 open science, imaging and earth data internships and co-ops at space companies in the US (Varda Space Industries, Anduril, Lockheed Martin and more), updated daily."
+description: "2 open science, imaging and earth data internships and co-ops at space companies in the US (Varda Space Industries, Anduril and more), updated daily."
 ---
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**3 open in the United States at 3 companies, most at Varda Space Industries, Anduril, Lockheed Martin. Updated 8 Dec 2026.**
+**2 open in the United States at 2 companies, most at Varda Space Industries, Anduril. Updated 9 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [College Intern - Scientist](https://spacejobs.now/jobs/lockheed-martin/college-intern-scientist?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Nov 23 |
 | **Anduril** | [2027 Optical Payload Engineer Intern](https://spacejobs.now/jobs/anduril/2027-optical-payload-engineer-intern?utm_source=github&utm_medium=internship-list) | Costa Mesa, California | $40–$55/hr |  | Nov 10 |
 | **Varda Space Industries** | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://spacejobs.now/jobs/varda/pharmaceutical-lab-internship-crystallization-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 22 |

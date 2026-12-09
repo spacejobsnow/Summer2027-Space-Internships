@@ -1,11 +1,11 @@
 ---
 title: "Viasat internships 2027: open roles, pay and how to apply"
-description: "5 open Viasat internships and co-ops in the US (Mechanical, structures and thermal; Business and programs; Software and IT), updated daily."
+description: "6 open Viasat internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Manufacturing), updated daily."
 ---
 
 # Viasat internships (2027)
 
-**5 open in the United States. Updated 8 Dec 2026.**
+**6 open in the United States. Updated 9 Dec 2026.**
 
 How Viasat's internship program works, who may apply and when: [Viasat internships on SpaceJobs.Now](https://spacejobs.now/employers/viasat/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ How Viasat's internship program works, who may apply and when: [Viasat internshi
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Viasat** | [Software Engineer Intern](https://spacejobs.now/jobs/viasat/software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 8 |
 | **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Viasat** | [Antenna Engineer Intern](https://spacejobs.now/jobs/viasat/antenna-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | with-housing | Dec 2 |

@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "39 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Muon Space, Lockheed Martin, Intuitive Machines and more), updated daily."
+description: "45 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Lunar Outpost, Apex and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**39 open in the United States at 18 companies, most at Astranis, Muon Space, Lockheed Martin, Intuitive Machines, Lunar Outpost. Updated 8 Dec 2026.**
+**45 open in the United States at 21 companies, most at Astranis, Firefly Aerospace, Lunar Outpost, Apex, Lockheed Martin. Updated 9 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,14 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Planet** | [Intern, Spacecraft Systems Engineering](https://spacejobs.now/jobs/planet/intern-spacecraft-systems-engineering?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40/hr |  | Dec 8 |
+| **Planet** | [Intern, Spacecraft Systems Engineer](https://spacejobs.now/jobs/planet/intern-spacecraft-systems-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40/hr |  | Dec 8 |
+| **Frontgrade Technologies** | [Test Engineer Intern](https://spacejobs.now/jobs/frontgrade/test-engineer-intern?utm_source=github&utm_medium=internship-list) | Hauppauge, NY | $30–$39/hr |  | Dec 8 |
 | **Redwire** | [Test Engineering Intern - Littleton, CO](https://spacejobs.now/jobs/redwire/test-engineering-intern-littleton-co?utm_source=github&utm_medium=internship-list) | Littleton, CO |  | freshmen-and-sophomores | Dec 7 |
+| **Firefly Aerospace** | [Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-assembly-integration-test-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Engine Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-engine-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Systems Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-systems-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Starfish Space** | [Satellite Systems Engineering Intern](https://spacejobs.now/jobs/starfish-space/satellite-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |
 | **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 3 |
 | **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL and 1 more | $20.14–$34.84/hr |  | Dec 3 |
@@ -37,7 +44,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Varda Space Industries** | [Vehicle Integration & Test Internship - Summer 2027](https://spacejobs.now/jobs/varda/vehicle-integration-test-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Astranis** | [Automation & Controls Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/automation-controls-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 30 |
 | **Astranis** | [Automation & Controls Engineering Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/automation-controls-engineering-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 30 |
-| **Muon Space** | [GNC Hardware Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/gnc-hardware-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40/hr | Summer 2027 | Sep 30 |
 | **Muon Space** | [Mission Architecture Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/mission-architecture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 30 |
 | **Voyager Technologies** | [2027 Systems Engineering Intern](https://spacejobs.now/jobs/voyager/2027-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **CesiumAstro** | [Summer 2027 - Systems Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-systems-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 1 more |  | Summer 2027 | Sep 25 |
