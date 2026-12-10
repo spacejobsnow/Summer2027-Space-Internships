@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "37 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, CesiumAstro, Rendezvous Robotics and more), updated daily."
+description: "36 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**37 open at 9 companies, most at Lunar Outpost, Ursa Major, CesiumAstro, Rendezvous Robotics, Lockheed Martin. Updated 9 Dec 2026.**
+**36 open at 10 companies, most at Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin, Rendezvous Robotics. Updated 10 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,22 +13,21 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Tactical Solutions Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/tactical-solutions-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Westminster, CO | $26.50–$35.75/hr | Summer 2027, freshmen-and-sophomores | Dec 9 |
 | **Redwire** | [Test Engineering Intern - Littleton, CO](https://spacejobs.now/jobs/redwire/test-engineering-intern-littleton-co?utm_source=github&utm_medium=internship-list) | Littleton, CO |  | freshmen-and-sophomores | Dec 7 |
 | **Lockheed Martin** | [Systems Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL and 1 more | $20.14–$34.84/hr |  | Dec 3 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
-| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 2 more | $22.66–$35.19/hr |  | Dec 2 |
+| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO and 1 more | $22.66–$31.67/hr |  | Dec 2 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [Crew Systems Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/crew-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lockheed Martin** | [Embedded Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/embedded-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO | $22.66–$31.67/hr | Summer 2027 | Nov 24 |
 | **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | Summer 2027 | Nov 20 |
-| **Lockheed Martin** | [College Student - Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Nov 16 |
 | **Ursa Major** | [2027 Summer Ballistics Analyst Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-ballistics-analyst-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Nov 13 |
 | **Ursa Major** | [2027 Summer IT Operations & Asset Management Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-it-operations-asset-management-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Nov 12 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, Hardware](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-hardware?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 1 more |  | Summer 2027 | Nov 9 |
 | **United Launch Alliance** | [Video Editing Internship Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/video-editing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Centennial, CO | $23.10–$37.95/hr | Summer 2027 | Oct 30 |
 | **United Launch Alliance** | [Information Technology Internship Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/information-technology-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Centennial, CO | $23.10–$37.95/hr | Summer 2027, freshmen-and-sophomores | Oct 30 |
-| **Rendezvous Robotics** | [Manufacturing and Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/manufacturing-and-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Oct 29 |
 | **Ursa Major** | [2027 Summer Combustion Devices Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-combustion-devices-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 22 |
 | **Ursa Major** | [2027 Summer Business Process & ERP Documentation Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-business-process-erp-documentation-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 22 |
 | **Ursa Major** | [2027 Summer People Operations Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-people-operations-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 19 |

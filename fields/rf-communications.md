@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "10 open rf, communications and payloads internships and co-ops at space companies in the US (Astranis, Rocket Lab, Viasat, National Radio Astronomy Observatory and more), updated daily."
+description: "9 open rf, communications and payloads internships and co-ops at space companies in the US (Astranis, Inversion Space, Intuitive Machines, National Radio Astronomy Observatory and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**10 open in the United States at 7 companies, most at Astranis, Rocket Lab, Viasat, National Radio Astronomy Observatory, Intuitive Machines. Updated 9 Dec 2026.**
+**9 open in the United States at 7 companies, most at Astranis, Inversion Space, Intuitive Machines, National Radio Astronomy Observatory, CesiumAstro. Updated 10 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,6 +20,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Nov 6 |
 | **Inversion Space** | [RF Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/rf-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 13 |
 | **Astranis** | [RF Hardware Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/rf-hardware-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 30 |
-| **Astranis** | [Software Defined Radio Hardware Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/software-defined-radio-hardware-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Antenna Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/antenna-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, RF](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-rf?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 15 |

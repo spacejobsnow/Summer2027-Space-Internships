@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "42 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Rocket Lab, Firefly Aerospace and more), updated daily."
+description: "43 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**42 open in the United States at 24 companies, most at Intuitive Machines, Astranis, Rocket Lab, Firefly Aerospace, Rendezvous Robotics. Updated 9 Dec 2026.**
+**43 open in the United States at 25 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Inversion Space. Updated 10 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,6 +14,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/structures-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Dec 9 |
+| **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Atlanta, GA |  | Summer 2027 | Dec 9 |
 | **Frontgrade Technologies** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/frontgrade/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Hauppauge, NY | $30–$39/hr |  | Dec 8 |
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |

@@ -1,11 +1,11 @@
 ---
 title: "Rocket Factory Augsburg internships 2027: open roles, pay and how to apply"
-description: "19 open Rocket Factory Augsburg internships and co-ops outside the US (Flight software and GNC; Manufacturing; Launch and mission operations), updated daily."
+description: "21 open Rocket Factory Augsburg internships and co-ops outside the US (Launch and mission operations; Flight software and GNC; Business and programs), updated daily."
 ---
 
 # Rocket Factory Augsburg internships (2027)
 
-**19 open. Updated 9 Dec 2026.**
+**21 open. Updated 10 Dec 2026.**
 
 How Rocket Factory Augsburg's internship program works, who may apply and when: [Rocket Factory Augsburg internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-factory-augsburg/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,8 @@ How Rocket Factory Augsburg's internship program works, who may apply and when: 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Rocket Factory Augsburg** | [Intern Range Tracking and Autonomous Flight Safety (m/f/d)](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-range-tracking-and-autonomous-flight-safety-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Dec 9 |
+| **Rocket Factory Augsburg** | [Intern Flight Termination System Test and Hardware (m/f/d)](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-flight-termination-system-test-and-hardware-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Dec 9 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Electrical Engineering Launch](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-electrical-engineering-launch?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Dec 7 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Manufacturing Engineer](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-manufacturing-engineer?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Nov 6 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Accounting](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-accounting?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  | in-germany | Sep 2 |

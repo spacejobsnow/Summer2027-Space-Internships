@@ -1,11 +1,11 @@
 ---
 title: "CNES (French space agency) internships 2027: open roles, pay and how to apply"
-description: "63 open CNES (French space agency) internships and co-ops outside the US (Flight software and GNC; Science, imaging and Earth data; Mechanical, structures and thermal), updated daily."
+description: "58 open CNES (French space agency) internships and co-ops outside the US (Science, imaging and Earth data; Flight software and GNC; Business and programs), updated daily."
 ---
 
 # CNES (French space agency) internships (2027)
 
-**63 open. Updated 9 Dec 2026.**
+**58 open. Updated 10 Dec 2026.**
 
 How CNES (French space agency)'s internship program works, who may apply and when: [CNES (French space agency) internships on SpaceJobs.Now](https://spacejobs.now/employers/cnes/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -53,11 +53,9 @@ How CNES (French space agency)'s internship program works, who may apply and whe
 | **CNES (French space agency)** | [STAGE - Supervision multi-missions et multi-métiers des Opérations H/F](https://spacejobs.now/jobs/cnes/stage-supervision-multi-missions-et-multi-metiers-des-operations-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 31 |
 | **CNES (French space agency)** | [STAGE - Modélisation Monte-Carlo de la chaine optique LISA H/F](https://spacejobs.now/jobs/cnes/stage-modelisation-monte-carlo-de-la-chaine-optique-lisa-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Développement d'un logiciel de missionisation de centre de contrôle H/F](https://spacejobs.now/jobs/cnes/stage-developpement-d-un-logiciel-de-missionisation-de-centre-de-controle-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
-| **CNES (French space agency)** | [STAGE - Ingénieur.e simulation et essais thermique H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-simulation-et-essais-thermique-h-f?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Ingénieur.e navigation par satellites H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-navigation-par-satellites-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Ingénieur.e optique et résistance laser des capteurs d'images H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-optique-et-resistance-laser-des-capteurs-d-images-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Traitement de données satellitaires H/F](https://spacejobs.now/jobs/cnes/stage-traitement-de-donnees-satellitaires-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
-| **CNES (French space agency)** | [STAGE - Ingénieur.e analyse des risques en opérations spatiales H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-analyse-des-risques-en-operations-spatiales-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE – Performance et couverture du segment sol VHF SVOM H/F](https://spacejobs.now/jobs/cnes/stage-performance-et-couverture-du-segment-sol-vhf-svom-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Ingénieur.e modélisation des systèmes propulsifs H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-modelisation-des-systemes-propulsifs-h-f?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE : Ingénieur.e logiciel de vol - Boot basé fichiers H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-logiciel-de-vol-boot-base-fichiers-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 28 |
@@ -70,9 +68,6 @@ How CNES (French space agency)'s internship program works, who may apply and whe
 | **CNES (French space agency)** | [STAGE - Comparaison performances 5G et DVBS2 dans un contexte constellations H/F](https://spacejobs.now/jobs/cnes/stage-comparaison-performances-5g-et-dvbs2-dans-un-contexte-constellations-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 27 |
 | **CNES (French space agency)** | [STAGE - Modélisation et études d'intégration d'un moteur RDE H/F](https://spacejobs.now/jobs/cnes/stage-modelisation-et-etudes-d-integration-d-un-moteur-rde-h-f?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 27 |
 | **CNES (French space agency)** | [STAGE - Assistant·e projets internationaux du Space for Climate Observatory H/F](https://spacejobs.now/jobs/cnes/stage-assistant-e-projets-internationaux-du-space-for-climate-observatory-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 20 |
-| **CNES (French space agency)** | [STAGE - Mise en œuvre & amélioration de l'outillage MBSE pour le logiciel de vol](https://spacejobs.now/jobs/cnes/stage-mise-en-uvre-amelioration-de-l-outillage-mbse-pour-le-logiciel-de-vol?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 20 |
 | **CNES (French space agency)** | [STAGE - Caractérisation, détection & classification de comportement turbomachine](https://spacejobs.now/jobs/cnes/stage-caracterisation-detection-classification-de-comportement-turbomachine?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 20 |
 | **CNES (French space agency)** | [STAGE - Education: développement de projets éducatifs "Sciences" H/F](https://spacejobs.now/jobs/cnes/stage-education-developpement-de-projets-educatifs-sciences-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 18 |
 | **CNES (French space agency)** | [STAGE - Analyse des données historiques de la charte catastrophes H/F](https://spacejobs.now/jobs/cnes/stage-analyse-des-donnees-historiques-de-la-charte-catastrophes-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 15 |
-| **CNES (French space agency)** | [STAGE - Dimensionnement des fluides cryogéniques et gazeux pour les pas de tir](https://spacejobs.now/jobs/cnes/stage-dimensionnement-des-fluides-cryogeniques-et-gazeux-pour-les-pas-de-tir?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 13 |
-| **CNES (French space agency)** | [STAGE : Fiabilité Lanceur H/F](https://spacejobs.now/jobs/cnes/stage-fiabilite-lanceur-h-f?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 12 |
