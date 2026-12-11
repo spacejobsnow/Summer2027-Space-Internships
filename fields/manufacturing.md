@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "25 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, Astranis, Rocket Lab, Varda Space Industries and more), updated daily."
+description: "23 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**25 open in the United States at 16 companies, most at Firefly Aerospace, Astranis, Rocket Lab, Varda Space Industries, Impulse Space. Updated 10 Dec 2026.**
+**23 open in the United States at 15 companies, most at Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries, L3Harris. Updated 11 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,11 +20,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Structures Manufacturing (Composites) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-structures-manufacturing-composites-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **L3Harris** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Mason, OH |  |  | Dec 4 |
 | **Lockheed Martin** | [Manufacturing Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-intern?utm_source=github&utm_medium=internship-list) | Titusville, FL | $20.14–$28.15/hr |  | Nov 30 |
-| **Space Dynamics Laboratory** | [Quantum-Optical Technician Intern](https://spacejobs.now/jobs/space-dynamics-laboratory/quantum-optical-technician-intern?utm_source=github&utm_medium=internship-list) | North Logan, UT |  |  | Nov 30 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |
 | **Impulse Space** | [Manufacturing Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/impulse-space/manufacturing-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Spring 2027 | Nov 4 |
-| **Impulse Space** | [Manufacturing Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **United Launch Alliance** | [Weld Engineering Internship - Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/weld-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Decatur, AL |  | Summer 2027, freshmen-and-sophomores | Oct 30 |
 | **Inversion Space** | [Manufacturing Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/manufacturing-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 14 |
 | **Muon Space** | [Industrial Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/industrial-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr | Summer 2027 | Oct 3 |

@@ -5,7 +5,7 @@ description: "43 open mechanical, structures and thermal internships and co-ops 
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**43 open in the United States at 25 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Inversion Space. Updated 10 Dec 2026.**
+**43 open in the United States at 25 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Varda Space Industries. Updated 11 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

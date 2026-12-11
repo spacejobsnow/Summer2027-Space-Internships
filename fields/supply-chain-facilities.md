@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "19 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Virginia Space, Impulse Space, Ursa Major and more), updated daily."
+description: "18 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Impulse Space, Virginia Space, SpaceX and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**19 open in the United States at 11 companies, most at Rocket Lab, Virginia Space, Impulse Space, Ursa Major, SpaceX. Updated 10 Dec 2026.**
+**18 open in the United States at 11 companies, most at Rocket Lab, Impulse Space, Virginia Space, SpaceX, CesiumAstro. Updated 11 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -19,7 +19,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Impulse Space** | [Supply Chain Data Analytics Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-data-analytics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Nov 21 |
 | **Impulse Space** | [Supply Chain Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Astranis** | [Procurement Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/procurement-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Oct 29 |
-| **Ursa Major** | [2027 Summer Business Process & ERP Documentation Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-business-process-erp-documentation-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 22 |
 | **Ursa Major** | [2027 Summer Facilities & Capital Projects Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-facilities-capital-projects-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Oct 19 |
 | **Rocket Lab** | [Supply Chain Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $22–$25/hr | Summer 2027, with-housing | Oct 16 |
 | **Rocket Lab** | [Supply Chain Intern](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | with-housing | Oct 5 |
