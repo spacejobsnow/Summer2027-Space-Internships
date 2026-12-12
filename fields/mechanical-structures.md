@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "43 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab and more), updated daily."
+description: "42 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**43 open in the United States at 25 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Varda Space Industries. Updated 11 Dec 2026.**
+**42 open in the United States at 24 companies, most at Intuitive Machines, Astranis, Firefly Aerospace, Rocket Lab, Varda Space Industries. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -35,7 +35,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Venus Aerospace** | [Summer 2027 Internship](https://spacejobs.now/jobs/venus-aerospace/summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, TX | $26/hr to $30/hr | Summer 2027 | Nov 9 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Summer 2027, with-housing | Nov 2 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Spring 2027, with-housing | Nov 2 |
-| **Xona Space Systems** | [Mechanical Engineering Co-op](https://spacejobs.now/jobs/xona-space/mechanical-engineering-co-op?utm_source=github&utm_medium=internship-list) | Burlingame, California | $30–$45/hr |  | Oct 16 |
 | **Inversion Space** | [Avionics Mechanical Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/avionics-mechanical-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 15 |
 | **Inversion Space** | [Mechanical Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/mechanical-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 14 |
 | **Astra** | [2026 Winter/Spring Intern (Dec-Apr)](https://spacejobs.now/jobs/astra/2026-winter-spring-intern-dec-apr?utm_source=github&utm_medium=internship-list) | Alameda, CA | $22/hr | freshmen-and-sophomores | Oct 8 |

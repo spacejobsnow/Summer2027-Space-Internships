@@ -5,7 +5,7 @@ description: "23 open manufacturing internships and co-ops at space companies in
 
 # Manufacturing internships at space companies (2027)
 
-**23 open in the United States at 15 companies, most at Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries, L3Harris. Updated 11 Dec 2026.**
+**23 open in the United States at 15 companies, most at Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries, Intuitive Machines. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

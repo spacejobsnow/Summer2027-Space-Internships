@@ -5,7 +5,7 @@ description: "11 open space internships and co-ops in Maryland (Rocket Lab, Intu
 
 # Space and aerospace internships in Maryland (2027)
 
-**11 open at 4 companies, most at Rocket Lab, Intuitive Machines, Viasat, Johns Hopkins APL. Updated 11 Dec 2026.**
+**11 open at 4 companies, most at Rocket Lab, Intuitive Machines, Viasat, Johns Hopkins APL. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

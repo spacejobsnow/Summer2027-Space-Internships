@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "31 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, Impulse Space, SpaceX and more), updated daily."
+description: "30 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, SpaceX, Impulse Space and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**31 open in the United States at 19 companies, most at Astranis, CesiumAstro, Impulse Space, SpaceX, Muon Space. Updated 11 Dec 2026.**
+**30 open in the United States at 18 companies, most at Astranis, CesiumAstro, SpaceX, Impulse Space, Muon Space. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -40,7 +40,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Avionics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Avionics Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Pasadena, CA and 2 more |  | Summer 2027, with-housing, in-canada | Sep 17 |
-| **Vast** | [Emerging Talent - Electrical Engineering Internship](https://spacejobs.now/jobs/vast/emerging-talent-electrical-engineering-internship?utm_source=github&utm_medium=internship-list) | Long Beach, California | $35–$42/hr |  | Sep 10 |
 | **Johns Hopkins APL** | [2027 Co-op – Spacecraft Power Engineering](https://spacejobs.now/jobs/johns-hopkins-apl/2027-co-op-spacecraft-power-engineering?utm_source=github&utm_medium=internship-list) | Laurel, MD | $22.60/hr | with-housing | Aug 13 |
 | **SpaceX** | [Summer 2027 Silicon Engineering Internship/Co-op](https://spacejobs.now/jobs/spacex/summer-2027-silicon-engineering-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $30.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Aug 3 |
 | **SpaceX** | [Spring 2027 Silicon Engineering Internship/Co-op](https://spacejobs.now/jobs/spacex/spring-2027-silicon-engineering-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $30.00/hr | Spring 2027, freshmen-and-sophomores, with-housing | Aug 3 |
