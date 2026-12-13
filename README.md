@@ -2,13 +2,15 @@
 
 Every open internship and co-op at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list), a free job board for the space industry.
 
-**321 open in the United States, 374 in Europe, Canada and Asia-Pacific, at 76 companies. 153 name Summer 2027 so far. Updated 12 Dec 2026.**
+**321 open in the United States, 374 in Europe, Canada and Asia-Pacific, at 76 companies. 153 name Summer 2027 so far. Updated 13 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
 - United States: the table below
 - [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more (374 roles)
 - Graduating? Entry-level roles have their own list: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)
+- International students: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)
+- Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
 - The same list as data: [data/internships.json](data/internships.json) (CC BY 4.0)
 - Track your applications: [Space Internship Tracker 2027](https://west-jet-aee.notion.site/Space-Internship-Tracker-2027-41aa3227c17f80eea5b6e2c782d07180), a free Notion template with every company on this list and the deadlines
 

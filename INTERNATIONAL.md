@@ -1,6 +1,6 @@
 # Space internships in Europe, Canada and Asia-Pacific
 
-374 open internships, traineeships and student roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list). Updated 12 Dec 2026.
+374 open internships, traineeships and student roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list). Updated 13 Dec 2026.
 
 [Back to the United States list](README.md)
 

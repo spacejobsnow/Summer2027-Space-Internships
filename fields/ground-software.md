@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "39 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Impulse Space, Reflect Orbital and more), updated daily."
+description: "39 open software and it internships and co-ops at space companies in the US (Astranis, Varda Space Industries, Reflect Orbital, Viasat and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**39 open in the United States at 25 companies, most at Varda Space Industries, Astranis, Impulse Space, Reflect Orbital, Muon Space. Updated 12 Dec 2026.**
+**39 open in the United States at 25 companies, most at Astranis, Varda Space Industries, Reflect Orbital, Viasat, Lunar Outpost. Updated 13 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
