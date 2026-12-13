@@ -1,6 +1,6 @@
 ---
 title: "Ursa Major internships 2027: open roles, pay and how to apply"
-description: "7 open Ursa Major internships and co-ops in the US (Business and programs; Propulsion; Software and IT), updated daily."
+description: "7 open Ursa Major internships and co-ops in the US (Business and programs; Propulsion; Supply chain and facilities), updated daily."
 ---
 
 # Ursa Major internships (2027)

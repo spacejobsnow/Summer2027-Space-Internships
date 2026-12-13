@@ -1,6 +1,6 @@
 ---
 title: "Planet internships 2027: open roles, pay and how to apply"
-description: "7 open Planet internships and co-ops in the US (Business and programs; Software and IT; Systems, integration and test), updated daily."
+description: "7 open Planet internships and co-ops in the US (Business and programs; Supply chain and facilities; Systems, integration and test), updated daily."
 ---
 
 # Planet internships (2027)

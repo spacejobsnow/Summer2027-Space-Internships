@@ -1,6 +1,6 @@
 ---
 title: "Eutelsat internships 2027: open roles, pay and how to apply"
-description: "6 open Eutelsat internships and co-ops outside the US (RF, communications and payloads; Systems, integration and test; Quality and mission assurance), updated daily."
+description: "6 open Eutelsat internships and co-ops outside the US (RF, communications and payloads; Systems, integration and test; Supply chain and facilities), updated daily."
 ---
 
 # Eutelsat internships (2027)
