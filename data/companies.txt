@@ -1,23 +1,24 @@
-European Space Agency (ESA)	esa	164
 CNES (French space agency)	cnes	57
 Thales Alenia Space	thales-alenia-space	53
 Astranis	astranis	37
-Rocket Lab	rocket-lab	30
-German Aerospace Center (DLR)	dlr	28
+German Aerospace Center (DLR)	dlr	35
+Rocket Lab	rocket-lab	29
 Firefly Aerospace	firefly-aerospace	24
+OHB	ohb	23
 Rocket Factory Augsburg	rocket-factory-augsburg	21
 Intuitive Machines	intuitive-machines	21
 Varda Space Industries	varda	16
-OHB	ohb	14
 SpaceX	spacex	13
 CesiumAstro	cesiumastro	11
-Impulse Space	impulse-space	11
 Muon Space	muon-space	11
+Impulse Space	impulse-space	10
+Constellr	constellr	10
 Lunar Outpost	lunar-outpost	10
 Virginia Space	virginia-space	10
+Planet	planet	9
 Apex	apex	9
+Isar Aerospace	isar-aerospace	8
 The Exploration Company	the-exploration-company	8
-Planet	planet	7
 Ursa Major	ursa-major	7
 Iridium	iridium	7
 Viasat	viasat	7
@@ -28,4 +29,5 @@ Eutelsat	eutelsat	6
 Inversion Space	inversion-space	6
 Lockheed Martin	lockheed-martin	5
 Spaceium	spaceium	5
+European Space Agency (ESA)	esa	5
 Reflect Orbital	reflect-orbital	5

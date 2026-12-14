@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "23 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries and more), updated daily."
+description: "25 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, L3Harris, Rocket Lab, Astranis and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**23 open in the United States at 15 companies, most at Firefly Aerospace, Rocket Lab, Astranis, Varda Space Industries, Muon Space. Updated 13 Dec 2026.**
+**25 open in the United States at 14 companies, most at Firefly Aerospace, L3Harris, Rocket Lab, Astranis, Varda Space Industries. Updated 14 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -22,11 +22,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Manufacturing Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-intern?utm_source=github&utm_medium=internship-list) | Titusville, FL | $20.14–$28.15/hr |  | Nov 30 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |
-| **Impulse Space** | [Manufacturing Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/impulse-space/manufacturing-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Spring 2027 | Nov 4 |
 | **United Launch Alliance** | [Weld Engineering Internship - Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/weld-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Decatur, AL |  | Summer 2027, freshmen-and-sophomores | Oct 30 |
 | **Inversion Space** | [Manufacturing Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/manufacturing-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 14 |
+| **L3Harris** | [Manufacturing Engineering Intern (Salt Lake City, UT)](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern-salt-lake-city-ut?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT | $22–$40.50/hr |  | Oct 6 |
 | **Muon Space** | [Industrial Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/industrial-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr | Summer 2027 | Oct 3 |
 | **Varda Space Industries** | [Manufacturing Engineering Internship - Summer 2027](https://spacejobs.now/jobs/varda/manufacturing-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 1 |
+| **L3Harris** | [Intern, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
+| **L3Harris** | [Intern, Manufacturing Engineering (Tempe, AZ)](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering-tempe-az?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
 | **Astranis** | [Harness Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/harness-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 19 |
 | **Astranis** | [Propulsion Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 18 |
 | **Astranis** | [Propulsion Manufacturing Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 18 |

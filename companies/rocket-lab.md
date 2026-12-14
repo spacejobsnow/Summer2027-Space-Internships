@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab internships 2027: open roles, pay and how to apply"
-description: "30 open Rocket Lab internships and co-ops (28 in the US) (Propulsion; Supply chain and facilities; Business and programs), updated daily."
+description: "29 open Rocket Lab internships and co-ops (28 in the US) (Supply chain and facilities; Propulsion; Business and programs), updated daily."
 ---
 
 # Rocket Lab internships (2027)
 
-**30 open, 28 of them in the United States. Updated 13 Dec 2026.**
+**29 open, 28 of them in the United States. Updated 14 Dec 2026.**
 
 How Rocket Lab's internship program works, who may apply and when: [Rocket Lab internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -42,4 +42,3 @@ How Rocket Lab's internship program works, who may apply and when: [Rocket Lab i
 | **Rocket Lab** | [Fluid Component Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/fluid-component-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Combustion Devices Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/combustion-devices-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Additive Manufacturing Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
-| **Rocket Lab** | [Ground Systems Engineering Intern](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Auckland, New Zealand |  | in-new-zealand | Aug 3 |

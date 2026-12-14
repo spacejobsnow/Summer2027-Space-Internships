@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "39 open software and it internships and co-ops at space companies in the US (Astranis, Varda Space Industries, Lunar Outpost, Intuitive Machines and more), updated daily."
+description: "38 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Reflect Orbital, Apex and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**39 open in the United States at 25 companies, most at Astranis, Varda Space Industries, Lunar Outpost, Intuitive Machines, Apex. Updated 13 Dec 2026.**
+**38 open in the United States at 24 companies, most at Varda Space Industries, Astranis, Reflect Orbital, Apex, Muon Space. Updated 14 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Iridium** | [Business Systems Internship - Summer 2027](https://spacejobs.now/jobs/iridium/business-systems-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 11 |
-| **Planet** | [Intern, Software Engineer - Enterprise AI](https://spacejobs.now/jobs/planet/intern-software-engineer-enterprise-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40/hr |  | Dec 11 |
 | **Iridium** | [Data Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/data-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **Viasat** | [Software Engineer Intern](https://spacejobs.now/jobs/viasat/software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 8 |
 | **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 7 |
