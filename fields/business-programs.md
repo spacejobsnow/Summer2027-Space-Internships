@@ -5,7 +5,7 @@ description: "44 open business and programs internships and co-ops at space comp
 
 # Business and programs internships at space companies (2027)
 
-**44 open in the United States at 18 companies, most at Iridium, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space, Voyager Technologies. Updated 14 Dec 2026.**
+**44 open in the United States at 18 companies, most at Iridium, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space, Ursa Major. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

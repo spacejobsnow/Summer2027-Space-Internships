@@ -5,7 +5,7 @@ description: "154 open space internships and co-ops in California (Astranis, Roc
 
 # Space and aerospace internships in California (2027)
 
-**154 open at 24 companies, most at Astranis, Rocket Lab, Varda Space Industries, Impulse Space, Apex. Updated 14 Dec 2026.**
+**154 open at 24 companies, most at Astranis, Rocket Lab, Varda Space Industries, Impulse Space, Apex. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/california?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
