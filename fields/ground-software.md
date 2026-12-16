@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "38 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Reflect Orbital, Viasat and more), updated daily."
+description: "39 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Lockheed Martin, Viasat and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**38 open in the United States at 24 companies, most at Varda Space Industries, Astranis, Reflect Orbital, Viasat, Lunar Outpost. Updated 16 Dec 2026.**
+**39 open in the United States at 25 companies, most at Varda Space Industries, Astranis, Lockheed Martin, Viasat, Reflect Orbital. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,13 +13,15 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 14 |
 | **Iridium** | [Business Systems Internship - Summer 2027](https://spacejobs.now/jobs/iridium/business-systems-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 11 |
+| **Planet** | [Intern, Software Engineer - Enterprise AI](https://spacejobs.now/jobs/planet/intern-software-engineer-enterprise-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40/hr |  | Dec 11 |
 | **Iridium** | [Data Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/data-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **Viasat** | [Software Engineer Intern](https://spacejobs.now/jobs/viasat/software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 8 |
-| **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 7 |
 | **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Starfish Space** | [Software Engineering Intern](https://spacejobs.now/jobs/starfish-space/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
+| **Lockheed Martin** | [IT Project Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/it-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Nov 27 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Software Engineer, Test Automation Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineer-test-automation-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |
 | **Intuitive Machines** | [Simulation and Modeling Software Intern](https://spacejobs.now/jobs/intuitive-machines/simulation-and-modeling-software-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
@@ -39,7 +41,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Voyager Technologies** | [2027 Software Engineering Intern](https://spacejobs.now/jobs/voyager/2027-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Astranis** | [Mission Applications Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/mission-applications-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Reflect Orbital** | [Ground Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/ground-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |
-| **Muon Space** | [Junior Help Desk Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/junior-help-desk-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Software Engineer - Enterprise Systems Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-enterprise-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Astranis** | [Software Engineer Backend Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-backend-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Lunar Outpost** | [Ground Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/ground-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, Colorado | $24.00/hr | Summer 2027 | Sep 21 |

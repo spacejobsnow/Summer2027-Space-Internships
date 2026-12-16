@@ -1,11 +1,11 @@
 ---
 title: "Astranis internships 2027: open roles, pay and how to apply"
-description: "37 open Astranis internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Mechanical, structures and thermal), updated daily."
+description: "35 open Astranis internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # Astranis internships (2027)
 
-**37 open in the United States. Updated 16 Dec 2026.**
+**35 open in the United States. Updated 16 Dec 2026.**
 
 How Astranis's internship program works, who may apply and when: [Astranis internships on SpaceJobs.Now](https://spacejobs.now/employers/astranis/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -29,7 +29,6 @@ How Astranis's internship program works, who may apply and when: [Astranis inter
 | **Astranis** | [Supplier Quality Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/supplier-quality-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Astranis** | [FPGA Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [FPGA Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
-| **Astranis** | [Antenna Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/antenna-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Electrical Reliability Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-reliability-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Power Electronics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/power-electronics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Avionics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
@@ -43,7 +42,6 @@ How Astranis's internship program works, who may apply and when: [Astranis inter
 | **Astranis** | [Assembly, Integration, and Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 21 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 21 |
 | **Astranis** | [Harness Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/harness-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 19 |
-| **Astranis** | [Environmental Test Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/environmental-test-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 19 |
 | **Astranis** | [Propulsion Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 18 |
 | **Astranis** | [Propulsion Manufacturing Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 18 |
 | **Astranis** | [Network Planning Sales Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/network-planning-sales-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, California | $29.00/hr | Winter 2027 | Sep 18 |

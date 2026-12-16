@@ -1,11 +1,11 @@
 ---
 title: "Apex internships 2027: open roles, pay and how to apply"
-description: "9 open Apex internships and co-ops in the US (Systems, integration and test; Flight software and GNC; Software and IT), updated daily."
+description: "8 open Apex internships and co-ops in the US (Systems, integration and test; Flight software and GNC; Software and IT), updated daily."
 ---
 
 # Apex internships (2027)
 
-**9 open in the United States. Updated 16 Dec 2026.**
+**8 open in the United States. Updated 16 Dec 2026.**
 
 How Apex's internship program works, who may apply and when: [Apex internships on SpaceJobs.Now](https://spacejobs.now/employers/apex/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,6 @@ How Apex's internship program works, who may apply and when: [Apex internships o
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Apex** | [Software Engineering, Operating Systems Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-operating-systems-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Flight Software Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/apex/flight-software-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 25 |
 | **Apex** | [Software Engineer, Test Automation Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineer-test-automation-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |
 | **Apex** | [Mechanical Ground Systems Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/apex/mechanical-ground-systems-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 24 |

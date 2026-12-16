@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "31 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, CesiumAstro, Rendezvous Robotics and more), updated daily."
+description: "33 open space internships and co-ops in Colorado (Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**31 open at 8 companies, most at Lunar Outpost, Ursa Major, CesiumAstro, Rendezvous Robotics, United Launch Alliance. Updated 16 Dec 2026.**
+**33 open at 8 companies, most at Lunar Outpost, Ursa Major, CesiumAstro, Lockheed Martin, Rendezvous Robotics. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Ursa Major** | [2027 Summer Accounting Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-accounting-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Dec 11 |
+| **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $22.66–$35.19/hr |  | Dec 10 |
 | **BAE Systems Space & Mission Systems** | [Tactical Solutions Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/tactical-solutions-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Westminster, CO | $26.50–$35.75/hr | Summer 2027, freshmen-and-sophomores | Dec 9 |
+| **Lockheed Martin** | [Post Grad Student - Technical - N5](https://spacejobs.now/jobs/lockheed-martin/post-grad-student-technical-n5?utm_source=github&utm_medium=internship-list) | Englewood, CO | $30.16–$40.67/hr |  | Dec 8 |
+| **Lockheed Martin** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $22.66–$31.67/hr |  | Dec 8 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Summer 2027 | Dec 2 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |

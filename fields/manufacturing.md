@@ -5,7 +5,7 @@ description: "25 open manufacturing internships and co-ops at space companies in
 
 # Manufacturing internships at space companies (2027)
 
-**25 open in the United States at 14 companies, most at Firefly Aerospace, L3Harris, Astranis, Rocket Lab, Varda Space Industries. Updated 16 Dec 2026.**
+**25 open in the United States at 13 companies, most at Firefly Aerospace, L3Harris, Astranis, Rocket Lab, Varda Space Industries. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Northrop Grumman** | [2027 Material Process Engineer Intern- Redondo Beach CA](https://spacejobs.now/jobs/northrop-grumman/2027-material-process-engineer-intern-redondo-beach-ca?utm_source=github&utm_medium=internship-list) | Redondo Beach, CA | $21.50–$39.00/hr |  | Dec 8 |
+| **Lockheed Martin** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $22.66–$31.67/hr |  | Dec 8 |
 | **Firefly Aerospace** | [Internship - Electrical Components Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-components-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing - (Machine Shop) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-machine-shop-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Propulsion Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |

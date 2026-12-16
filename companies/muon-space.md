@@ -1,11 +1,11 @@
 ---
 title: "Muon Space internships 2027: open roles, pay and how to apply"
-description: "11 open Muon Space internships and co-ops in the US (Business and programs; Avionics and electrical; Systems, integration and test), updated daily."
+description: "10 open Muon Space internships and co-ops in the US (Systems, integration and test; Avionics and electrical; Business and programs), updated daily."
 ---
 
 # Muon Space internships (2027)
 
-**11 open in the United States. Updated 16 Dec 2026.**
+**10 open in the United States. Updated 16 Dec 2026.**
 
 How Muon Space's internship program works, who may apply and when: [Muon Space internships on SpaceJobs.Now](https://spacejobs.now/employers/muon-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -23,4 +23,3 @@ How Muon Space's internship program works, who may apply and when: [Muon Space i
 | **Muon Space** | [Thermal Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/thermal-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40/hr | Summer 2027 | Sep 30 |
 | **Muon Space** | [Legal Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/legal-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Remote (United States) | $50/hr | Summer 2027 | Sep 30 |
 | **Muon Space** | [Mission Architecture Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/mission-architecture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40/hr | Summer 2027 | Sep 30 |
-| **Muon Space** | [Junior Help Desk Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/junior-help-desk-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40/hr | Summer 2027 | Sep 23 |

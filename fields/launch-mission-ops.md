@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations internships at space companies (2027)"
-description: "11 open launch and mission operations internships and co-ops at space companies in the US (Intuitive Machines, Firefly Aerospace, Varda Space Industries, Planet and more), updated daily."
+description: "11 open launch and mission operations internships and co-ops at space companies in the US (Firefly Aerospace, Intuitive Machines, Omitron, Planet and more), updated daily."
 ---
 
 # Launch and mission operations internships at space companies (2027)
 
-**11 open in the United States at 7 companies, most at Intuitive Machines, Firefly Aerospace, Varda Space Industries, Planet, Reflect Orbital. Updated 16 Dec 2026.**
+**11 open in the United States at 7 companies, most at Firefly Aerospace, Intuitive Machines, Omitron, Planet, ASRC Federal. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/launch-mission-ops?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  |  | Dec 15 |
 | **Planet** | [Intern, Space Operations - Collection Planning](https://spacejobs.now/jobs/planet/intern-space-operations-collection-planning?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40/hr |  | Dec 11 |
 | **Firefly Aerospace** | [Internship - Launch Site Development - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-development-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Launch Site - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-summer-2027?utm_source=github&utm_medium=internship-list) | Vandenberg AFB, CA |  | Summer 2027 | Dec 7 |
@@ -21,6 +22,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Lunar Lander Mission Operations Intern](https://spacejobs.now/jobs/intuitive-machines/lunar-lander-mission-operations-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=internship-list) | Remote (United States) | $28/hr |  | Oct 9 |
-| **Varda Space Industries** | [Mission Operations Internship - Summer 2027](https://spacejobs.now/jobs/varda/mission-operations-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $37.00/hr | Summer 2027, with-housing | Oct 1 |
 | **Virginia Space** | [Technical Operations Engineer Intern](https://spacejobs.now/jobs/virginia-space/technical-operations-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Reflect Orbital** | [Mission Operations Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/mission-operations-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |

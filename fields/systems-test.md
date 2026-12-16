@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "42 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Lunar Outpost, Intuitive Machines and more), updated daily."
+description: "41 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Apex, Lunar Outpost and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**42 open in the United States at 21 companies, most at Astranis, Firefly Aerospace, Lunar Outpost, Intuitive Machines, Apex. Updated 16 Dec 2026.**
+**41 open in the United States at 21 companies, most at Astranis, Firefly Aerospace, Apex, Lunar Outpost, Intuitive Machines. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -50,7 +50,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Assembly, Integration, and Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 21 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 21 |
 | **Lunar Outpost** | [Test Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, Colorado | $24.00/hr | Summer 2027 | Sep 21 |
-| **Astranis** | [Environmental Test Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/environmental-test-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 19 |
 | **Rocket Lab** | [Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Lunar Outpost** | [Simulation Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/simulation-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, Colorado | $24.00/hr | Summer 2027 | Sep 15 |
 | **Apex** | [Avionics Test Engineering Internship (Spring 2027)](https://spacejobs.now/jobs/apex/avionics-test-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Spring 2027 | Sep 9 |

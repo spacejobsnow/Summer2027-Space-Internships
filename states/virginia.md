@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "19 open space internships and co-ops in Virginia (Virginia Space, Iridium, Rocket Lab, Elveo Mobile and more), updated daily."
+description: "21 open space internships and co-ops in Virginia (Virginia Space, Iridium, Rocket Lab, Elveo Mobile and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**19 open at 7 companies, most at Virginia Space, Iridium, Rocket Lab, Elveo Mobile, National Radio Astronomy Observatory. Updated 16 Dec 2026.**
+**21 open at 7 companies, most at Virginia Space, Iridium, Rocket Lab, Elveo Mobile, HawkEye 360. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
 | **Iridium** | [Market Research Analyst Internship - Summer 2027](https://spacejobs.now/jobs/iridium/market-research-analyst-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 11 |
 | **Iridium** | [Product Management (Sales & Marketing) Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 10 |
+| **Iridium** | [Product Management Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | with-housing | Dec 4 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |

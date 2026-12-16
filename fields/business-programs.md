@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "44 open business and programs internships and co-ops at space companies in the US (Iridium, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space and more), updated daily."
+description: "45 open business and programs internships and co-ops at space companies in the US (Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Virginia Space and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**44 open in the United States at 18 companies, most at Iridium, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Virginia Space, Ursa Major. Updated 16 Dec 2026.**
+**45 open in the United States at 19 companies, most at Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Virginia Space, Planet. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,14 +13,16 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
 | **Planet** | [Intern, Finance & Accounting](https://spacejobs.now/jobs/planet/intern-finance-accounting?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$40/hr |  | Dec 11 |
-| **Ursa Major** | [2027 Summer Accounting Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-accounting-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr |  | Dec 11 |
 | **Iridium** | [Market Research Analyst Internship - Summer 2027](https://spacejobs.now/jobs/iridium/market-research-analyst-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 11 |
 | **Planet** | [Intern, Financial Planning & Analysis](https://spacejobs.now/jobs/planet/intern-financial-planning-analysis?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 10 |
 | **Planet** | [Intern, Content Marketing (Customer Storytelling)](https://spacejobs.now/jobs/planet/intern-content-marketing-customer-storytelling?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 10 |
 | **Iridium** | [Accounting Internship - Summer 2027](https://spacejobs.now/jobs/iridium/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **Iridium** | [Product Management (Sales & Marketing) Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 10 |
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
+| **Lockheed Martin** | [Project Management Intern](https://spacejobs.now/jobs/lockheed-martin/project-management-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 8 |
+| **Iridium** | [Product Management Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Task Order Management Intern](https://spacejobs.now/jobs/jpl/task-order-management-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 8 |
 | **Firefly Aerospace** | [Internship - Accounting - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-accounting-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Human Resources - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-human-resources-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
@@ -46,7 +48,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Virginia Space** | [Project Management Intern](https://spacejobs.now/jobs/virginia-space/project-management-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Virginia Space** | [Human Resources Intern](https://spacejobs.now/jobs/virginia-space/human-resources-intern?utm_source=github&utm_medium=internship-list) | Norfolk, VA | $22/hr |  | Sep 30 |
 | **Virginia Space** | [Financial Analyst Intern](https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Sep 29 |
 | **Voyager Technologies** | [2027 Accounting / Finance Intern](https://spacejobs.now/jobs/voyager/2027-accounting-finance-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Voyager Technologies** | [2027 Growth & Business Development Intern](https://spacejobs.now/jobs/voyager/2027-growth-business-development-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Voyager Technologies** | [2027 Government Relations Intern](https://spacejobs.now/jobs/voyager/2027-government-relations-intern?utm_source=github&utm_medium=internship-list) | Washington, DC | $23.50–$30.00/hr |  | Sep 28 |

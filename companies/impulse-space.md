@@ -1,11 +1,11 @@
 ---
 title: "Impulse Space internships 2027: open roles, pay and how to apply"
-description: "10 open Impulse Space internships and co-ops in the US (Systems, integration and test; Supply chain and facilities; Avionics and electrical), updated daily."
+description: "11 open Impulse Space internships and co-ops in the US (Systems, integration and test; Supply chain and facilities; Software and IT), updated daily."
 ---
 
 # Impulse Space internships (2027)
 
-**10 open in the United States. Updated 16 Dec 2026.**
+**11 open in the United States. Updated 16 Dec 2026.**
 
 How Impulse Space's internship program works, who may apply and when: [Impulse Space internships on SpaceJobs.Now](https://spacejobs.now/employers/impulse-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -23,3 +23,4 @@ How Impulse Space's internship program works, who may apply and when: [Impulse S
 | **Impulse Space** | [Development Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/development-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Supply Chain Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
+| **Impulse Space** | [Propulsion Test Engineering Intern (Mojave - Summer 2027)](https://spacejobs.now/jobs/impulse-space/propulsion-test-engineering-intern-mojave-summer-2027?utm_source=github&utm_medium=internship-list) | Mojave, California | $30/hr | Summer 2027 | Oct 30 |

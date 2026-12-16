@@ -1,11 +1,11 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "23 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Business and programs; Supply chain and facilities), updated daily."
+description: "24 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Supply chain and facilities; Software and IT), updated daily."
 ---
 
 # OHB internships (2027)
 
-**23 open. Updated 16 Dec 2026.**
+**24 open. Updated 16 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,7 @@ How OHB's internship program works, who may apply and when: [OHB internships on 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **OHB** | [Intern (m/f/d)](https://spacejobs.now/jobs/ohb/intern-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Dec 14 |
 | **OHB** | [Bachelor’s or Master’s Student (m/f/d) in Materials Science and Metal Forming](https://spacejobs.now/jobs/ohb/bachelor-s-or-master-s-student-m-f-d-in-materials-science-and-metal-forming?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Dec 4 |
 | **OHB** | [Working Student (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Dec 2 |
 | **OHB** | [Intern in Digitalization (m/f/d) - copy](https://spacejobs.now/jobs/ohb/intern-in-digitalization-m-f-d-copy?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Dec 1 |
