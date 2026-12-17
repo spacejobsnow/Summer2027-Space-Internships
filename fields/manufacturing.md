@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "25 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, L3Harris, Astranis, Rocket Lab and more), updated daily."
+description: "24 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, L3Harris, Astranis, Rocket Lab and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**25 open in the United States at 13 companies, most at Firefly Aerospace, L3Harris, Astranis, Rocket Lab, Varda Space Industries. Updated 16 Dec 2026.**
+**24 open in the United States at 13 companies, most at Firefly Aerospace, L3Harris, Astranis, Rocket Lab, Varda Space Industries. Updated 17 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -19,7 +19,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Propulsion Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Structures Manufacturing (Composites) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-structures-manufacturing-composites-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **L3Harris** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Mason, OH |  |  | Dec 4 |
-| **Lockheed Martin** | [Manufacturing Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-intern?utm_source=github&utm_medium=internship-list) | Titusville, FL | $20.14–$28.15/hr |  | Nov 30 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |
 | **United Launch Alliance** | [Weld Engineering Internship - Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/weld-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Decatur, AL |  | Summer 2027, freshmen-and-sophomores | Oct 30 |

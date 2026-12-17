@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance internships at space companies (2027)"
-description: "7 open quality and mission assurance internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Varda Space Industries, Lockheed Martin and more), updated daily."
+description: "7 open quality and mission assurance internships and co-ops at space companies in the US (Astranis, Virginia Space, Rocket Lab, Varda Space Industries and more), updated daily."
 ---
 
 # Quality and mission assurance internships at space companies (2027)
 
-**7 open in the United States at 6 companies, most at Astranis, Firefly Aerospace, Varda Space Industries, Lockheed Martin, Virginia Space. Updated 16 Dec 2026.**
+**7 open in the United States at 6 companies, most at Astranis, Virginia Space, Rocket Lab, Varda Space Industries, Lockheed Martin. Updated 17 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/quality-safety?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "30 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, Impulse Space, Muon Space and more), updated daily."
+description: "31 open avionics and electrical internships and co-ops at space companies in the US (Astranis, CesiumAstro, SpaceX, Muon Space and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**30 open in the United States at 18 companies, most at Astranis, CesiumAstro, Impulse Space, Muon Space, SpaceX. Updated 16 Dec 2026.**
+**31 open in the United States at 19 companies, most at Astranis, CesiumAstro, SpaceX, Muon Space, Impulse Space. Updated 17 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Hardware Engineering Internship - Marlborough, MA](https://spacejobs.now/jobs/redwire/hardware-engineering-internship-marlborough-ma?utm_source=github&utm_medium=internship-list) | Marlborough, MA | $28.00–$36.00/hr |  | Dec 16 |
 | **Frontgrade Technologies** | [Electronics Engineer Intern](https://spacejobs.now/jobs/frontgrade/electronics-engineer-intern?utm_source=github&utm_medium=internship-list) | Hauppauge, NY | $30–$39/hr |  | Dec 8 |
 | **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |

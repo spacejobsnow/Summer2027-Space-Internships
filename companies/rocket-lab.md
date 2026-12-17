@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab internships 2027: open roles, pay and how to apply"
-description: "28 open Rocket Lab internships and co-ops (27 in the US) (Propulsion; Supply chain and facilities; Business and programs), updated daily."
+description: "27 open Rocket Lab internships and co-ops (26 in the US) (Propulsion; Business and programs; Supply chain and facilities), updated daily."
 ---
 
 # Rocket Lab internships (2027)
 
-**28 open, 27 of them in the United States. Updated 16 Dec 2026.**
+**27 open, 26 of them in the United States. Updated 17 Dec 2026.**
 
 How Rocket Lab's internship program works, who may apply and when: [Rocket Lab internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ How Rocket Lab's internship program works, who may apply and when: [Rocket Lab i
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Rocket Lab** | [Flight Software Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $30.00/hr | Summer 2027, with-housing | Dec 11 |
-| **Rocket Lab** | [RF Design Intern](https://spacejobs.now/jobs/rocket-lab/rf-design-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28/hr |  | Dec 1 |
 | **Rocket Lab** | [Total Rewards Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/total-rewards-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Nov 19 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Summer 2027, with-housing | Nov 2 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD | $25.00/hr | Spring 2027, with-housing | Nov 2 |

@@ -1,11 +1,11 @@
 ---
 title: "German Aerospace Center (DLR) internships 2027: open roles, pay and how to apply"
-description: "33 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Science, imaging and Earth data; Systems, integration and test), updated daily."
+description: "33 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Mechanical, structures and thermal; Systems, integration and test), updated daily."
 ---
 
 # German Aerospace Center (DLR) internships (2027)
 
-**33 open. Updated 16 Dec 2026.**
+**33 open. Updated 17 Dec 2026.**
 
 How German Aerospace Center (DLR)'s internship program works, who may apply and when: [German Aerospace Center (DLR) internships on SpaceJobs.Now](https://spacejobs.now/employers/dlr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,7 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **German Aerospace Center (DLR)** | [Student/in (w/m/d) - Grafik und Social Media](https://spacejobs.now/jobs/dlr/student-in-w-m-d-grafik-und-social-media?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 17 |
 | **German Aerospace Center (DLR)** | [Master Thesis student (f/m/d) Space Datacenters and Edge Computing](https://spacejobs.now/jobs/dlr/master-thesis-student-f-m-d-space-datacenters-and-edge-computing?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 11 |
 | **German Aerospace Center (DLR)** | [Masterstudent/in (w/m/d) Satelliten-basierte Datacenters und Edge Computing](https://spacejobs.now/jobs/dlr/masterstudent-in-w-m-d-satelliten-basierte-datacenters-und-edge-computing?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 11 |
 | **German Aerospace Center (DLR)** | [Praktikant (Geo-) Informatik - Softwareentwicklung und Datenintegration (w/m/d)](https://spacejobs.now/jobs/dlr/praktikant-geo-informatik-softwareentwicklung-und-datenintegration-w-m-d?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Dec 5 |
@@ -24,7 +25,6 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 | **German Aerospace Center (DLR)** | [Studentische Tätigkeit - Konstruktion, Betrieb und Auswertung eines Crawford Strand Burners Designs](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-betrieb-und-auswertung-eines-crawford-strand-burners?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  | in-germany | Nov 6 |
 | **German Aerospace Center (DLR)** | [Bachelorthesis (f/m/x) - Sensor Highlighting on Airplanes in AR](https://spacejobs.now/jobs/dlr/bachelorthesis-f-m-x-sensor-highlighting-on-airplanes-in-ar?utm_source=github&utm_medium=internship-list) | Braunschweig, Germany |  | in-germany | Nov 6 |
 | **German Aerospace Center (DLR)** | [Student/in Masterarbeit (w/m/d) - Entwicklung eines Flugzustandsschätzers](https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-entwicklung-eines-flugzustandsschatzers?utm_source=github&utm_medium=internship-list) | Lampoldshausen, Germany |  | in-germany | Nov 4 |
-| **German Aerospace Center (DLR)** | [Werkstudent/in (w/m/d) - Natur- oder Geowissenschaften](https://spacejobs.now/jobs/dlr/werkstudent-in-w-m-d-natur-oder-geowissenschaften?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Nov 3 |
 | **German Aerospace Center (DLR)** | [Masterthesis (f/m/x) - Neural Horizon Mapping](https://spacejobs.now/jobs/dlr/masterthesis-f-m-x-neural-horizon-mapping?utm_source=github&utm_medium=internship-list) | Braunschweig, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Student/in (w/m/d) - Entwicklung MEMS Temperaturschalter für Kryogenen Bereich](https://spacejobs.now/jobs/dlr/student-in-w-m-d-entwicklung-mems-temperaturschalter-fur-kryogenen-bereich?utm_source=github&utm_medium=internship-list) | Ulm, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Master's thesis (m/f/x) - Design of a diode laser](https://spacejobs.now/jobs/dlr/master-s-thesis-m-f-x-design-of-a-diode-laser?utm_source=github&utm_medium=internship-list) | Hamburg, Germany |  | graduate-students, in-germany | Oct 31 |
@@ -42,7 +42,7 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 | **German Aerospace Center (DLR)** | [Elec. Engineering/Physics/Computer Science Internship/Master Thesis Student (MAC Methods) (m/f/d)](https://spacejobs.now/jobs/dlr/elec-engineering-physics-computer-science-internship-master-thesis-student-mac-methods-m?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Master Thesis: Comparison of Bayesian Estimators for random access UWB positioning](https://spacejobs.now/jobs/dlr/master-thesis-comparison-of-bayesian-estimators-for-random-access-uwb-positioning?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Masterstudent/in (w/m/d) - Physik/Luft- und Raumfahrttechnik](https://spacejobs.now/jobs/dlr/masterstudent-in-w-m-d-physik-luft-und-raumfahrttechnik?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Oct 31 |
-| **German Aerospace Center (DLR)** | [Masterarbeit (w/m/d): Missions Engineering](https://spacejobs.now/jobs/dlr/masterarbeit-w-m-d-missions-engineering?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Oct 31 |
-| **German Aerospace Center (DLR)** | [Masterarbeit zur Untersuchung von Wellenfrontmessverfahren eines Laserstrahls (w/m/d)](https://spacejobs.now/jobs/dlr/masterarbeit-zur-untersuchung-von-wellenfrontmessverfahren-eines-laserstrahls-w-m-d?utm_source=github&utm_medium=internship-list) | Stuttgart, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Internship/Master thesis (f/m/x): Automatization of flight software quality checks using AI](https://spacejobs.now/jobs/dlr/internship-master-thesis-f-m-x-automatization-of-flight-software-quality-checks-using-ai?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Oct 31 |
 | **German Aerospace Center (DLR)** | [Praktikum/Masterarbeit (w/m/d): Automatisierung der Qualitätskontrolle von Flugsoftware durch KI](https://spacejobs.now/jobs/dlr/praktikum-masterarbeit-w-m-d-automatisierung-der-qualitatskontrolle-von-flugsoftware?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Oct 31 |
+| **German Aerospace Center (DLR)** | [Masterarbeit (w/m/d): Missions Engineering](https://spacejobs.now/jobs/dlr/masterarbeit-w-m-d-missions-engineering?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | in-germany | Oct 31 |
+| **German Aerospace Center (DLR)** | [Masterarbeit zur Untersuchung von Wellenfrontmessverfahren eines Laserstrahls (w/m/d)](https://spacejobs.now/jobs/dlr/masterarbeit-zur-untersuchung-von-wellenfrontmessverfahren-eines-laserstrahls-w-m-d?utm_source=github&utm_medium=internship-list) | Stuttgart, Germany |  | in-germany | Oct 31 |

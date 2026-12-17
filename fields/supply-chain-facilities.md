@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "17 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Impulse Space, Firefly Aerospace, Varda Space Industries and more), updated daily."
+description: "16 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Impulse Space, Astranis, Virginia Space and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**17 open in the United States at 12 companies, most at Rocket Lab, Impulse Space, Firefly Aerospace, Varda Space Industries, Ursa Major. Updated 16 Dec 2026.**
+**16 open in the United States at 11 companies, most at Rocket Lab, Impulse Space, Astranis, Virginia Space, Varda Space Industries. Updated 17 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -29,4 +29,3 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **CesiumAstro** | [Summer 2027 - Supply Chain Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-supply-chain-internship?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 16 |
 | **Rocket Lab** | [Indirect Procurement Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/indirect-procurement-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Sep 11 |
 | **SpaceX** | [Spring 2027 Civil Engineering Internship](https://spacejobs.now/jobs/spacex/spring-2027-civil-engineering-internship?utm_source=github&utm_medium=internship-list) | Flexible | $28.00/hr | Spring 2027, freshmen-and-sophomores, with-housing | Aug 3 |
-| **GITAI** | [Startup Operator Apprentice, Intern / Co-op](https://spacejobs.now/jobs/gitai/startup-operator-apprentice-intern-co-op?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $22–$25/hr |  | Aug 1 |

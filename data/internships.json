@@ -1,8 +1,142 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "internships": [
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Student/in (w/m/d) - Grafik und Social Media",
+   "location": "Oberpfaffenhofen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "business-programs",
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/dlr/student-in-w-m-d-grafik-und-social-media?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Eutelsat",
+   "title": "Mission Engineering Intern - LEO Constellation System Modelling",
+   "location": "Issy-Les-Moulineaux, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-france",
+   "field": "systems-test",
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/eutelsat/mission-engineering-intern-leo-constellation-system-modelling?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Planet",
+   "title": "Intern, Machine Learning & AI",
+   "location": "San Francisco, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$42/hr",
+   "term": null,
+   "field": "science-imaging",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/planet/intern-machine-learning-ai?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Planet",
+   "title": "Intern, Communications",
+   "location": "San Francisco, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$35/hr",
+   "term": null,
+   "field": "business-programs",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Redwire",
+   "title": "Hardware Engineering Internship - Marlborough, MA",
+   "location": "Marlborough, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$28.00\u2013$36.00/hr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/redwire/hardware-engineering-internship-marlborough-ma?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Mechanical Engineer Intern",
+   "location": "Duluth, GA",
+   "in_us": true,
+   "states": [
+    "GA"
+   ],
+   "pay": "$20.91\u2013$56.97/hr",
+   "term": "with-housing",
+   "field": "mechanical-structures",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "LeoLabs",
+   "title": "Legal and HR Operations Co-Op (High School Summer Opportunity)",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "business-programs",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "LeoLabs",
+   "title": "Legal Operations Specialist - Intern",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "business-programs",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Quantum Space",
+   "title": "Mechanical Engineering Intern (Spring 2027)",
+   "location": "Tulsa, OK",
+   "in_us": true,
+   "states": [
+    "OK"
+   ],
+   "pay": "$25/hr",
+   "term": "Spring 2027, freshmen-and-sophomores",
+   "field": "mechanical-structures",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/quantum-space/mechanical-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Constellr",
+   "title": "Working Student - CRM & Revenue Operations",
+   "location": "Munich | Hybrid, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "business-programs",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/constellr/working-student-crm-revenue-operations?utm_source=github&utm_medium=internship-list"
+  },
   {
    "company": "The Exploration Company",
    "title": "Intern- GNC",
@@ -68,20 +202,6 @@
    "field": "mechanical-structures",
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/northrop-grumman/2027-mechanical-or-facilities-engineering-intern-commerce-ca?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Mechanical Engineer Intern",
-   "location": "Duluth, GA",
-   "in_us": true,
-   "states": [
-    "GA"
-   ],
-   "pay": "$20.91\u2013$56.97/hr",
-   "term": "with-housing",
-   "field": "mechanical-structures",
-   "posted": "2026-12-14",
-   "url": "https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Viasat",
@@ -340,11 +460,10 @@
   {
    "company": "Viasat",
    "title": "System Test Automation Engineer Intern",
-   "location": "Germantown, MD and 1 more",
+   "location": "Germantown, MD",
    "in_us": true,
    "states": [
-    "MD",
-    "CA"
+    "MD"
    ],
    "pay": "$20.91\u2013$56.97/hr",
    "term": "with-housing",
@@ -551,20 +670,6 @@
   },
   {
    "company": "Planet",
-   "title": "Intern, Spacecraft Systems Engineering",
-   "location": "San Francisco, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$40/hr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/planet/intern-spacecraft-systems-engineering?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Planet",
    "title": "Intern, Inventory and Procurement Operations",
    "location": "San Francisco, CA",
    "in_us": true,
@@ -576,20 +681,6 @@
    "field": "supply-chain-facilities",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/planet/intern-inventory-and-procurement-operations?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Software Engineer Intern",
-   "location": "Carlsbad, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$20.91\u2013$56.97/hr",
-   "term": "with-housing",
-   "field": "ground-software",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/viasat/software-engineer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Lockheed Martin",
@@ -1060,20 +1151,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "Internship - Quality Assurance - Summer 2027",
-   "location": "Briggs, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": "Summer 2027",
-   "field": "quality-safety",
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/internship-quality-assurance-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "Internship - Launch Site Development - Summer 2027",
    "location": "Cedar Park, TX",
    "in_us": true,
@@ -1113,6 +1190,20 @@
    "field": "launch-mission-ops",
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/internship-mission-operations-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Internship - Quality Assurance - Summer 2027",
+   "location": "Briggs, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": "Summer 2027",
+   "field": "quality-safety",
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/internship-quality-assurance-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -1421,20 +1512,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "Viasat",
-   "title": "Antenna Engineer Intern",
-   "location": "Duluth, GA",
-   "in_us": true,
-   "states": [
-    "GA"
-   ],
-   "pay": "$20.91\u2013$56.97/hr",
-   "term": "with-housing",
-   "field": "rf-communications",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/viasat/antenna-engineer-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Electrical Engineer- Intern",
    "location": "Cape Canaveral, FL",
@@ -1483,20 +1560,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/astroscale/flight-dynamics-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "RF Design Intern",
-   "location": "Long Beach, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$28/hr",
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/rocket-lab/rf-design-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Constellr",
@@ -1593,20 +1656,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/cnes/stage-telecommande-des-bras-d-un-robot-lunaire-en-realite-virtuelle-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Manufacturing Intern",
-   "location": "Titusville, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$20.14\u2013$28.15/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Constellr",
@@ -1775,20 +1824,6 @@
    "field": "other",
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/busek/northeastern-university-coop-engineering?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "GITAI",
-   "title": "Field Test Operations Intern (January 2027 Start)",
-   "location": "Los Angeles, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$28\u2013$35/hr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/gitai/field-test-operations-intern-january-2027-start?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Apex",
@@ -2113,18 +2148,6 @@
   },
   {
    "company": "CNES (French space agency)",
-   "title": "STAGE - Base de donn\u00e9es spectrales infrarouges de contaminants spatiaux H/F",
-   "location": "Toulouse, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "science-imaging",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/cnes/stage-base-de-donnees-spectrales-infrarouges-de-contaminants-spatiaux-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "CNES (French space agency)",
    "title": "STAGE - Dosim\u00e9trie des moyens de tomographie X H/F",
    "location": "Toulouse, France",
    "in_us": false,
@@ -2146,6 +2169,18 @@
    "field": "quality-safety",
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/cnes/stage-optimisation-d-une-methode-de-ressuage-de-composants-h-f?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "CNES (French space agency)",
+   "title": "STAGE - Base de donn\u00e9es spectrales infrarouges de contaminants spatiaux H/F",
+   "location": "Toulouse, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-france",
+   "field": "science-imaging",
+   "posted": "2026-11-19",
+   "url": "https://spacejobs.now/jobs/cnes/stage-base-de-donnees-spectrales-infrarouges-de-contaminants-spatiaux-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Constellr",
@@ -2590,18 +2625,6 @@
    "field": "systems-test",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Beyond Gravity",
-   "title": "Intern Materials & Processes Engineer 100% (all genders)",
-   "location": "Z\u00fcrich, ZH, Switzerland",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-switzerland",
-   "field": "mechanical-structures",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/beyond-gravity/intern-materials-processes-engineer-100-all-genders?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -3166,18 +3189,6 @@
    "url": "https://spacejobs.now/jobs/jpl/electrical-computer-engineering-academic-part-time-intern?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "German Aerospace Center (DLR)",
-   "title": "Werkstudent/in (w/m/d) - Natur- oder Geowissenschaften",
-   "location": "Oberpfaffenhofen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-germany",
-   "field": "science-imaging",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/dlr/werkstudent-in-w-m-d-natur-oder-geowissenschaften?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "CNES (French space agency)",
    "title": "STAGE - Automatisation du post-traitement des donn\u00e9es des campagnes Ballons H/F",
    "location": "Toulouse, France",
@@ -3356,18 +3367,6 @@
   },
   {
    "company": "CNES (French space agency)",
-   "title": "Stage - Ing\u00e9nieur.e Sant\u00e9 et S\u00e9curit\u00e9 au Travail H/F",
-   "location": "Kourou, French Guiana",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "quality-safety",
-   "posted": "2026-11-02",
-   "url": "https://spacejobs.now/jobs/cnes/stage-ingenieur-e-sante-et-securite-au-travail-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "CNES (French space agency)",
    "title": "STAGE - Ing\u00e9nieur.e int\u00e9gration logicielle centre de contr\u00f4le H/F",
    "location": "Toulouse, France",
    "in_us": false,
@@ -3377,6 +3376,18 @@
    "field": "launch-mission-ops",
    "posted": "2026-11-02",
    "url": "https://spacejobs.now/jobs/cnes/stage-ingenieur-e-integration-logicielle-centre-de-controle-h-f?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "CNES (French space agency)",
+   "title": "Stage - Ing\u00e9nieur.e Sant\u00e9 et S\u00e9curit\u00e9 au Travail H/F",
+   "location": "Kourou, French Guiana",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-11-02",
+   "url": "https://spacejobs.now/jobs/cnes/stage-ingenieur-e-sante-et-securite-au-travail-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Spaceium",
@@ -3680,30 +3691,6 @@
   },
   {
    "company": "German Aerospace Center (DLR)",
-   "title": "Masterarbeit (w/m/d): Missions Engineering",
-   "location": "Oberpfaffenhofen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-germany",
-   "field": "science-imaging",
-   "posted": "2026-10-31",
-   "url": "https://spacejobs.now/jobs/dlr/masterarbeit-w-m-d-missions-engineering?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "German Aerospace Center (DLR)",
-   "title": "Masterarbeit zur Untersuchung von Wellenfrontmessverfahren eines Laserstrahls (w/m/d)",
-   "location": "Stuttgart, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-germany",
-   "field": "science-imaging",
-   "posted": "2026-10-31",
-   "url": "https://spacejobs.now/jobs/dlr/masterarbeit-zur-untersuchung-von-wellenfrontmessverfahren-eines-laserstrahls-w-m-d?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "German Aerospace Center (DLR)",
    "title": "Internship/Master thesis (f/m/x): Automatization of flight software quality checks using AI",
    "location": "Bremen, Germany",
    "in_us": false,
@@ -3725,6 +3712,30 @@
    "field": "quality-safety",
    "posted": "2026-10-31",
    "url": "https://spacejobs.now/jobs/dlr/praktikum-masterarbeit-w-m-d-automatisierung-der-qualitatskontrolle-von-flugsoftware?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Masterarbeit (w/m/d): Missions Engineering",
+   "location": "Oberpfaffenhofen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "science-imaging",
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/dlr/masterarbeit-w-m-d-missions-engineering?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Masterarbeit zur Untersuchung von Wellenfrontmessverfahren eines Laserstrahls (w/m/d)",
+   "location": "Stuttgart, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-germany",
+   "field": "science-imaging",
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/dlr/masterarbeit-zur-untersuchung-von-wellenfrontmessverfahren-eines-laserstrahls-w-m-d?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -3800,6 +3811,18 @@
   },
   {
    "company": "Thales Alenia Space",
+   "title": "Stage \u2013 Ing\u00e9nieur Am\u00e9lioration des outils d\u2019analyses multi-physiques \u2013 (H/F)",
+   "location": "Cannes, Alpes-Maritimes, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-france",
+   "field": "mechanical-structures",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-amelioration-des-outils-d-analyses-multi-physiques-h-f?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Thales Alenia Space",
    "title": "STAGE \u2013 Ing\u00e9nieur D\u00e9veloppement Num\u00e9rique en Fabrication Additive \u2013 F/H",
    "location": "Toulouse, Haute-Garonne, France",
    "in_us": false,
@@ -3824,6 +3847,18 @@
   },
   {
    "company": "Thales Alenia Space",
+   "title": "Stage \u2013 Technicien d\u00e9veloppement de supports de formation d\u2019outils d\u2019inspection et de mesure des instruments d\u2019optique \u2013 (H/F)",
+   "location": "Cannes, Alpes-Maritimes, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-france",
+   "field": "quality-safety",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-developpement-de-supports-de-formation-d-outils-d-inspection-et-de?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Thales Alenia Space",
    "title": "Stage \u2013 Ing\u00e9nieur de recherche \u2013 Vers un mod\u00e8le de fondation multimodal optique / SAR / IR pour l'observation de la Terre \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
    "in_us": false,
@@ -3836,15 +3871,15 @@
   },
   {
    "company": "Thales Alenia Space",
-   "title": "Stage \u2013 Technicien d\u00e9veloppement de supports de formation d\u2019outils d\u2019inspection et de mesure des instruments d\u2019optique \u2013 (H/F)",
+   "title": "Stage - Ing\u00e9nieur D\u00e9veloppement outils \u00e0 base d\u2019IA sur programme satellite \u2013 H/F",
    "location": "Cannes, Alpes-Maritimes, France",
    "in_us": false,
    "states": [],
    "pay": null,
    "term": "in-france",
-   "field": "quality-safety",
+   "field": "ground-software",
    "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-developpement-de-supports-de-formation-d-outils-d-inspection-et-de?utm_source=github&utm_medium=internship-list"
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-outils-a-base-d-ia-sur-programme-satellite-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -4065,6 +4100,20 @@
    "url": "https://spacejobs.now/jobs/cowboy-space/internship-2027?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Cowboy Space",
+   "title": "Intern, Launch & Satellite 2027",
+   "location": "Kent, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$1,800/wk",
+   "term": null,
+   "field": "launch-mission-ops",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/cowboy-space/intern-launch-satellite-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Thales Alenia Space",
    "title": "Stage \u2013 Technicien Etude d\u2019un moyen d\u2019usinage pour optimiser nos d\u00e9lais d\u2019int\u00e9gration des instruments d\u2019optique spatiaux \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
@@ -4114,18 +4163,6 @@
   },
   {
    "company": "CNES (French space agency)",
-   "title": "STAGE - Traitement de donn\u00e9es satellitaires H/F",
-   "location": "Toulouse, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "science-imaging",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/cnes/stage-traitement-de-donnees-satellitaires-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "CNES (French space agency)",
    "title": "STAGE \u2013 Performance et couverture du segment sol VHF SVOM H/F",
    "location": "Toulouse, France",
    "in_us": false,
@@ -4135,6 +4172,18 @@
    "field": "launch-mission-ops",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/cnes/stage-performance-et-couverture-du-segment-sol-vhf-svom-h-f?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "CNES (French space agency)",
+   "title": "STAGE - Traitement de donn\u00e9es satellitaires H/F",
+   "location": "Toulouse, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "in-france",
+   "field": "science-imaging",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/cnes/stage-traitement-de-donnees-satellitaires-h-f?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "CNES (French space agency)",
@@ -4190,18 +4239,6 @@
   },
   {
    "company": "Thales Alenia Space",
-   "title": "Stage \u2013 Ing\u00e9nieur Informatique \u2013 Conception et d\u00e9ploiement d\u2019un syst\u00e8me informatique pour observation de satellites (H/F)",
-   "location": "Cannes, Alpes-Maritimes, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "ground-software",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-informatique-conception-et-deploiement-d-un-systeme-informatique-pour?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
    "title": "STAGE - Ing\u00e9nieur communications optiques coh\u00e9rentes par satellite \u2013 F/H",
    "location": "Toulouse, Haute-Garonne, France",
    "in_us": false,
@@ -4223,18 +4260,6 @@
    "field": "launch-mission-ops",
    "posted": "2026-10-28",
    "url": "https://spacejobs.now/jobs/planet/working-student-spaceops?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "Stage \u2013 Compression de donn\u00e9es hyperspectrales : conception, simulation et performances \u2013 application aux missions CHIME et/ou S3NGO \u2013 (H/F)",
-   "location": "Cannes, Alpes-Maritimes, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-france",
-   "field": "science-imaging",
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-compression-de-donnees-hyperspectrales-conception-simulation-et-performances?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -6438,17 +6463,17 @@
   },
   {
    "company": "Apex",
-   "title": "Avionics Test Engineering Internship (Spring 2027)",
+   "title": "Avionics Test Engineering Internship (Summer 2027)",
    "location": "Los Angeles, CA",
    "in_us": true,
    "states": [
     "CA"
    ],
    "pay": "$45/hr",
-   "term": "Spring 2027",
+   "term": "Summer 2027",
    "field": "systems-test",
    "posted": "2026-09-09",
-   "url": "https://spacejobs.now/jobs/apex/avionics-test-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list"
+   "url": "https://spacejobs.now/jobs/apex/avionics-test-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Rocket Lab",
@@ -6896,20 +6921,6 @@
    "url": "https://spacejobs.now/jobs/varda/manufacturing-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "GITAI",
-   "title": "Mechanical Engineering Intern / Co-op, Rocket Motors",
-   "location": "Los Angeles, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$25\u2013$40/hr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-08-06",
-   "url": "https://spacejobs.now/jobs/gitai/mechanical-engineering-intern-co-op-rocket-motors?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Summer 2027 Civil Engineering Internship",
    "location": "Flexible",
@@ -7052,20 +7063,6 @@
    "field": "other",
    "posted": "2026-08-03",
    "url": "https://spacejobs.now/jobs/spacex/spring-2027-engineering-internship-co-op?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "GITAI",
-   "title": "Startup Operator Apprentice, Intern / Co-op",
-   "location": "Los Angeles, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$22\u2013$25/hr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-08-01",
-   "url": "https://spacejobs.now/jobs/gitai/startup-operator-apprentice-intern-co-op?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "GITAI",

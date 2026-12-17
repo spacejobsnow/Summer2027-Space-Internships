@@ -1,11 +1,11 @@
 ---
 title: "Virginia Space internships 2027: open roles, pay and how to apply"
-description: "10 open Virginia Space internships and co-ops in the US (Business and programs; Supply chain and facilities; Quality and mission assurance), updated daily."
+description: "10 open Virginia Space internships and co-ops in the US (Business and programs; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
 ---
 
 # Virginia Space internships (2027)
 
-**10 open in the United States. Updated 16 Dec 2026.**
+**10 open in the United States. Updated 17 Dec 2026.**
 
 How Virginia Space's internship program works, who may apply and when: [Virginia Space internships on SpaceJobs.Now](https://spacejobs.now/employers/virginia-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

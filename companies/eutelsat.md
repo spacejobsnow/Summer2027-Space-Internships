@@ -1,11 +1,11 @@
 ---
 title: "Eutelsat internships 2027: open roles, pay and how to apply"
-description: "6 open Eutelsat internships and co-ops outside the US (Systems, integration and test; RF, communications and payloads; Supply chain and facilities), updated daily."
+description: "7 open Eutelsat internships and co-ops outside the US (Systems, integration and test; RF, communications and payloads; Supply chain and facilities), updated daily."
 ---
 
 # Eutelsat internships (2027)
 
-**6 open. Updated 16 Dec 2026.**
+**7 open. Updated 17 Dec 2026.**
 
 How Eutelsat's internship program works, who may apply and when: [Eutelsat internships on SpaceJobs.Now](https://spacejobs.now/employers/eutelsat/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,7 @@ How Eutelsat's internship program works, who may apply and when: [Eutelsat inter
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Eutelsat** | [Mission Engineering Intern - LEO Constellation System Modelling](https://spacejobs.now/jobs/eutelsat/mission-engineering-intern-leo-constellation-system-modelling?utm_source=github&utm_medium=internship-list) | Issy-Les-Moulineaux, France |  | in-france | Dec 17 |
 | **Eutelsat** | [Quality PMO Intern (12 months FTC)](https://spacejobs.now/jobs/eutelsat/quality-pmo-intern-12-months-ftc?utm_source=github&utm_medium=internship-list) | London, United Kingdom |  | in-the-uk | Dec 2 |
 | **Eutelsat** | [Systems Modelling Intern OneWeb Next](https://spacejobs.now/jobs/eutelsat/systems-modelling-intern-oneweb-next?utm_source=github&utm_medium=internship-list) | London, United Kingdom |  | in-the-uk | Nov 25 |
 | **Eutelsat** | [Satellite Systems Modelling Engineering Intern](https://spacejobs.now/jobs/eutelsat/satellite-systems-modelling-engineering-intern?utm_source=github&utm_medium=internship-list) | London, United Kingdom |  | in-the-uk | Nov 21 |

@@ -5,7 +5,7 @@ description: "8 open Apex internships and co-ops in the US (Systems, integration
 
 # Apex internships (2027)
 
-**8 open in the United States. Updated 16 Dec 2026.**
+**8 open in the United States. Updated 17 Dec 2026.**
 
 How Apex's internship program works, who may apply and when: [Apex internships on SpaceJobs.Now](https://spacejobs.now/employers/apex/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,4 +20,4 @@ How Apex's internship program works, who may apply and when: [Apex internships o
 | **Apex** | [Software Engineering Internship, Test & Automation (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-test-automation-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-embedded-systems-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Mission Integration Engineer Internship (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/mission-integration-engineer-internship-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Oct 13 |
-| **Apex** | [Avionics Test Engineering Internship (Spring 2027)](https://spacejobs.now/jobs/apex/avionics-test-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Spring 2027 | Sep 9 |
+| **Apex** | [Avionics Test Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/apex/avionics-test-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Sep 9 |

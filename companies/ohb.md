@@ -1,11 +1,11 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "24 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Supply chain and facilities; Software and IT), updated daily."
+description: "24 open OHB internships and co-ops outside the US (Mechanical, structures and thermal; Software and IT; Business and programs), updated daily."
 ---
 
 # OHB internships (2027)
 
-**24 open. Updated 16 Dec 2026.**
+**24 open. Updated 17 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

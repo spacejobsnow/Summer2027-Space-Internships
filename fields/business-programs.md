@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "45 open business and programs internships and co-ops at space companies in the US (Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Virginia Space and more), updated daily."
+description: "48 open business and programs internships and co-ops at space companies in the US (Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Planet and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**45 open in the United States at 19 companies, most at Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Virginia Space, Planet. Updated 16 Dec 2026.**
+**48 open in the United States at 20 companies, most at Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Planet, Virginia Space. Updated 17 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 16 |
+| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
+| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
 | **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
 | **Planet** | [Intern, Finance & Accounting](https://spacejobs.now/jobs/planet/intern-finance-accounting?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$40/hr |  | Dec 11 |
 | **Iridium** | [Market Research Analyst Internship - Summer 2027](https://spacejobs.now/jobs/iridium/market-research-analyst-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 11 |
