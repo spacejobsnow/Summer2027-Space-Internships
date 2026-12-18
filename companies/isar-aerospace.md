@@ -5,7 +5,7 @@ description: "9 open Isar Aerospace internships and co-ops outside the US (Mecha
 
 # Isar Aerospace internships (2027)
 
-**9 open. Updated 17 Dec 2026.**
+**9 open. Updated 18 Dec 2026.**
 
 How Isar Aerospace's internship program works, who may apply and when: [Isar Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/isar-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

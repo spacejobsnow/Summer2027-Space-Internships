@@ -5,7 +5,7 @@ description: "39 open systems, integration and test internships and co-ops at sp
 
 # Systems, integration and test internships at space companies (2027)
 
-**39 open in the United States at 19 companies, most at Astranis, Firefly Aerospace, Apex, Intuitive Machines, Lunar Outpost. Updated 17 Dec 2026.**
+**39 open in the United States at 19 companies, most at Astranis, Firefly Aerospace, Apex, Intuitive Machines, Impulse Space. Updated 18 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
