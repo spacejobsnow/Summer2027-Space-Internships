@@ -1,11 +1,11 @@
 ---
 title: "CNES (French space agency) internships 2027: open roles, pay and how to apply"
-description: "47 open CNES (French space agency) internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Flight software and GNC), updated daily."
+description: "47 open CNES (French space agency) internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Business and programs), updated daily."
 ---
 
 # CNES (French space agency) internships (2027)
 
-**47 open. Updated 18 Dec 2026.**
+**47 open. Updated 19 Dec 2026.**
 
 How CNES (French space agency)'s internship program works, who may apply and when: [CNES (French space agency) internships on SpaceJobs.Now](https://spacejobs.now/employers/cnes/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
