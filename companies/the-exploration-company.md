@@ -1,6 +1,6 @@
 ---
 title: "The Exploration Company internships 2027: open roles, pay and how to apply"
-description: "10 open The Exploration Company internships and co-ops (4 in the US) (Software and IT; Systems, integration and test; Mechanical, structures and thermal), updated daily."
+description: "10 open The Exploration Company internships and co-ops (4 in the US) (Systems, integration and test; Software and IT; Flight software and GNC), updated daily."
 ---
 
 # The Exploration Company internships (2027)

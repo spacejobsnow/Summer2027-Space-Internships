@@ -1,6 +1,6 @@
 ---
 title: "Lunar Outpost internships 2027: open roles, pay and how to apply"
-description: "10 open Lunar Outpost internships and co-ops in the US (Systems, integration and test; Business and programs; Software and IT), updated daily."
+description: "10 open Lunar Outpost internships and co-ops in the US (Systems, integration and test; Business and programs; Flight software and GNC), updated daily."
 ---
 
 # Lunar Outpost internships (2027)

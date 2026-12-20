@@ -1,6 +1,6 @@
 ---
 title: "Viasat internships 2027: open roles, pay and how to apply"
-description: "5 open Viasat internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Manufacturing), updated daily."
+description: "5 open Viasat internships and co-ops in the US (Systems, integration and test; Software and IT; Business and programs), updated daily."
 ---
 
 # Viasat internships (2027)

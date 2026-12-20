@@ -1,6 +1,6 @@
 ---
 title: "Astranis internships 2027: open roles, pay and how to apply"
-description: "30 open Astranis internships and co-ops in the US (Systems, integration and test; Avionics and electrical; Software and IT), updated daily."
+description: "30 open Astranis internships and co-ops in the US (Systems, integration and test; Avionics and electrical; Flight software and GNC), updated daily."
 ---
 
 # Astranis internships (2027)

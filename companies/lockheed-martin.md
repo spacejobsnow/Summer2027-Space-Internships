@@ -1,6 +1,6 @@
 ---
 title: "Lockheed Martin internships 2027: open roles, pay and how to apply"
-description: "12 open Lockheed Martin internships and co-ops in the US (Business and programs; Software and IT; Manufacturing), updated daily."
+description: "12 open Lockheed Martin internships and co-ops in the US (Business and programs; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Lockheed Martin internships (2027)

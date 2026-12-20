@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "23 open flight software and gnc internships and co-ops at space companies in the US (Astranis, Apex, Rendezvous Robotics, Inversion Space and more), updated daily."
+description: "23 open flight software and gnc internships and co-ops at space companies in the US (Astranis, Lunar Outpost, Apex, Reflect Orbital and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**23 open in the United States at 15 companies, most at Astranis, Apex, Rendezvous Robotics, Inversion Space, Intuitive Machines. Updated 20 Dec 2026.**
+**23 open in the United States at 15 companies, most at Astranis, Lunar Outpost, Apex, Reflect Orbital, Rendezvous Robotics. Updated 20 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

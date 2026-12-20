@@ -1,6 +1,6 @@
 ---
 title: "European Space Agency (ESA) internships 2027: open roles, pay and how to apply"
-description: "8 open European Space Agency (ESA) internships and co-ops outside the US (Propulsion; Science, imaging and Earth data; Quality and mission assurance), updated daily."
+description: "8 open European Space Agency (ESA) internships and co-ops outside the US (Propulsion; Science, imaging and Earth data; Launch and mission operations), updated daily."
 ---
 
 # European Space Agency (ESA) internships (2027)
