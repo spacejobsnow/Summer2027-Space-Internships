@@ -1,11 +1,11 @@
 ---
 title: "Isar Aerospace internships 2027: open roles, pay and how to apply"
-description: "9 open Isar Aerospace internships and co-ops outside the US (Mechanical, structures and thermal; Software and IT; Business and programs), updated daily."
+description: "11 open Isar Aerospace internships and co-ops outside the US (Software and IT; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
 ---
 
 # Isar Aerospace internships (2027)
 
-**9 open. Updated 19 Dec 2026.**
+**11 open. Updated 20 Dec 2026.**
 
 How Isar Aerospace's internship program works, who may apply and when: [Isar Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/isar-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,7 +13,9 @@ How Isar Aerospace's internship program works, who may apply and when: [Isar Aer
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Isar Aerospace** | [Working Student Internal Communications (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-internal-communications-m-f-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | in-germany | Dec 14 |
+| **Isar Aerospace** | [Working Student - Quality Engineering (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-quality-engineering-m-f-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | posted-this-week, in-germany | Dec 17 |
+| **Isar Aerospace** | [Working Student - Quality Management (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-quality-management-m-f-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | posted-this-week, in-germany | Dec 17 |
+| **Isar Aerospace** | [Working Student Internal Communications (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-internal-communications-m-f-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | posted-this-week, in-germany | Dec 14 |
 | **Isar Aerospace** | [Working Student, Propulsion (f/m/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-propulsion-f-m-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | in-germany | Dec 11 |
 | **Isar Aerospace** | [Working Student, Launch Vehicle Structures (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-launch-vehicle-structures-m-f-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | in-germany | Dec 7 |
 | **Isar Aerospace** | [Intern/Working Student Flight Safety (f/m/d)](https://spacejobs.now/jobs/isar-aerospace/intern-working-student-flight-safety-f-m-d?utm_source=github&utm_medium=internship-list) | Parsdorf, Bavaria, Germany |  | in-germany | Nov 27 |

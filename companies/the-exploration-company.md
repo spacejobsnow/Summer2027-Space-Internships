@@ -1,11 +1,11 @@
 ---
 title: "The Exploration Company internships 2027: open roles, pay and how to apply"
-description: "9 open The Exploration Company internships and co-ops (4 in the US) (Software and IT; Launch and mission operations; Mechanical, structures and thermal), updated daily."
+description: "10 open The Exploration Company internships and co-ops (4 in the US) (Software and IT; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # The Exploration Company internships (2027)
 
-**9 open, 4 of them in the United States. Updated 19 Dec 2026.**
+**10 open, 4 of them in the United States. Updated 20 Dec 2026.**
 
 How The Exploration Company's internship program works, who may apply and when: [The Exploration Company internships on SpaceJobs.Now](https://spacejobs.now/employers/the-exploration-company/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,8 @@ How The Exploration Company's internship program works, who may apply and when: 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **The Exploration Company** | [Intern- GNC](https://spacejobs.now/jobs/the-exploration-company/intern-gnc?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | with-housing, in-germany | Dec 15 |
+| **The Exploration Company** | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]](https://spacejobs.now/jobs/the-exploration-company/internship-mission-analysis-and-adaptation-of-space-vehicles-for-cryogenic-in-space?utm_source=github&utm_medium=internship-list) | Luxembourg |  | posted-this-week, with-housing, in-luxembourg | Dec 17 |
+| **The Exploration Company** | [Intern- GNC](https://spacejobs.now/jobs/the-exploration-company/intern-gnc?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | posted-this-week, with-housing, in-germany | Dec 15 |
 | **The Exploration Company** | [TPS Intern](https://spacejobs.now/jobs/the-exploration-company/tps-intern?utm_source=github&utm_medium=internship-list) | Bordeaux, France |  | with-housing, in-france | Dec 7 |
 | **The Exploration Company** | [ECLSS V&V Engineer Intern](https://spacejobs.now/jobs/the-exploration-company/eclss-v-v-engineer-intern?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | with-housing, in-germany | Nov 11 |
 | **The Exploration Company** | [Software Intern- Mission Control Center](https://spacejobs.now/jobs/the-exploration-company/software-intern-mission-control-center?utm_source=github&utm_medium=internship-list) | Bordeaux, France |  | with-housing, in-france | Nov 9 |

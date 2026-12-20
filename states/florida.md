@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Florida (2027)"
-description: "7 open space internships and co-ops in Florida (CesiumAstro, Lockheed Martin, Stoke Space and more), updated daily."
+description: "3 open space internships and co-ops in Florida (Stoke Space, Lockheed Martin, CesiumAstro and more), updated daily."
 ---
 
 # Space and aerospace internships in Florida (2027)
 
-**7 open at 3 companies, most at CesiumAstro, Lockheed Martin, Stoke Space. Updated 19 Dec 2026.**
+**3 open at 3 companies, most at Stoke Space, Lockheed Martin, CesiumAstro. Updated 20 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/florida?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,10 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Electrical Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Dec 2 |
 | **Lockheed Martin** | [IT Project Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/it-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Nov 27 |
 | **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | Summer 2027 | Nov 20 |
-| **CesiumAstro** | [Summer 2027 - Embedded Software Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-embedded-software-engineering-internship?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Nov 9 |
-| **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, FPGA](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-fpga?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Nov 9 |
-| **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, Hardware](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-hardware?utm_source=github&utm_medium=internship-list) | Melbourne, FL and 1 more |  | Summer 2027 | Nov 9 |
-| **Stoke Space** | [Summer 2027 Internship - Engineering](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Cape Canaveral, Florida and 2 more | $28.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |
+| **Stoke Space** | [Summer 2027 Internship - Engineering](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Cape Canaveral, Florida and 2 more | $28–$40/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |

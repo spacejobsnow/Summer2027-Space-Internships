@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "48 open business and programs internships and co-ops at space companies in the US (Iridium, Planet, Virginia Space, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
+description: "59 open business and programs internships and co-ops at space companies in the US (Planet, Iridium, Lockheed Martin, Rocket Lab and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**48 open in the United States at 20 companies, most at Iridium, Planet, Virginia Space, NASA Jet Propulsion Laboratory (JPL), Rocket Lab. Updated 19 Dec 2026.**
+**59 open in the United States at 22 companies, most at Planet, Iridium, Lockheed Martin, Rocket Lab, Virginia Space. Updated 20 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,14 +13,25 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 16 |
-| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
-| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
+| **Impulse Space** | [Accounting Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 19 |
+| **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, Total Rewards](https://spacejobs.now/jobs/planet/intern-total-rewards?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, GTM Business Systems & Automation](https://spacejobs.now/jobs/planet/intern-gtm-business-systems-automation?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, Human Resources & Tech Enablement](https://spacejobs.now/jobs/planet/intern-human-resources-tech-enablement?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, Talent Management & Career Growth](https://spacejobs.now/jobs/planet/intern-talent-management-career-growth?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, Employee Experience](https://spacejobs.now/jobs/planet/intern-employee-experience?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
+| **Bastion Technologies** | [Business Innovation Intern - Part Time (BT-26249)](https://spacejobs.now/jobs/bastion-technologies/business-innovation-intern-part-time-bt-26249?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week, freshmen-and-sophomores | Dec 17 |
+| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 16 |
+| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
+| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
+| **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr | posted-this-week | Dec 15 |
 | **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
-| **Planet** | [Intern, Finance & Accounting](https://spacejobs.now/jobs/planet/intern-finance-accounting?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$40/hr |  | Dec 11 |
+| **Planet** | [Intern, Finance & Accounting](https://spacejobs.now/jobs/planet/intern-finance-accounting?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$60/hr |  | Dec 11 |
+| **Lockheed Martin** | [College Student - Non-Technical - N3](https://spacejobs.now/jobs/lockheed-martin/college-student-non-technical-n3?utm_source=github&utm_medium=internship-list) | Highlands Ranch, CO and 1 more | $22.66–$35.19/hr |  | Dec 11 |
 | **Iridium** | [Market Research Analyst Internship - Summer 2027](https://spacejobs.now/jobs/iridium/market-research-analyst-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 11 |
-| **Planet** | [Intern, Financial Planning & Analysis](https://spacejobs.now/jobs/planet/intern-financial-planning-analysis?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 10 |
-| **Planet** | [Intern, Content Marketing (Customer Storytelling)](https://spacejobs.now/jobs/planet/intern-content-marketing-customer-storytelling?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35/hr |  | Dec 10 |
+| **Planet** | [Intern, Financial Planning & Analysis](https://spacejobs.now/jobs/planet/intern-financial-planning-analysis?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 10 |
+| **Planet** | [Intern, Content Marketing (Customer Storytelling)](https://spacejobs.now/jobs/planet/intern-content-marketing-customer-storytelling?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 10 |
+| **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 10 |
 | **Iridium** | [Accounting Internship - Summer 2027](https://spacejobs.now/jobs/iridium/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **Iridium** | [Product Management (Sales & Marketing) Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 10 |
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
@@ -44,7 +55,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA | $21/hr | freshmen-and-sophomores | Oct 13 |
 | **Rocket Lab** | [Export Compliance Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/export-compliance-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Spring 2027, with-housing | Oct 12 |
 | **Advanced Space** | [2026-2027 Technical Growth and Capture Intern/Co-op](https://spacejobs.now/jobs/advanced-space/2026-2027-technical-growth-and-capture-intern-co-op?utm_source=github&utm_medium=internship-list) | Westminster, CO | $21–$27/hr |  | Oct 10 |
-| **Muon Space** | [People Operations Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/people-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40/hr | Summer 2027 | Oct 2 |
+| **Muon Space** | [People Operations Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/people-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40–$50/hr | Summer 2027 | Oct 2 |
 | **Rocket Lab** | [Government Operations Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/government-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Washington, DC | $22.00/hr | Summer 2027, with-housing | Oct 2 |
 | **Muon Space** | [Legal Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/legal-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Remote (United States) | $50/hr | Summer 2027 | Sep 30 |
 | **Virginia Space** | [Branding and Design Intern](https://spacejobs.now/jobs/virginia-space/branding-and-design-intern?utm_source=github&utm_medium=internship-list) | Norfolk, VA | $22/hr |  | Sep 30 |
@@ -58,6 +69,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Network Planning Sales Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/network-planning-sales-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, California | $29.00/hr | Winter 2027 | Sep 18 |
 | **Lunar Outpost** | [Project Management Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/project-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, Colorado | $24.00/hr | Summer 2027 | Sep 15 |
 | **Rocket Lab** | [People & Culture Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/people-culture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Sep 11 |
-| **Stoke Space** | [Summer 2027 Internship - Operations](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-operations?utm_source=github&utm_medium=internship-list) | Kent, Washington | $28.00/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |
-| **SpaceX** | [Summer 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/summer-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50/hr | Summer 2027, freshmen-and-sophomores, with-housing | Aug 3 |
-| **SpaceX** | [Spring 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/spring-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50/hr | Spring 2027, freshmen-and-sophomores, with-housing | Aug 3 |
+| **Stoke Space** | [Summer 2027 Internship - Operations](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-operations?utm_source=github&utm_medium=internship-list) | Kent, Washington | $28–$40/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |
+| **SpaceX** | [Summer 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/summer-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50–$26/hr | Summer 2027, freshmen-and-sophomores, with-housing | Aug 3 |
+| **SpaceX** | [Spring 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/spring-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50–$26/hr | Spring 2027, freshmen-and-sophomores, with-housing | Aug 3 |
