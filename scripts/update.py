@@ -220,6 +220,7 @@ def main():
         "- Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)",
         "- The same list as data: [data/internships.json](data/internships.json) (CC BY 4.0)",
         "- Track your applications: [Space Internship Tracker 2027](https://west-jet-aee.notion.site/Space-Internship-Tracker-2027-41aa3227c17f80eea5b6e2c782d07180), a free Notion template with every company on this list and the deadlines",
+        "- Run a space club, a rocketry team or a career center? Post the new internships in your Discord every day with the free [SpaceJobs.Now bot](https://discord.com/oauth2/authorize?client_id=1572871323687059558) (`/subscribe`, then internships), or put them in your newsletter or Slack from the [internships RSS feed](" + SITE + "/rss/jobs.xml?list=internships&source=github)",
         "",
         "Many US roles require US citizenship or US person status (export rules); each role's page says so. International students: [internships whose posting states no US citizenship requirement](" + link('/space-jobs-non-us-citizens/internships') + ").",
         "",
