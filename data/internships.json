@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "internships": [
   {
    "company": "German Aerospace Center (DLR)",
@@ -547,6 +547,20 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Huntsville, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "term": "posted-this-week, Summer 2027",
+   "field": "ground-software",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Finance Intern",
    "location": "King of Prussia, PA",
    "in_us": true,
@@ -634,7 +648,7 @@
     "CA"
    ],
    "pay": "$20.91\u2013$56.97/hr",
-   "term": "posted-this-week, with-housing",
+   "term": "with-housing",
    "field": "ground-software",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list"
@@ -646,7 +660,7 @@
    "in_us": false,
    "states": [],
    "pay": null,
-   "term": "posted-this-week, in-germany",
+   "term": "in-germany",
    "field": "business-programs",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/isar-aerospace/working-student-internal-communications-m-f-d?utm_source=github&utm_medium=internship-list"
@@ -658,7 +672,7 @@
    "in_us": false,
    "states": [],
    "pay": null,
-   "term": "posted-this-week, in-germany",
+   "term": "in-germany",
    "field": "other",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/ohb/intern-m-f-d?utm_source=github&utm_medium=internship-list"
@@ -672,7 +686,7 @@
     "CA"
    ],
    "pay": null,
-   "term": "posted-this-week, freshmen-and-sophomores",
+   "term": "freshmen-and-sophomores",
    "field": "supply-chain-facilities",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list"
@@ -686,7 +700,7 @@
     "AL"
    ],
    "pay": null,
-   "term": "posted-this-week",
+   "term": null,
    "field": "mechanical-structures",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/l3harris/intern-tool-design-engineer?utm_source=github&utm_medium=internship-list"
@@ -2854,18 +2868,6 @@
    "url": "https://spacejobs.now/jobs/muon-space/software-engineering-intern-information-systems-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "ICEYE",
-   "title": "ICEYE Intern Lab: Missions Line of Business",
-   "location": "Espoo, Finland",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "in-finland",
-   "field": "business-programs",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/iceye/iceye-intern-lab-missions-line-of-business?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "Ursa Major",
    "title": "2027 Summer IT Operations & Asset Management Intern",
    "location": "Berthoud, Colorado",
@@ -3138,18 +3140,6 @@
    "field": "systems-test",
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/barrios-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "ICEYE",
-   "title": "ICEYE Intern Lab: Product Management",
-   "location": "Espoo, Finland",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": "with-housing, in-finland",
-   "field": "business-programs",
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/iceye/iceye-intern-lab-product-management?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "CNES (French space agency)",
@@ -3518,20 +3508,6 @@
    "field": "quality-safety",
    "posted": "2026-11-02",
    "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-data-analyst-et-amelioration-continue-h-f?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Business Admin (Academic Part Time Intern)",
-   "location": "Pasadena, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$21/hr",
-   "term": "freshmen-and-sophomores",
-   "field": "business-programs",
-   "posted": "2026-11-02",
-   "url": "https://spacejobs.now/jobs/jpl/business-admin-academic-part-time-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "CNES (French space agency)",

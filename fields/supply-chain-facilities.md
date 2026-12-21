@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "16 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Impulse Space, Firefly Aerospace, Virginia Space and more), updated daily."
+description: "16 open supply chain and facilities internships and co-ops at space companies in the US (Rocket Lab, Impulse Space, Virginia Space, SpaceX and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**16 open in the United States at 11 companies, most at Rocket Lab, Impulse Space, Firefly Aerospace, Virginia Space, Ursa Major. Updated 20 Dec 2026.**
+**16 open in the United States at 11 companies, most at Rocket Lab, Impulse Space, Virginia Space, SpaceX, NASA Jet Propulsion Laboratory (JPL). Updated 21 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | posted-this-week, freshmen-and-sophomores | Dec 14 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 14 |
 | **Planet** | [Intern, Inventory and Procurement Operations](https://spacejobs.now/jobs/planet/intern-inventory-and-procurement-operations?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |
 | **Varda Space Industries** | [Supply Chain Internship - Summer 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Dec 7 |
 | **Firefly Aerospace** | [Internship - Supply Chain - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-supply-chain-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |

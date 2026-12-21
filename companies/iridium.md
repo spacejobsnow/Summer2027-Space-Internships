@@ -5,7 +5,7 @@ description: "9 open Iridium internships and co-ops in the US (Business and prog
 
 # Iridium internships (2027)
 
-**9 open in the United States. Updated 20 Dec 2026.**
+**9 open in the United States. Updated 21 Dec 2026.**
 
 How Iridium's internship program works, who may apply and when: [Iridium internships on SpaceJobs.Now](https://spacejobs.now/employers/iridium/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

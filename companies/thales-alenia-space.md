@@ -1,11 +1,11 @@
 ---
 title: "Thales Alenia Space internships 2027: open roles, pay and how to apply"
-description: "52 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; RF, communications and payloads), updated daily."
+description: "52 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Manufacturing), updated daily."
 ---
 
 # Thales Alenia Space internships (2027)
 
-**52 open. Updated 20 Dec 2026.**
+**52 open. Updated 21 Dec 2026.**
 
 How Thales Alenia Space's internship program works, who may apply and when: [Thales Alenia Space internships on SpaceJobs.Now](https://spacejobs.now/employers/thales-alenia-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

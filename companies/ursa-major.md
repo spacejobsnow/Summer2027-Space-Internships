@@ -5,7 +5,7 @@ description: "6 open Ursa Major internships and co-ops in the US (Propulsion; Bu
 
 # Ursa Major internships (2027)
 
-**6 open in the United States. Updated 20 Dec 2026.**
+**6 open in the United States. Updated 21 Dec 2026.**
 
 How Ursa Major's internship program works, who may apply and when: [Ursa Major internships on SpaceJobs.Now](https://spacejobs.now/employers/ursa-major/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

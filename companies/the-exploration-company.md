@@ -1,11 +1,11 @@
 ---
 title: "The Exploration Company internships 2027: open roles, pay and how to apply"
-description: "10 open The Exploration Company internships and co-ops (4 in the US) (Systems, integration and test; Software and IT; Flight software and GNC), updated daily."
+description: "10 open The Exploration Company internships and co-ops (4 in the US) (Software and IT; Systems, integration and test; Launch and mission operations), updated daily."
 ---
 
 # The Exploration Company internships (2027)
 
-**10 open, 4 of them in the United States. Updated 20 Dec 2026.**
+**10 open, 4 of them in the United States. Updated 21 Dec 2026.**
 
 How The Exploration Company's internship program works, who may apply and when: [The Exploration Company internships on SpaceJobs.Now](https://spacejobs.now/employers/the-exploration-company/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
