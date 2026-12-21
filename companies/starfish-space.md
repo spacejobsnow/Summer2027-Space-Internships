@@ -1,6 +1,6 @@
 ---
 title: "Starfish Space internships 2027: open roles, pay and how to apply"
-description: "7 open Starfish Space internships and co-ops in the US (Business and programs; Software and IT; Systems, integration and test), updated daily."
+description: "7 open Starfish Space internships and co-ops in the US (Avionics and electrical; Software and IT; Systems, integration and test), updated daily."
 ---
 
 # Starfish Space internships (2027)

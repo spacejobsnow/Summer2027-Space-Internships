@@ -1,6 +1,6 @@
 ---
 title: "Virginia Space internships 2027: open roles, pay and how to apply"
-description: "10 open Virginia Space internships and co-ops in the US (Business and programs; Launch and mission operations; Supply chain and facilities), updated daily."
+description: "10 open Virginia Space internships and co-ops in the US (Business and programs; Quality and mission assurance; Avionics and electrical), updated daily."
 ---
 
 # Virginia Space internships (2027)
