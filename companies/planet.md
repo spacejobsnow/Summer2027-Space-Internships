@@ -1,6 +1,6 @@
 ---
 title: "Planet internships 2027: open roles, pay and how to apply"
-description: "22 open Planet internships and co-ops (19 in the US) (Business and programs; Science, imaging and Earth data; Software and IT), updated daily."
+description: "22 open Planet internships and co-ops (19 in the US) (Business and programs; Software and IT; Launch and mission operations), updated daily."
 ---
 
 # Planet internships (2027)
