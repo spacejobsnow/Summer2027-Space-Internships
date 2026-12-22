@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in California (2027)"
-description: "151 open space internships and co-ops in California (Astranis, Planet, Rocket Lab, Varda Space Industries and more), updated daily."
+description: "148 open space internships and co-ops in California (Astranis, Rocket Lab, Planet, Varda Space Industries and more), updated daily."
 ---
 
 # Space and aerospace internships in California (2027)
 
-**151 open at 23 companies, most at Astranis, Planet, Rocket Lab, Varda Space Industries, Impulse Space. Updated 22 Dec 2026.**
+**148 open at 23 companies, most at Astranis, Rocket Lab, Planet, Varda Space Industries, Impulse Space. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/california?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Financial Strategy, Planning & Analysis Intern](https://spacejobs.now/jobs/jpl/financial-strategy-planning-analysis-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
 | **Impulse Space** | [Accounting Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 19 |
 | **Apex** | [Software Engineering (FPGA) Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | posted-this-week, Summer 2027 | Dec 18 |
 | **Planet** | [Intern, RF Engineer](https://spacejobs.now/jobs/planet/intern-rf-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 18 |
@@ -63,7 +64,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Apex** | [Ground Software Engineering Internship (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/ground-software-engineering-internship-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Software Engineering Internship, Test & Automation (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-test-automation-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-embedded-systems-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
-| **Impulse Space** | [Enterprise Software Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/enterprise-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/assembly-integration-and-test-ai-t-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Development Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/development-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
@@ -117,16 +117,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Mission Applications Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/mission-applications-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Reflect Orbital** | [Ground Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/ground-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |
 | **Astranis** | [Electrical Integration Intern - RF (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-integration-intern-rf-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 24 |
-| **Astranis** | [Supplier Quality Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/supplier-quality-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Astranis** | [FPGA Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [FPGA Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Electrical Reliability Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-reliability-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Power Electronics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/power-electronics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Avionics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
-| **Astranis** | [Propulsion Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Flight Software Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Flight Software Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
-| **Astranis** | [Software Engineer - Enterprise Systems Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-enterprise-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Astranis** | [Software Engineer Backend Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-backend-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Astranis** | [Hardware Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/hardware-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 21 |
@@ -151,8 +148,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Fluid Component Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/fluid-component-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Combustion Devices Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/combustion-devices-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Rocket Lab** | [Additive Manufacturing Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
-| **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Summer 2027 | Sep 3 |
-| **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Spring 2027 | Sep 3 |
+| **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Summer 2027 | Sep 3 |
+| **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Spring 2027 | Sep 3 |
 | **Reflect Orbital** | [Embedded Firmware Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/embedded-firmware-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
 | **Reflect Orbital** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/flight-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
 | **Astranis** | [Mechanical Engineer Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/mechanical-engineer-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Spring 2027 | Aug 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "30 open avionics and electrical internships and co-ops at space companies in the US (Astranis, SpaceX, Impulse Space, CesiumAstro and more), updated daily."
+description: "30 open avionics and electrical internships and co-ops at space companies in the US (Astranis, SpaceX, CesiumAstro, Impulse Space and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**30 open in the United States at 20 companies, most at Astranis, SpaceX, Impulse Space, CesiumAstro, Muon Space. Updated 22 Dec 2026.**
+**30 open in the United States at 20 companies, most at Astranis, SpaceX, CesiumAstro, Impulse Space, Muon Space. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,7 +16,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Apex** | [Software Engineering (FPGA) Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | posted-this-week, Summer 2027 | Dec 18 |
 | **Planet** | [Intern, Electrical Engineer](https://spacejobs.now/jobs/planet/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 18 |
 | **Redwire** | [Hardware Engineering Internship - Marlborough, MA](https://spacejobs.now/jobs/redwire/hardware-engineering-internship-marlborough-ma?utm_source=github&utm_medium=internship-list) | Marlborough, MA | $28.00–$36.00/hr | posted-this-week | Dec 16 |
-| **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr | posted-this-week | Dec 15 |
+| **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |
 | **Frontgrade Technologies** | [Electronics Engineer Intern](https://spacejobs.now/jobs/frontgrade/electronics-engineer-intern?utm_source=github&utm_medium=internship-list) | Hauppauge, NY | $30–$39/hr |  | Dec 8 |
 | **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |

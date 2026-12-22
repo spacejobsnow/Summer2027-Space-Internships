@@ -2,12 +2,12 @@
 
 Every open internship and co-op at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list), a free job board for the space industry.
 
-**332 open in the United States, 226 in Europe, Canada and Asia-Pacific, at 81 companies. 149 name Summer 2027 so far. Updated 22 Dec 2026.**
+**333 open in the United States, 219 in Europe, Canada and Asia-Pacific, at 81 companies. 148 name Summer 2027 so far. Updated 22 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
 - United States: the table below
-- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more (226 roles)
+- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more (219 roles)
 - Graduating? Entry-level roles have their own list: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)
 - International students: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)
 - Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
@@ -19,27 +19,27 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 ## By field
 
-- [Software and IT](fields/ground-software.md) (38 in the US)
+- [Software and IT](fields/ground-software.md) (36 in the US)
 - [Flight software and GNC](fields/gnc-flight-software.md) (23 in the US)
-- [Mechanical, structures and thermal](fields/mechanical-structures.md) (41 in the US)
+- [Mechanical, structures and thermal](fields/mechanical-structures.md) (40 in the US)
 - [Avionics and electrical](fields/avionics-electrical.md) (30 in the US)
 - [RF, communications and payloads](fields/rf-communications.md) (7 in the US)
 - [Propulsion](fields/propulsion.md) (12 in the US)
 - [Systems, integration and test](fields/systems-test.md) (41 in the US)
 - [Launch and mission operations](fields/launch-mission-ops.md) (12 in the US)
 - [Manufacturing](fields/manufacturing.md) (23 in the US)
-- [Quality and mission assurance](fields/quality-safety.md) (7 in the US)
-- [Science, imaging and Earth data](fields/science-imaging.md) (5 in the US)
-- [Business and programs](fields/business-programs.md) (58 in the US)
+- [Quality and mission assurance](fields/quality-safety.md) (9 in the US)
+- [Science, imaging and Earth data](fields/science-imaging.md) (6 in the US)
+- [Business and programs](fields/business-programs.md) (59 in the US)
 - [Supply chain and facilities](fields/supply-chain-facilities.md) (16 in the US)
 
 ## By state
 
-[California](states/california.md) (151), [Texas](states/texas.md) (49), [Colorado](states/colorado.md) (34), [Virginia](states/virginia.md) (24), [Washington](states/washington.md) (14), [Maryland](states/maryland.md) (12), [Arizona](states/arizona.md) (10), [Alabama](states/alabama.md) (7), [Pennsylvania](states/pennsylvania.md) (4), [Florida](states/florida.md) (3), [New Mexico](states/new-mexico.md) (3)
+[California](states/california.md) (148), [Texas](states/texas.md) (49), [Colorado](states/colorado.md) (36), [Virginia](states/virginia.md) (24), [Washington](states/washington.md) (14), [Maryland](states/maryland.md) (12), [Arizona](states/arizona.md) (10), [Alabama](states/alabama.md) (8), [Florida](states/florida.md) (4), [Pennsylvania](states/pennsylvania.md) (4), [New Mexico](states/new-mexico.md) (3)
 
 ## By company
 
-[Astranis](companies/astranis.md) (30), [Rocket Lab](companies/rocket-lab.md) (26), [Firefly Aerospace](companies/firefly-aerospace.md) (24), [Intuitive Machines](companies/intuitive-machines.md) (21), [Planet](companies/planet.md) (19), [Varda Space Industries](companies/varda.md) (15), [Lockheed Martin](companies/lockheed-martin.md) (13), [SpaceX](companies/spacex.md) (13), [Impulse Space](companies/impulse-space.md) (11), [Lunar Outpost](companies/lunar-outpost.md) (10), [Muon Space](companies/muon-space.md) (10), [Virginia Space](companies/virginia-space.md) (10), [Apex](companies/apex.md) (9), [Iridium](companies/iridium.md) (9), [Starfish Space](companies/starfish-space.md) (7), [CesiumAstro](companies/cesiumastro.md) (7), [Voyager Technologies](companies/voyager.md) (7), [L3Harris](companies/l3harris.md) (6), [Ursa Major](companies/ursa-major.md) (6), [Inversion Space](companies/inversion-space.md) (6), [Viasat](companies/viasat.md) (5), [Reflect Orbital](companies/reflect-orbital.md) (5)
+[Astranis](companies/astranis.md) (27), [Rocket Lab](companies/rocket-lab.md) (26), [Firefly Aerospace](companies/firefly-aerospace.md) (24), [Intuitive Machines](companies/intuitive-machines.md) (21), [Planet](companies/planet.md) (19), [Varda Space Industries](companies/varda.md) (15), [Lockheed Martin](companies/lockheed-martin.md) (13), [SpaceX](companies/spacex.md) (13), [Impulse Space](companies/impulse-space.md) (10), [Lunar Outpost](companies/lunar-outpost.md) (10), [Muon Space](companies/muon-space.md) (10), [Virginia Space](companies/virginia-space.md) (10), [Apex](companies/apex.md) (9), [Iridium](companies/iridium.md) (9), [Starfish Space](companies/starfish-space.md) (7), [CesiumAstro](companies/cesiumastro.md) (7), [Voyager Technologies](companies/voyager.md) (7), [L3Harris](companies/l3harris.md) (6), [Ursa Major](companies/ursa-major.md) (6), [Inversion Space](companies/inversion-space.md) (6), [NASA Jet Propulsion Laboratory (JPL)](companies/jpl.md) (5), [Bastion Technologies](companies/bastion-technologies.md) (5), [Viasat](companies/viasat.md) (5), [Reflect Orbital](companies/reflect-orbital.md) (5)
 
 ## Deadlines ahead
 
@@ -58,10 +58,15 @@ How each program works, what it pays and who may apply, read from the employer's
 - [Summer 2027](https://spacejobs.now/space-internships/summer-2027?utm_source=github&utm_medium=internship-list), [Spring 2027](https://spacejobs.now/space-internships/spring-2027?utm_source=github&utm_medium=internship-list) and [Winter 2027](https://spacejobs.now/space-internships/winter-2027?utm_source=github&utm_medium=internship-list) lists
 - [Entry-level space jobs for new graduates](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=internship-list)
 
-## United States (332)
+## United States (333)
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | posted-this-week, Summer 2027, freshmen-and-sophomores | Dec 21 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Financial Strategy, Planning & Analysis Intern](https://spacejobs.now/jobs/jpl/financial-strategy-planning-analysis-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
+| **Bastion Technologies** | [Engineering Intern - Part Time (BT-26244)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26244?utm_source=github&utm_medium=internship-list) | New Orleans, LA |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
+| **Bastion Technologies** | [Engineering Intern - Part Time (BT-26245)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26245?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
+| **Bastion Technologies** | [Engineering Intern - Part Time (BT-26246)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26246?utm_source=github&utm_medium=internship-list) | FL |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
 | **Impulse Space** | [Accounting Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 19 |
 | **L3Harris** | [Material Process Engineering Intern](https://spacejobs.now/jobs/l3harris/material-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week | Dec 19 |
 | **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | posted-this-week, Summer 2027, freshmen-and-sophomores | Dec 18 |
@@ -86,12 +91,11 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | posted-this-week, with-housing | Dec 16 |
 | **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
 | **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
-| **Quantum Space** | [Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/quantum-space/engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Tulsa, OK |  | posted-this-week, Spring 2027, freshmen-and-sophomores | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $20.14–$28.15/hr | posted-this-week, Summer 2027 | Dec 16 |
-| **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr | posted-this-week | Dec 15 |
-| **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr | posted-this-week | Dec 15 |
+| **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 15 |
+| **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |
 | **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
-| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  | posted-this-week | Dec 15 |
+| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  |  | Dec 15 |
 | **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 14 |
 | **L3Harris** | [Intern, Tool Design Engineer](https://spacejobs.now/jobs/l3harris/intern-tool-design-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 14 |
@@ -211,6 +215,7 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Varda Space Industries** | [Site Reliability Internship - Summer 2027](https://spacejobs.now/jobs/varda/site-reliability-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Nov 6 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Nov 6 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |
+| **BAE Systems Space & Mission Systems** | [Space Systems - Mission Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-systems-mission-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | Summer 2027, freshmen-and-sophomores | Nov 5 |
 | **Apex** | [Ground Software Engineering Internship (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/ground-software-engineering-internship-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Software Engineering Internship, Test & Automation (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-test-automation-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Apex** | [Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-embedded-systems-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
@@ -218,7 +223,6 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Rocket Lab** | [Ground Systems Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD | $25.00/hr | Spring 2027, with-housing | Nov 2 |
 | **AstroForge** | [Flight Dynamics Intern](https://spacejobs.now/jobs/astroforge/flight-dynamics-intern?utm_source=github&utm_medium=internship-list) | Seal Beach | $30.00/hr |  | Nov 2 |
 | **Orbion Space Technology** | [Engineering Intern - Summer 2027](https://spacejobs.now/jobs/orbion-space-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houghton, MI |  | Summer 2027 | Nov 2 |
-| **Impulse Space** | [Enterprise Software Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/enterprise-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/assembly-integration-and-test-ai-t-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Development Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/development-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
@@ -303,16 +307,13 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Astranis** | [Mission Applications Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/mission-applications-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Reflect Orbital** | [Ground Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/ground-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |
 | **Astranis** | [Electrical Integration Intern - RF (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-integration-intern-rf-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 24 |
-| **Astranis** | [Supplier Quality Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/supplier-quality-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 24 |
 | **Astranis** | [FPGA Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [FPGA Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/fpga-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Electrical Reliability Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-reliability-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Power Electronics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/power-electronics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
 | **Astranis** | [Avionics Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 23 |
-| **Astranis** | [Propulsion Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Flight Software Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Flight Software Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
-| **Astranis** | [Software Engineer - Enterprise Systems Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-enterprise-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Astranis** | [Software Engineer Backend Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/software-engineer-backend-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Astranis** | [Hardware Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/hardware-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 21 |
@@ -359,10 +360,10 @@ How each program works, what it pays and who may apply, read from the employer's
 | **Rocket Lab** | [Additive Manufacturing Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 9 |
 | **Space Dynamics Laboratory** | [Information Security Intern](https://spacejobs.now/jobs/space-dynamics-laboratory/information-security-intern?utm_source=github&utm_medium=internship-list) | North Logan, UT |  |  | Sep 9 |
 | **Gravitics** | [Mechanical Engineering Intern (2027)](https://spacejobs.now/jobs/gravitics/mechanical-engineering-intern-2027?utm_source=github&utm_medium=internship-list) | Seattle, WA | $28–$35/hr | with-housing | Sep 4 |
-| **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Summer 2027 | Sep 3 |
-| **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Sep 3 |
-| **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | California |  | Spring 2027 | Sep 3 |
-| **The Exploration Company** | [Spring 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Spring 2027 | Sep 3 |
+| **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Summer 2027 | Sep 3 |
+| **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027 | Sep 3 |
+| **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Spring 2027 | Sep 3 |
+| **The Exploration Company** | [Spring 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Spring 2027 | Sep 3 |
 | **Reflect Orbital** | [Embedded Firmware Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/embedded-firmware-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
 | **Reflect Orbital** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/flight-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
 | **Stoke Space** | [Summer 2027 Internship - Operations](https://spacejobs.now/jobs/stoke-space/summer-2027-internship-operations?utm_source=github&utm_medium=internship-list) | Kent, Washington | $28–$40/hr | Summer 2027, freshmen-and-sophomores, with-housing | Sep 1 |

@@ -13,7 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  | posted-this-week | Dec 15 |
+| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  |  | Dec 15 |
 | **Viasat** | [System Test Automation Engineer Intern](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-intern?utm_source=github&utm_medium=internship-list) | Germantown, MD | $20.91–$56.97/hr | with-housing | Dec 10 |
 | **Intuitive Machines** | [Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 20 |
 | **Intuitive Machines** | [Logistics and Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/logistics-and-mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 13 |

@@ -1,11 +1,11 @@
 ---
 title: "Constellr internships 2027: open roles, pay and how to apply"
-description: "10 open Constellr internships and co-ops outside the US (Business and programs; Supply chain and facilities; Launch and mission operations), updated daily."
+description: "9 open Constellr internships and co-ops outside the US (Business and programs; Launch and mission operations; Supply chain and facilities), updated daily."
 ---
 
 # Constellr internships (2027)
 
-**10 open. Updated 22 Dec 2026.**
+**9 open. Updated 22 Dec 2026.**
 
 How Constellr's internship program works, who may apply and when: [Constellr internships on SpaceJobs.Now](https://spacejobs.now/employers/constellr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,7 +13,6 @@ How Constellr's internship program works, who may apply and when: [Constellr int
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Constellr** | [Working Student - CRM & Revenue Operations](https://spacejobs.now/jobs/constellr/working-student-crm-revenue-operations?utm_source=github&utm_medium=internship-list) | Munich / Hybrid, Germany |  | posted-this-week, in-germany | Dec 16 |
 | **Constellr** | [Working Student - Tech Mission Planning](https://spacejobs.now/jobs/constellr/working-student-tech-mission-planning?utm_source=github&utm_medium=internship-list) | Munich / Hybrid, Germany |  | in-germany | Dec 1 |
 | **Constellr** | [Working Student - Tech Exec Team](https://spacejobs.now/jobs/constellr/working-student-tech-exec-team?utm_source=github&utm_medium=internship-list) | Munich / Hybrid, Germany |  | in-germany | Dec 1 |
 | **Constellr** | [Working Student - Tech Project Management](https://spacejobs.now/jobs/constellr/working-student-tech-project-management?utm_source=github&utm_medium=internship-list) | Munich / Hybrid, Germany |  | in-germany | Dec 1 |

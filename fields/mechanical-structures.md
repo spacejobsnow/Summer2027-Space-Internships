@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "41 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Rocket Lab, Firefly Aerospace, Astranis and more), updated daily."
+description: "40 open mechanical, structures and thermal internships and co-ops at space companies in the US (Intuitive Machines, Rocket Lab, Firefly Aerospace, Astranis and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**41 open in the United States at 24 companies, most at Intuitive Machines, Rocket Lab, Firefly Aerospace, Astranis, Inversion Space. Updated 22 Dec 2026.**
+**40 open in the United States at 23 companies, most at Intuitive Machines, Rocket Lab, Firefly Aerospace, Astranis, Rendezvous Robotics. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -15,7 +15,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 |---|---|---|---|---|---|
 | **L3Harris** | [Material Process Engineering Intern](https://spacejobs.now/jobs/l3harris/material-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week | Dec 19 |
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | posted-this-week, with-housing | Dec 16 |
-| **Quantum Space** | [Engineering Intern (Spring 2027)](https://spacejobs.now/jobs/quantum-space/engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Tulsa, OK |  | posted-this-week, Spring 2027, freshmen-and-sophomores | Dec 16 |
 | **L3Harris** | [Intern, Tool Design Engineer](https://spacejobs.now/jobs/l3harris/intern-tool-design-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 14 |
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/structures-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027, with-housing | Dec 9 |
 | **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Atlanta, GA |  | Summer 2027 | Dec 9 |

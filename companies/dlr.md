@@ -1,11 +1,11 @@
 ---
 title: "German Aerospace Center (DLR) internships 2027: open roles, pay and how to apply"
-description: "31 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Flight software and GNC; Science, imaging and Earth data), updated daily."
+description: "32 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Software and IT; Systems, integration and test), updated daily."
 ---
 
 # German Aerospace Center (DLR) internships (2027)
 
-**31 open. Updated 22 Dec 2026.**
+**32 open. Updated 22 Dec 2026.**
 
 How German Aerospace Center (DLR)'s internship program works, who may apply and when: [German Aerospace Center (DLR) internships on SpaceJobs.Now](https://spacejobs.now/employers/dlr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,6 +13,7 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **German Aerospace Center (DLR)** | [Studentische Hilfskraft (w/m/d) - Teilzeit 19,5 Std/Woche](https://spacejobs.now/jobs/dlr/studentische-hilfskraft-w-m-d-teilzeit-19-5-std-woche?utm_source=github&utm_medium=internship-list) | Bonn, Germany |  | in-germany | Dec 22 |
 | **German Aerospace Center (DLR)** | [Student (f/m/x) - Set-up, commissioning and evaluation of a SHIMM / RINGSS and C-DIMM](https://spacejobs.now/jobs/dlr/student-f-m-x-set-up-commissioning-and-evaluation-of-a-shimm-ringss-and-c-dimm?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  | in-germany | Dec 19 |
 | **German Aerospace Center (DLR)** | [Studentische Tätigkeit (w/m/d) - Aufbau, Inbetriebnahme u. Evaluation eines SHIMM / RINGSS u. C-DIMM](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-w-m-d-aufbau-inbetriebnahme-u-evaluation-eines-shimm-ringss-u-c?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  | in-germany | Dec 19 |
 | **German Aerospace Center (DLR)** | [Student/in Masterarbeit (w/m/d) - Synthese und Charakterisierung hypergoler Raumfahrttreibstoffe](https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-synthese-und-charakterisierung-hypergoler?utm_source=github&utm_medium=internship-list) | Lampoldshausen, Germany |  | in-germany | Dec 19 |

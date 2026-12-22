@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "41 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Apex, Impulse Space and more), updated daily."
+description: "41 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Lunar Outpost, Intuitive Machines and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**41 open in the United States at 21 companies, most at Astranis, Firefly Aerospace, Apex, Impulse Space, Intuitive Machines. Updated 22 Dec 2026.**
+**41 open in the United States at 22 companies, most at Astranis, Firefly Aerospace, Lunar Outpost, Intuitive Machines, Impulse Space. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -29,6 +29,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Integrated Testing Intern](https://spacejobs.now/jobs/intuitive-machines/integrated-testing-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  | freshmen-and-sophomores | Nov 16 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Barrios Technology** | [Engineering Intern - Summer 2027](https://spacejobs.now/jobs/barrios-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
+| **BAE Systems Space & Mission Systems** | [Space Systems - Mission Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-systems-mission-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | Summer 2027, freshmen-and-sophomores | Nov 5 |
 | **Apex** | [Software Engineering Internship, Test & Automation (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-test-automation-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Orbion Space Technology** | [Engineering Intern - Summer 2027](https://spacejobs.now/jobs/orbion-space-technology/engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houghton, MI |  | Summer 2027 | Nov 2 |
 | **Impulse Space** | [Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/assembly-integration-and-test-ai-t-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
@@ -45,7 +46,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Voyager Technologies** | [2027 Systems Engineering Intern](https://spacejobs.now/jobs/voyager/2027-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **CesiumAstro** | [Summer 2027 - Systems Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-systems-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 1 more |  | Summer 2027 | Sep 25 |
 | **Astranis** | [Electrical Integration Intern - RF (Summer 2027)](https://spacejobs.now/jobs/astranis/electrical-integration-intern-rf-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 24 |
-| **Astranis** | [Propulsion Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 23 |
 | **Astranis** | [Hardware Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/hardware-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 21 |
 | **Astranis** | [Assembly, Integration, and Test Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/assembly-integration-and-test-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 21 |

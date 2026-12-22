@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data internships at space companies (2027)"
-description: "5 open science, imaging and earth data internships and co-ops at space companies in the US (Planet, Anduril, Varda Space Industries, BAE Systems Space & Mission Systems and more), updated daily."
+description: "6 open science, imaging and earth data internships and co-ops at space companies in the US (BAE Systems Space & Mission Systems, Planet, Varda Space Industries, Anduril and more), updated daily."
 ---
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**5 open in the United States at 4 companies, most at Planet, Anduril, Varda Space Industries, BAE Systems Space & Mission Systems. Updated 22 Dec 2026.**
+**6 open in the United States at 4 companies, most at BAE Systems Space & Mission Systems, Planet, Varda Space Industries, Anduril. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | posted-this-week, Summer 2027, freshmen-and-sophomores | Dec 21 |
 | **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | posted-this-week, Summer 2027, freshmen-and-sophomores | Dec 18 |
 | **Planet** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://spacejobs.now/jobs/planet/intern-radiometry-software-engineering-calibration-validation?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 17 |
 | **Planet** | [Intern, Machine Learning & AI](https://spacejobs.now/jobs/planet/intern-machine-learning-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $42–$63/hr | posted-this-week | Dec 16 |

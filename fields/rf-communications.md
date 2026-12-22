@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "7 open rf, communications and payloads internships and co-ops at space companies in the US (Astranis, National Radio Astronomy Observatory, CesiumAstro, Intuitive Machines and more), updated daily."
+description: "7 open rf, communications and payloads internships and co-ops at space companies in the US (Astranis, CesiumAstro, Inversion Space, National Radio Astronomy Observatory and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**7 open in the United States at 7 companies, most at Astranis, National Radio Astronomy Observatory, CesiumAstro, Intuitive Machines, Impulse Space. Updated 22 Dec 2026.**
+**7 open in the United States at 7 companies, most at Astranis, CesiumAstro, Inversion Space, National Radio Astronomy Observatory, Planet. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
