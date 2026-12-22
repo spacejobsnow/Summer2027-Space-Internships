@@ -5,7 +5,7 @@ description: "58 open business and programs internships and co-ops at space comp
 
 # Business and programs internships at space companies (2027)
 
-**58 open in the United States at 22 companies, most at Planet, Iridium, Lockheed Martin, Rocket Lab, Virginia Space. Updated 21 Dec 2026.**
+**58 open in the United States at 22 companies, most at Planet, Iridium, Lockheed Martin, Rocket Lab, Virginia Space. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

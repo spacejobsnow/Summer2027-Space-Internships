@@ -5,7 +5,7 @@ description: "22 open Rocket Factory Augsburg internships and co-ops outside the
 
 # Rocket Factory Augsburg internships (2027)
 
-**22 open. Updated 21 Dec 2026.**
+**22 open. Updated 22 Dec 2026.**
 
 How Rocket Factory Augsburg's internship program works, who may apply and when: [Rocket Factory Augsburg internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-factory-augsburg/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

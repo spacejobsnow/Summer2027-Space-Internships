@@ -1,11 +1,11 @@
 ---
 title: "Viasat internships 2027: open roles, pay and how to apply"
-description: "5 open Viasat internships and co-ops in the US (Software and IT; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "5 open Viasat internships and co-ops in the US (Mechanical, structures and thermal; Manufacturing; Systems, integration and test), updated daily."
 ---
 
 # Viasat internships (2027)
 
-**5 open in the United States. Updated 21 Dec 2026.**
+**5 open in the United States. Updated 22 Dec 2026.**
 
 How Viasat's internship program works, who may apply and when: [Viasat internships on SpaceJobs.Now](https://spacejobs.now/employers/viasat/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
