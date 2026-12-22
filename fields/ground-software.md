@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "36 open software and it internships and co-ops at space companies in the US (Varda Space Industries, SpaceX, Lunar Outpost, Planet and more), updated daily."
+description: "36 open software and it internships and co-ops at space companies in the US (Varda Space Industries, Astranis, Iridium, Lunar Outpost and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**36 open in the United States at 24 companies, most at Varda Space Industries, SpaceX, Lunar Outpost, Planet, Iridium. Updated 22 Dec 2026.**
+**36 open in the United States at 24 companies, most at Varda Space Industries, Astranis, Iridium, Lunar Outpost, SpaceX. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

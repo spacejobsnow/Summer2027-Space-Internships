@@ -1,6 +1,6 @@
 ---
 title: "Bastion Technologies internships 2027: open roles, pay and how to apply"
-description: "5 open Bastion Technologies internships and co-ops in the US (Quality and mission assurance; Systems, integration and test; Business and programs), updated daily."
+description: "5 open Bastion Technologies internships and co-ops in the US (Quality and mission assurance; Business and programs; Systems, integration and test), updated daily."
 ---
 
 # Bastion Technologies internships (2027)

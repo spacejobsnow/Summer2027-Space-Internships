@@ -1,6 +1,6 @@
 ---
 title: "German Aerospace Center (DLR) internships 2027: open roles, pay and how to apply"
-description: "32 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Software and IT; Systems, integration and test), updated daily."
+description: "32 open German Aerospace Center (DLR) internships and co-ops outside the US (RF, communications and payloads; Software and IT; Science, imaging and Earth data), updated daily."
 ---
 
 # German Aerospace Center (DLR) internships (2027)
