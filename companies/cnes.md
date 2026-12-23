@@ -1,11 +1,11 @@
 ---
 title: "CNES (French space agency) internships 2027: open roles, pay and how to apply"
-description: "31 open CNES (French space agency) internships and co-ops outside the US (Software and IT; Business and programs; Science, imaging and Earth data), updated daily."
+description: "31 open CNES (French space agency) internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Business and programs), updated daily."
 ---
 
 # CNES (French space agency) internships (2027)
 
-**31 open. Updated 22 Dec 2026.**
+**31 open. Updated 23 Dec 2026.**
 
 How CNES (French space agency)'s internship program works, who may apply and when: [CNES (French space agency) internships on SpaceJobs.Now](https://spacejobs.now/employers/cnes/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -35,8 +35,8 @@ How CNES (French space agency)'s internship program works, who may apply and whe
 | **CNES (French space agency)** | [STAGE - Ingénieur.e IA appliquée à la navigation spatiale H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-ia-appliquee-a-la-navigation-spatiale-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Nov 2 |
 | **CNES (French space agency)** | [Stage - Ingénieur.e Santé et Sécurité au Travail H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-sante-et-securite-au-travail-h-f?utm_source=github&utm_medium=internship-list) | Kourou, French Guiana |  |  | Nov 2 |
 | **CNES (French space agency)** | [STAGE - Développement d'un logiciel de missionisation de centre de contrôle H/F](https://spacejobs.now/jobs/cnes/stage-developpement-d-un-logiciel-de-missionisation-de-centre-de-controle-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
-| **CNES (French space agency)** | [STAGE – Performance et couverture du segment sol VHF SVOM H/F](https://spacejobs.now/jobs/cnes/stage-performance-et-couverture-du-segment-sol-vhf-svom-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Traitement de données satellitaires H/F](https://spacejobs.now/jobs/cnes/stage-traitement-de-donnees-satellitaires-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
+| **CNES (French space agency)** | [STAGE – Performance et couverture du segment sol VHF SVOM H/F](https://spacejobs.now/jobs/cnes/stage-performance-et-couverture-du-segment-sol-vhf-svom-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Ingénieur.e modélisation des systèmes propulsifs H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-modelisation-des-systemes-propulsifs-h-f?utm_source=github&utm_medium=internship-list) | Paris, France |  | in-france | Oct 30 |
 | **CNES (French space agency)** | [STAGE - Juriste Droit Public - intervention publique dans le secteur économique](https://spacejobs.now/jobs/cnes/stage-juriste-droit-public-intervention-publique-dans-le-secteur-economique?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 27 |
 | **CNES (French space agency)** | [STAGE - Comparaison performances 5G et DVBS2 dans un contexte constellations H/F](https://spacejobs.now/jobs/cnes/stage-comparaison-performances-5g-et-dvbs2-dans-un-contexte-constellations-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  | in-france | Oct 27 |

@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Maryland (2027)"
-description: "12 open space internships and co-ops in Maryland (Rocket Lab, Intuitive Machines, ASRC Federal, Viasat and more), updated daily."
+description: "11 open space internships and co-ops in Maryland (Rocket Lab, Intuitive Machines, Johns Hopkins APL, Viasat and more), updated daily."
 ---
 
 # Space and aerospace internships in Maryland (2027)
 
-**12 open at 5 companies, most at Rocket Lab, Intuitive Machines, ASRC Federal, Viasat, Johns Hopkins APL. Updated 22 Dec 2026.**
+**11 open at 4 companies, most at Rocket Lab, Intuitive Machines, Johns Hopkins APL, Viasat. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **ASRC Federal** | [Spacecraft Engineer Intern (supporting the Naval Research Lab)](https://spacejobs.now/jobs/asrc-federal/spacecraft-engineer-intern-supporting-the-naval-research-lab?utm_source=github&utm_medium=internship-list) | Welcome, MD |  |  | Dec 15 |
 | **Viasat** | [System Test Automation Engineer Intern](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-intern?utm_source=github&utm_medium=internship-list) | Germantown, MD | $20.91–$56.97/hr | with-housing | Dec 10 |
 | **Intuitive Machines** | [Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 20 |
 | **Intuitive Machines** | [Logistics and Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/logistics-and-mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 13 |

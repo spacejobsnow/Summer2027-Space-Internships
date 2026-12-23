@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "41 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Impulse Space, Lunar Outpost and more), updated daily."
+description: "40 open systems, integration and test internships and co-ops at space companies in the US (Astranis, Firefly Aerospace, Apex, Lunar Outpost and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**41 open in the United States at 22 companies, most at Astranis, Firefly Aerospace, Impulse Space, Lunar Outpost, Intuitive Machines. Updated 22 Dec 2026.**
+**40 open in the United States at 21 companies, most at Astranis, Firefly Aerospace, Apex, Lunar Outpost, Impulse Space. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **Umbra** | [Engineering Internship Opportunities (2027)](https://spacejobs.now/jobs/umbra/engineering-internship-opportunities-2027?utm_source=github&utm_medium=internship-list) | Arlington, Virginia | $30–$40/hr | posted-this-week | Dec 18 |
-| **Bastion Technologies** | [Engineering Intern - Part Time (BT-26250)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26250?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week, freshmen-and-sophomores | Dec 17 |
 | **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr |  | Dec 13 |
 | **Viasat** | [System Test Automation Engineer Intern](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-intern?utm_source=github&utm_medium=internship-list) | Germantown, MD | $20.91–$56.97/hr | with-housing | Dec 10 |
 | **Planet** | [Intern, Engineering Program Management](https://spacejobs.now/jobs/planet/intern-engineering-program-management?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |

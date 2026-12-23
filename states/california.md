@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in California (2027)"
-description: "148 open space internships and co-ops in California (Astranis, Rocket Lab, Planet, Varda Space Industries and more), updated daily."
+description: "148 open space internships and co-ops in California (Astranis, Planet, Rocket Lab, Varda Space Industries and more), updated daily."
 ---
 
 # Space and aerospace internships in California (2027)
 
-**148 open at 23 companies, most at Astranis, Rocket Lab, Planet, Varda Space Industries, Impulse Space. Updated 22 Dec 2026.**
+**148 open at 23 companies, most at Astranis, Planet, Rocket Lab, Varda Space Industries, Apex. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/california?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Astranis** | [Avionics Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | posted-this-week, Spring 2027 | Dec 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Financial Strategy, Planning & Analysis Intern](https://spacejobs.now/jobs/jpl/financial-strategy-planning-analysis-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | posted-this-week, freshmen-and-sophomores | Dec 21 |
 | **Impulse Space** | [Accounting Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Dec 19 |
 | **Apex** | [Software Engineering (FPGA) Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | posted-this-week, Summer 2027 | Dec 18 |
@@ -26,8 +27,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Planet** | [Intern, Human Resources & Tech Enablement](https://spacejobs.now/jobs/planet/intern-human-resources-tech-enablement?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
 | **Planet** | [Intern, Talent Management & Career Growth](https://spacejobs.now/jobs/planet/intern-talent-management-career-growth?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
 | **Planet** | [Intern, Employee Experience](https://spacejobs.now/jobs/planet/intern-employee-experience?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
-| **Planet** | [Intern, Machine Learning & AI](https://spacejobs.now/jobs/planet/intern-machine-learning-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $42–$63/hr | posted-this-week | Dec 16 |
-| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 16 |
+| **Planet** | [Intern, Machine Learning & AI](https://spacejobs.now/jobs/planet/intern-machine-learning-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $42–$63/hr |  | Dec 16 |
+| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 16 |
 | **Viasat** | [Cybersecurity Software Engineer Intern](https://spacejobs.now/jobs/viasat/cybersecurity-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Carlsbad, CA | $20.91–$56.97/hr | with-housing | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 14 |
 | **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr |  | Dec 13 |
@@ -69,8 +70,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Impulse Space** | [Development Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/development-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **Impulse Space** | [Supply Chain Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $30/hr | Summer 2027 | Oct 30 |
-| **Impulse Space** | [Propulsion Test Engineering Intern (Mojave - Summer 2027)](https://spacejobs.now/jobs/impulse-space/propulsion-test-engineering-intern-mojave-summer-2027?utm_source=github&utm_medium=internship-list) | Mojave, California | $30/hr | Summer 2027 | Oct 30 |
 | **Cowboy Space** | [Intern, Software Engineering, 2027](https://spacejobs.now/jobs/cowboy-space/intern-software-engineering-2027?utm_source=github&utm_medium=internship-list) | San Carlos, California | $1,800/wk |  | Oct 30 |
+| **Cowboy Space** | [Internship 2027](https://spacejobs.now/jobs/cowboy-space/internship-2027?utm_source=github&utm_medium=internship-list) | San Carlos, CA and 1 more | $1,800/wk |  | Oct 30 |
 | **Astranis** | [Procurement Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/procurement-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Oct 29 |
 | **Rocket Lab** | [Quality Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/quality-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Spring 2027, with-housing | Oct 29 |
 | **Varda Space Industries** | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://spacejobs.now/jobs/varda/pharmaceutical-lab-internship-crystallization-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Oct 22 |
@@ -134,7 +135,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027, with-housing | Sep 17 |
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Pasadena, CA and 2 more |  | Summer 2027, with-housing, in-canada | Sep 17 |
-| **Rocket Lab** | [Security Analyst Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/security-analyst-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Spring 2027, with-housing | Sep 16 |
 | **Rocket Lab** | [Propulsion Analyst Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/propulsion-analyst-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027, with-housing | Sep 16 |
 | **Rocket Lab** | [Propulsion Analyst Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/propulsion-analyst-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Spring 2027, with-housing | Sep 16 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more | $25–$28/hr | Spring 2027, with-housing | Sep 16 |

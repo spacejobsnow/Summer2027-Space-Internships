@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "59 open business and programs internships and co-ops at space companies in the US (Planet, Iridium, Lockheed Martin, Virginia Space and more), updated daily."
+description: "59 open business and programs internships and co-ops at space companies in the US (Planet, Iridium, Lockheed Martin, Rocket Lab and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**59 open in the United States at 22 companies, most at Planet, Iridium, Lockheed Martin, Virginia Space, NASA Jet Propulsion Laboratory (JPL). Updated 22 Dec 2026.**
+**59 open in the United States at 22 companies, most at Planet, Iridium, Lockheed Martin, Rocket Lab, Virginia Space. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -22,9 +22,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Planet** | [Intern, Talent Management & Career Growth](https://spacejobs.now/jobs/planet/intern-talent-management-career-growth?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
 | **Planet** | [Intern, Employee Experience](https://spacejobs.now/jobs/planet/intern-employee-experience?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 17 |
 | **Bastion Technologies** | [Business Innovation Intern - Part Time (BT-26249)](https://spacejobs.now/jobs/bastion-technologies/business-innovation-intern-part-time-bt-26249?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | posted-this-week, freshmen-and-sophomores | Dec 17 |
-| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr | posted-this-week | Dec 16 |
-| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
-| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  | posted-this-week | Dec 16 |
+| **Planet** | [Intern, Communications](https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 16 |
+| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
+| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 15 |
 | **Iridium** | [Demand and Digital Marketing Internship - Summer 2027](https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 15 |
 | **Planet** | [Intern, Finance & Accounting](https://spacejobs.now/jobs/planet/intern-finance-accounting?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$60/hr |  | Dec 11 |
