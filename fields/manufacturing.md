@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "23 open manufacturing internships and co-ops at space companies in the US (Firefly Aerospace, L3Harris, Rocket Lab, Varda Space Industries and more), updated daily."
+description: "34 open manufacturing internships and co-ops at space companies in the US (NASA, L3Harris, Firefly Aerospace, Rocket Lab and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**23 open in the United States at 13 companies, most at Firefly Aerospace, L3Harris, Rocket Lab, Varda Space Industries, Astranis. Updated 23 Dec 2026.**
+**34 open in the United States at 14 companies, most at NASA, L3Harris, Firefly Aerospace, Rocket Lab, Astranis. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,15 +13,26 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **NASA** | [Additive Manufacturing Combustion Devices and Turbomachinery Hardware (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/additive-manufacturing-combustion-devices-and-turbomachinery-hardware-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Dec 10 |
+| **NASA** | [Sorbent Analytical Lab Technician Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/sorbent-analytical-lab-technician-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Dec 10 |
+| **NASA** | [Advanced Thermoplastic Composites for Aircraft Manufacturing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-thermoplastic-composites-for-aircraft-manufacturing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia |  | Summer 2027 | Dec 9 |
+| **NASA** | [Novel Composite Space Structures (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/novel-composite-space-structures-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia |  | Summer 2027 | Dec 9 |
+| **NASA** | [Physics-based surrogate model generation for modeling composites (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/physics-based-surrogate-model-generation-for-modeling-composites-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio |  | Summer 2027 | Dec 9 |
 | **Lockheed Martin** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $22.66–$31.67/hr |  | Dec 8 |
 | **Firefly Aerospace** | [Internship - Electrical Components Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-components-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing - (Machine Shop) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-machine-shop-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Propulsion Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Structures Manufacturing (Composites) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-structures-manufacturing-composites-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
+| **NASA** | [Polymer Composite Materials and Manufacturing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/polymer-composite-materials-and-manufacturing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio |  | Summer 2027 | Dec 4 |
 | **L3Harris** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Mason, OH |  |  | Dec 4 |
+| **NASA** | [Additive Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio |  | Summer 2027 | Nov 23 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | with-housing | Nov 6 |
+| **NASA** | [Advanced Optical Structure and Device Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-optical-structure-and-device-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia |  | Summer 2027, freshmen-and-sophomores | Nov 3 |
+| **NASA** | [Fabrication Technician & Operations Mentor for FIRST Robotics “The Pink Team” (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/fabrication-technician-operations-mentor-for-first-robotics-the-pink-team-summer-2027?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida |  | Summer 2027, freshmen-and-sophomores | Nov 3 |
+| **NASA** | [KSC Makerspace Technician Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/ksc-makerspace-technician-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida |  | Summer 2027, freshmen-and-sophomores | Nov 3 |
 | **United Launch Alliance** | [Weld Engineering Internship - Summer 2027](https://spacejobs.now/jobs/united-launch-alliance/weld-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Decatur, AL |  | Summer 2027, freshmen-and-sophomores | Oct 30 |
+| **NASA** | [In-Space Manufacturing (ISM) Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/in-space-manufacturing-ism-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027, freshmen-and-sophomores | Oct 22 |
 | **Inversion Space** | [Manufacturing Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/manufacturing-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr |  | Oct 14 |
 | **L3Harris** | [Manufacturing Engineering Intern (Salt Lake City, UT)](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern-salt-lake-city-ut?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT | $22–$40.50/hr |  | Oct 6 |
 | **Muon Space** | [Industrial Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/industrial-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40–$50/hr | Summer 2027 | Oct 3 |

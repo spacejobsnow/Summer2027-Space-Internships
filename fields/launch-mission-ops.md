@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations internships at space companies (2027)"
-description: "10 open launch and mission operations internships and co-ops at space companies in the US (Firefly Aerospace, Intuitive Machines, Planet, Reflect Orbital and more), updated daily."
+description: "18 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Reflect Orbital and more), updated daily."
 ---
 
 # Launch and mission operations internships at space companies (2027)
 
-**10 open in the United States at 6 companies, most at Firefly Aerospace, Intuitive Machines, Planet, Reflect Orbital, Virginia Space. Updated 23 Dec 2026.**
+**18 open in the United States at 8 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Reflect Orbital, Virginia Space. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/launch-mission-ops?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,13 +13,21 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Space Tactics and Test (Group 09-93)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-space-tactics-and-test-group-09-93?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | freshmen-and-sophomores, with-housing | Dec 23 |
+| **NASA** | [Autonomous Spacecraft Operations & Planning for Small Body Missions (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/autonomous-spacecraft-operations-planning-for-small-body-missions-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | Summer 2027 | Dec 15 |
 | **Planet** | [Intern, Space Operations - Collection Planning](https://spacejobs.now/jobs/planet/intern-space-operations-collection-planning?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 11 |
+| **NASA** | [Mission Operations Platform Engineering / IT Systems Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/mission-operations-platform-engineering-it-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Dec 10 |
+| **NASA** | [Mission Operations Graphic Design Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/mission-operations-graphic-design-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027, freshmen-and-sophomores | Dec 7 |
 | **Firefly Aerospace** | [Internship - Launch Site Development - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-development-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Launch Site - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-summer-2027?utm_source=github&utm_medium=internship-list) | Vandenberg AFB, CA |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Mission Operations (Spacecraft) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mission-operations-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **NASA** | [Mission Operations and Control Center Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/mission-operations-and-control-center-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027, freshmen-and-sophomores | Dec 4 |
+| **NASA** | [Fight Operations Directorate Summer Internship in the Fight Dynamics Division (Summer 2027)](https://spacejobs.now/jobs/nasa/fight-operations-directorate-summer-internship-in-the-fight-dynamics-division-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Nov 20 |
 | **Intuitive Machines** | [Mission Operations Support Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mission-operations-support-engineering-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Intuitive Machines** | [Lunar Lander Mission Operations Intern](https://spacejobs.now/jobs/intuitive-machines/lunar-lander-mission-operations-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
+| **NASA** | [System for Photogrammetric Imaging, Detection, and Ranging (SPIDR) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/system-for-photogrammetric-imaging-detection-and-ranging-spidr-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida |  | Summer 2027, freshmen-and-sophomores | Oct 26 |
+| **NASA** | [Launch Operations: Risk-Based Insight (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/launch-operations-risk-based-insight-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida |  | Summer 2027 | Oct 13 |
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=internship-list) | Remote (United States) | $28/hr |  | Oct 9 |
 | **Virginia Space** | [Technical Operations Engineer Intern](https://spacejobs.now/jobs/virginia-space/technical-operations-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Reflect Orbital** | [Mission Operations Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/mission-operations-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |
