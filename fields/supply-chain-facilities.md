@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "19 open supply chain and facilities internships and co-ops at space companies in the US (NASA, Rocket Lab, Impulse Space, SpaceX and more), updated daily."
+description: "18 open supply chain and facilities internships and co-ops at space companies in the US (NASA, Rocket Lab, Impulse Space, CesiumAstro and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**19 open in the United States at 12 companies, most at NASA, Rocket Lab, Impulse Space, SpaceX, Varda Space Industries. Updated 24 Dec 2026.**
+**18 open in the United States at 12 companies, most at NASA, Rocket Lab, Impulse Space, CesiumAstro, Planet. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,7 +16,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen-and-sophomores | Dec 14 |
 | **Planet** | [Intern, Inventory and Procurement Operations](https://spacejobs.now/jobs/planet/intern-inventory-and-procurement-operations?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |
 | **NASA** | [Michoud Assembly Facility Site Management and Operations (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/michoud-assembly-facility-site-management-and-operations-summer-2027-internship?utm_source=github&utm_medium=internship-list) | New Orleans, Louisiana |  | Summer 2027, freshmen-and-sophomores | Dec 8 |
-| **NASA** | [Michoud Assembly Facility Video Production/Multimedia Specialist (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/michoud-assembly-facility-video-production-multimedia-specialist-summer-2027-internship?utm_source=github&utm_medium=internship-list) | New Orleans, Louisiana |  | Summer 2027, freshmen-and-sophomores | Dec 8 |
 | **Varda Space Industries** | [Supply Chain Internship - Summer 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027, with-housing | Dec 7 |
 | **Firefly Aerospace** | [Internship - Supply Chain - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-supply-chain-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **NASA** | [Facilities Management Data Power App Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/facilities-management-data-power-app-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027, freshmen-and-sophomores | Dec 2 |

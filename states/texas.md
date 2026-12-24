@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Texas (2027)"
-description: "72 open space internships and co-ops in Texas (NASA, Firefly Aerospace, Intuitive Machines, The Exploration Company and more), updated daily."
+description: "73 open space internships and co-ops in Texas (NASA, Firefly Aerospace, Intuitive Machines, Barrios Technology and more), updated daily."
 ---
 
 # Space and aerospace internships in Texas (2027)
 
-**72 open at 8 companies, most at NASA, Firefly Aerospace, Intuitive Machines, The Exploration Company, CesiumAstro. Updated 24 Dec 2026.**
+**73 open at 9 companies, most at NASA, Firefly Aerospace, Intuitive Machines, Barrios Technology, CesiumAstro. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/texas?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,12 +14,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **NASA** | [Thermal Technology Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/thermal-technology-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | posted-this-week, Summer 2027, freshmen-and-sophomores | Dec 18 |
-| **NASA** | [Columbia Scientific Balloon Facility Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/columbia-scientific-balloon-facility-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Palestine, Texas |  | posted-this-week, Summer 2027 | Dec 17 |
+| **NASA** | [Columbia Scientific Balloon Facility Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/columbia-scientific-balloon-facility-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Palestine, Texas |  | Summer 2027 | Dec 17 |
+| **Interlune** | [Lunar Science Intern - Experimental Geochemistry](https://spacejobs.now/jobs/interlune/lunar-science-intern-experimental-geochemistry?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Dec 15 |
 | **NASA** | [Orion Backup Flight Software Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/orion-backup-flight-software-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Dec 14 |
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
-| **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Accounting - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-accounting-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Human Resources - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-human-resources-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing (Tooling Design) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-tooling-design-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Materials & Processes - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-materials-processes-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
@@ -28,8 +29,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Engine Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-engine-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Systems Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-systems-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
-| **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-guidance-navigation-controls-gnc-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Electrical Components Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-components-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing - (Machine Shop) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-machine-shop-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Propulsion Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
@@ -43,8 +44,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/project-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Dec 3 |
 | **NASA** | [Archives Metadata Intern - NASA Johnson Space Center (Summer 2027)](https://spacejobs.now/jobs/nasa/archives-metadata-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Dec 2 |
 | **NASA** | [Archives Processing Intern - NASA Johnson Space Center (Summer 2027)](https://spacejobs.now/jobs/nasa/archives-processing-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Dec 2 |
-| **NASA** | [Astronaut Health and Performance Internships 2027 (Summer 2027)](https://spacejobs.now/jobs/nasa/astronaut-health-and-performance-internships-2027-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Dec 1 |
 | **NASA** | [ECLSS Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/eclss-project-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Dec 1 |
+| **NASA** | [Astronaut Health and Performance Internships 2027 (Summer 2027)](https://spacejobs.now/jobs/nasa/astronaut-health-and-performance-internships-2027-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027 | Dec 1 |
 | **NASA** | [Shuttle TPS Knowledge & SI Archive Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/shuttle-tps-knowledge-si-archive-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Nov 24 |
 | **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | Summer 2027 | Nov 20 |
 | **NASA** | [Fight Operations Directorate Summer Internship in the Fight Dynamics Division (Summer 2027)](https://spacejobs.now/jobs/nasa/fight-operations-directorate-summer-internship-in-the-fight-dynamics-division-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Nov 20 |

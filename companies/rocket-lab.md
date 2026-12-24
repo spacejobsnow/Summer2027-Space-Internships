@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab internships 2027: open roles, pay and how to apply"
-description: "22 open Rocket Lab internships and co-ops (21 in the US) (Business and programs; Mechanical, structures and thermal; Manufacturing), updated daily."
+description: "23 open Rocket Lab internships and co-ops (21 in the US) (Business and programs; Mechanical, structures and thermal; Propulsion), updated daily."
 ---
 
 # Rocket Lab internships (2027)
 
-**22 open, 21 of them in the United States. Updated 24 Dec 2026.**
+**23 open, 21 of them in the United States. Updated 24 Dec 2026.**
 
 How Rocket Lab's internship program works, who may apply and when: [Rocket Lab internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ How Rocket Lab's internship program works, who may apply and when: [Rocket Lab i
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Spacecraft Operations Automation Intern](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-automation-intern?utm_source=github&utm_medium=internship-list) | Auckland, New Zealand |  | posted-this-week, in-new-zealand | Dec 23 |
 | **Rocket Lab** | [Flight Software Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $30.00/hr | Summer 2027, with-housing | Dec 11 |
 | **Rocket Lab** | [Total Rewards Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/total-rewards-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027, with-housing | Nov 19 |
 | **Rocket Lab** | [Ground Systems Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Middle River, MD and 1 more |  | Summer 2027, with-housing | Nov 2 |

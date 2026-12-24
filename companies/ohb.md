@@ -1,11 +1,11 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "26 open OHB internships and co-ops outside the US (Software and IT; Mechanical, structures and thermal; Business and programs), updated daily."
+description: "27 open OHB internships and co-ops outside the US (Software and IT; Business and programs; Mechanical, structures and thermal), updated daily."
 ---
 
 # OHB internships (2027)
 
-**26 open. Updated 24 Dec 2026.**
+**27 open. Updated 24 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,8 +13,9 @@ How OHB's internship program works, who may apply and when: [OHB internships on 
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **OHB** | [Working student communication (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-communication-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | posted-this-week, in-germany | Dec 23 |
 | **OHB** | [Working Student IT Communication & Digital Workplace (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-it-communication-digital-workplace-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | posted-this-week, in-germany | Dec 18 |
-| **OHB** | [Intern (m/f/d): Product Development Applications](https://spacejobs.now/jobs/ohb/intern-m-f-d-product-development-applications?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | posted-this-week, in-germany | Dec 17 |
+| **OHB** | [Intern (m/f/d): Product Development Applications](https://spacejobs.now/jobs/ohb/intern-m-f-d-product-development-applications?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Dec 17 |
 | **OHB** | [Intern (m/f/d)](https://spacejobs.now/jobs/ohb/intern-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Dec 14 |
 | **OHB** | [Bachelor’s or Master’s Student (m/f/d) in Materials Science and Metal Forming](https://spacejobs.now/jobs/ohb/bachelor-s-or-master-s-student-m-f-d-in-materials-science-and-metal-forming?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Dec 4 |
 | **OHB** | [Working Student (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Dec 2 |
@@ -28,8 +29,8 @@ How OHB's internship program works, who may apply and when: [OHB internships on 
 | **OHB** | [Working student (m/f/d) Project Management Launcher](https://spacejobs.now/jobs/ohb/working-student-m-f-d-project-management-launcher?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Nov 18 |
 | **OHB** | [Working Student Operational Purchasing (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-operational-purchasing-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  | in-germany | Nov 12 |
 | **OHB** | [Working student in quality assurance (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-in-quality-assurance-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Oct 23 |
-| **OHB** | [Working Student, End User Services (f/m/d)](https://spacejobs.now/jobs/ohb/working-student-end-user-services-f-m-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Oct 9 |
 | **OHB** | [Working Student: User Support for SAP & Authorizations (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-user-support-for-sap-authorizations-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  | in-germany | Oct 9 |
+| **OHB** | [Working Student, End User Services (f/m/d)](https://spacejobs.now/jobs/ohb/working-student-end-user-services-f-m-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Oct 9 |
 | **OHB** | [Intern unsolicited (m/f/d)](https://spacejobs.now/jobs/ohb/intern-unsolicited-m-f-d?utm_source=github&utm_medium=internship-list) | Mainz, Germany and 1 more |  | in-germany | Aug 20 |
 | **OHB** | [Working Student (m/f/d) Engineering Unsolicited](https://spacejobs.now/jobs/ohb/working-student-m-f-d-engineering-unsolicited?utm_source=github&utm_medium=internship-list) | Mainz, Germany |  | in-germany | Aug 18 |
 | **OHB** | [Students (working students, internships, thesis) unsolicited (m/f/d)](https://spacejobs.now/jobs/ohb/students-working-students-internships-thesis-unsolicited-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  | in-germany | Jul 13 |

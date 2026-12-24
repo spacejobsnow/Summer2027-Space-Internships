@@ -1,6 +1,6 @@
 ---
 title: "Lockheed Martin internships 2027: open roles, pay and how to apply"
-description: "13 open Lockheed Martin internships and co-ops in the US (Business and programs; Software and IT; Quality and mission assurance), updated daily."
+description: "13 open Lockheed Martin internships and co-ops in the US (Business and programs; Software and IT; Systems, integration and test), updated daily."
 ---
 
 # Lockheed Martin internships (2027)
@@ -13,7 +13,7 @@ How Lockheed Martin's internship program works, who may apply and when: [Lockhee
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr | posted-this-week | Dec 17 |
+| **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $20.14–$28.15/hr | Summer 2027 | Dec 16 |
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |

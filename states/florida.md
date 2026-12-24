@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Florida (2027)"
-description: "14 open space internships and co-ops in Florida (NASA, Bastion Technologies, Stoke Space, Lockheed Martin and more), updated daily."
+description: "14 open space internships and co-ops in Florida (NASA, Stoke Space, CesiumAstro, Bastion Technologies and more), updated daily."
 ---
 
 # Space and aerospace internships in Florida (2027)
 
-**14 open at 5 companies, most at NASA, Bastion Technologies, Stoke Space, Lockheed Martin, CesiumAstro. Updated 24 Dec 2026.**
+**14 open at 5 companies, most at NASA, Stoke Space, CesiumAstro, Bastion Technologies, Lockheed Martin. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/florida?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

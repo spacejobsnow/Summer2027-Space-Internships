@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "47 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, CesiumAstro, Muon Space and more), updated daily."
+description: "45 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, CesiumAstro, SpaceX and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**47 open in the United States at 22 companies, most at NASA, Astranis, CesiumAstro, Muon Space, Impulse Space. Updated 24 Dec 2026.**
+**45 open in the United States at 23 companies, most at NASA, Astranis, CesiumAstro, SpaceX, Muon Space. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,25 +14,23 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
 | **MIT Lincoln Laboratory** | [Printed Circuit Board Designer Co-Op (6-month term) - Group 07-76](https://spacejobs.now/jobs/mit-lincoln-laboratory/printed-circuit-board-designer-co-op-6-month-term-group-07-76?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$32/hr |  | Dec 23 |
+| **Overview Energy** | [Electrical Engineering Intern](https://spacejobs.now/jobs/overview-energy/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | United States | $30–$40/hr | posted-this-week | Dec 23 |
 | **Astranis** | [Avionics Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | posted-this-week, Spring 2027 | Dec 22 |
 | **Apex** | [Software Engineering (FPGA) Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | posted-this-week, Summer 2027 | Dec 18 |
 | **Planet** | [Intern, Electrical Engineer](https://spacejobs.now/jobs/planet/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 18 |
-| **NASA** | [Columbia Scientific Balloon Facility Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/columbia-scientific-balloon-facility-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Palestine, Texas |  | posted-this-week, Summer 2027 | Dec 17 |
-| **Redwire** | [Hardware Engineering Internship - Marlborough, MA](https://spacejobs.now/jobs/redwire/hardware-engineering-internship-marlborough-ma?utm_source=github&utm_medium=internship-list) | Marlborough, MA | $28.00–$36.00/hr |  | Dec 16 |
+| **NASA** | [Columbia Scientific Balloon Facility Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/columbia-scientific-balloon-facility-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Palestine, Texas |  | Summer 2027 | Dec 17 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |
 | **Frontgrade Technologies** | [Electronics Engineer Intern](https://spacejobs.now/jobs/frontgrade/electronics-engineer-intern?utm_source=github&utm_medium=internship-list) | Hauppauge, NY | $30–$39/hr |  | Dec 8 |
-| **NASA** | [EMI Test & Simulation Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/emi-test-simulation-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio |  | Summer 2027 | Dec 8 |
 | **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Starfish Space** | [Electrical Engineering Intern](https://spacejobs.now/jobs/starfish-space/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges | freshmen-and-sophomores | Dec 3 |
-| **NASA** | [LCS Computer Hardware Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/lcs-computer-hardware-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida |  | Summer 2027, freshmen-and-sophomores | Dec 3 |
 | **Muon Space** | [Harness Design Co-Op](https://spacejobs.now/jobs/muon-space/harness-design-co-op?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40–$50/hr |  | Nov 21 |
 | **NASA** | [RTMD and Ground Control Station (GCS) and Flight System for Open eVTOL/RAVEN (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/rtmd-and-ground-control-station-gcs-and-flight-system-for-open-evtol-raven-summer-2027?utm_source=github&utm_medium=internship-list) | Edwards AFB, California |  | Summer 2027, freshmen-and-sophomores | Nov 18 |
-| **Impulse Space** | [Digital Signal Processing Graduate Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/impulse-space/digital-signal-processing-graduate-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $34/hr | Summer 2027, graduate-students | Nov 17 |
 | **Intuitive Machines** | [Avionics Engineer – EE Design Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-ee-design-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **NASA** | [Flight Termination System Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/flight-termination-system-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Edwards AFB, California |  | Summer 2027, freshmen-and-sophomores | Nov 16 |
 | **NASA** | [Physics Informed Machine Learning for Space Power System (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/physics-informed-machine-learning-for-space-power-system-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | Summer 2027 | Nov 14 |
 | **Sierra Lobo** | [Electrical Engineering Intern - Spring 2027](https://spacejobs.now/jobs/sierra-lobo/electrical-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Milan, OH |  | Spring 2027 | Nov 9 |
 | **NASA** | [Testing Division Electrical Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/testing-division-electrical-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio |  | Summer 2027, freshmen-and-sophomores | Nov 9 |
+| **York Space Systems** | [Space Vehicle Electrical Engineering Intern](https://spacejobs.now/jobs/york-space-systems/space-vehicle-electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $31–$38/hr |  | Nov 6 |
 | **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **NASA** | [Lunar Heat Pump: Industrial PLC & Hardware Integration (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/lunar-heat-pump-industrial-plc-hardware-integration-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | Summer 2027, freshmen-and-sophomores | Oct 30 |
 | **NASA** | [Radiation-Tolerant Crew Laptop (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/radiation-tolerant-crew-laptop-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Oct 22 |

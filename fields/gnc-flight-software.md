@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "46 open flight software and gnc internships and co-ops at space companies in the US (NASA, Astranis, Lunar Outpost, Intuitive Machines and more), updated daily."
+description: "54 open flight software and gnc internships and co-ops at space companies in the US (NASA, Astranis, Rendezvous Robotics, Overview Energy and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**46 open in the United States at 16 companies, most at NASA, Astranis, Lunar Outpost, Intuitive Machines, Inversion Space. Updated 24 Dec 2026.**
+**54 open in the United States at 18 companies, most at NASA, Astranis, Rendezvous Robotics, Overview Energy, Reflect Orbital. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,15 +13,21 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term | Posted |
 |---|---|---|---|---|---|
+| **Overview Energy** | [Embedded Systems Intern](https://spacejobs.now/jobs/overview-energy/embedded-systems-intern?utm_source=github&utm_medium=internship-list) | United States | $30–$40/hr | posted-this-week | Dec 23 |
+| **Overview Energy** | [GNC Intern](https://spacejobs.now/jobs/overview-energy/gnc-intern?utm_source=github&utm_medium=internship-list) | United States | $30–$40/hr | posted-this-week | Dec 23 |
 | **NASA** | [Orbit and orbital drag analysis for thermospheric density calibration objects (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/orbit-and-orbital-drag-analysis-for-thermospheric-density-calibration-objects-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | posted-this-week, Summer 2027 | Dec 21 |
 | **NASA** | [Advancing Orbit Estimation and Prediction Methodologies (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advancing-orbit-estimation-and-prediction-methodologies-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | posted-this-week, Summer 2027 | Dec 18 |
 | **NASA** | [Lunar Landing Manual Control and Pilot Modeling (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/lunar-landing-manual-control-and-pilot-modeling-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | posted-this-week, Summer 2027 | Dec 18 |
-| **Planet** | [Intern, Edge AI](https://spacejobs.now/jobs/planet/intern-edge-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 17 |
+| **Planet** | [Intern, Edge AI](https://spacejobs.now/jobs/planet/intern-edge-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 17 |
+| **NASA** | [Autonomous Spacecraft Operations & Planning for Small Body Missions (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/autonomous-spacecraft-operations-planning-for-small-body-missions-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | Summer 2027 | Dec 15 |
 | **NASA** | [Terrain-Relative Navigation & Shape Model Construction for Small Body Missions (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/terrain-relative-navigation-shape-model-construction-for-small-body-missions-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | Summer 2027 | Dec 15 |
 | **NASA** | [Orion Backup Flight Software Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/orion-backup-flight-software-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas |  | Summer 2027, freshmen-and-sophomores | Dec 14 |
 | **Rocket Lab** | [Flight Software Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $30.00/hr | Summer 2027, with-housing | Dec 11 |
+| **NASA** | [Resilience Analysis and Design (Grad Students) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/resilience-analysis-and-design-grad-students-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | Summer 2027 | Dec 8 |
+| **NASA** | [Resilience Analysis and Design (Undergrads) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/resilience-analysis-and-design-undergrads-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | Summer 2027, freshmen-and-sophomores | Dec 8 |
 | **Firefly Aerospace** | [Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-guidance-navigation-controls-gnc-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **NASA** | [Embedded Rust Pathfinder for Spacecraft Mechanism Control (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/embedded-rust-pathfinder-for-spacecraft-mechanism-control-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland |  | Summer 2027, freshmen-and-sophomores | Dec 4 |
+| **NASA** | [UAS Hardware and Software Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/uas-hardware-and-software-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia |  | Summer 2027, freshmen-and-sophomores | Dec 4 |
 | **Starfish Space** | [Guidance, Navigation and Control (GNC) Engineering Intern](https://spacejobs.now/jobs/starfish-space/guidance-navigation-and-control-gnc-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 3 |
 | **NASA** | [Human Landing System (HLS)-GNC Guidance Development and Testing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/human-landing-system-hls-gnc-guidance-development-and-testing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Dec 3 |
 | **NASA** | [Human Landing System (HLS)-GNC-Controls (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/human-landing-system-hls-gnc-controls-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Dec 2 |
@@ -31,6 +37,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Flight Software Intern](https://spacejobs.now/jobs/intuitive-machines/flight-software-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Intuitive Machines** | [Guidance, Navigation & Controls (GNC) Intern](https://spacejobs.now/jobs/intuitive-machines/guidance-navigation-controls-gnc-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **NASA** | [Onsite - Rotorcraft Aeromechanics Drone/UAS Flight Testing - Summer 2027 (Internship)](https://spacejobs.now/jobs/nasa/onsite-rotorcraft-aeromechanics-drone-uas-flight-testing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California |  | Summer 2027 | Nov 13 |
+| **York Space Systems** | [ACS Engineering Intern](https://spacejobs.now/jobs/york-space-systems/acs-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $25–$30/hr |  | Nov 12 |
 | **NASA** | [Flight & Ground Software Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/flight-ground-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama |  | Summer 2027 | Nov 12 |
 | **NASA** | [System Identification and Data Analysis for Aircraft and Launch Vehicles (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/system-identification-and-data-analysis-for-aircraft-and-launch-vehicles-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia |  | Summer 2027 | Nov 12 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Nov 11 |
@@ -54,8 +61,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Flight Software Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 22 |
 | **Astranis** | [Flight Software Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/flight-software-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 22 |
 | **Rendezvous Robotics** | [GNC Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
-| **Lunar Outpost** | [Embedded Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/embedded-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, Colorado | $24.00/hr | Summer 2027 | Sep 15 |
+| **Lunar Outpost** | [Embedded Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/embedded-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 15 |
 | **Lunar Outpost** | [Robotics Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/robotics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 15 |
 | **Reflect Orbital** | [Embedded Firmware Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/embedded-firmware-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
 | **Reflect Orbital** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/flight-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 2 |
+| **York Space Systems** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/york-space-systems/flight-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $22–$26/hr |  | Sep 2 |
 | **Rendezvous Robotics** | [GNC Intern (Spring 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Spring 2027 | Jul 27 |
