@@ -5,7 +5,7 @@ description: "22 open Rocket Lab internships and co-ops (21 in the US) (Business
 
 # Rocket Lab internships (2027)
 
-**22 open, 21 of them in the United States. Updated 23 Dec 2026.**
+**22 open, 21 of them in the United States. Updated 24 Dec 2026.**
 
 How Rocket Lab's internship program works, who may apply and when: [Rocket Lab internships on SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

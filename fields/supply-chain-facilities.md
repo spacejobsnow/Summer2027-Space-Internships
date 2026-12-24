@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "19 open supply chain and facilities internships and co-ops at space companies in the US (NASA, Rocket Lab, Impulse Space, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
+description: "19 open supply chain and facilities internships and co-ops at space companies in the US (NASA, Rocket Lab, Impulse Space, SpaceX and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**19 open in the United States at 12 companies, most at NASA, Rocket Lab, Impulse Space, NASA Jet Propulsion Laboratory (JPL), Virginia Space. Updated 23 Dec 2026.**
+**19 open in the United States at 12 companies, most at NASA, Rocket Lab, Impulse Space, SpaceX, Varda Space Industries. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

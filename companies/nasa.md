@@ -5,7 +5,7 @@ description: "303 open NASA internships and co-ops in the US (Software and IT; M
 
 # NASA internships (2027)
 
-**303 open in the United States. Updated 23 Dec 2026.**
+**303 open in the United States. Updated 24 Dec 2026.**
 
 How NASA's internship program works, who may apply and when: [NASA internships on SpaceJobs.Now](https://spacejobs.now/employers/nasa/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

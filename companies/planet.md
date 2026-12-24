@@ -1,11 +1,11 @@
 ---
 title: "Planet internships 2027: open roles, pay and how to apply"
-description: "22 open Planet internships and co-ops (19 in the US) (Business and programs; Software and IT; Launch and mission operations), updated daily."
+description: "22 open Planet internships and co-ops (19 in the US) (Business and programs; Science, imaging and Earth data; Software and IT), updated daily."
 ---
 
 # Planet internships (2027)
 
-**22 open, 19 of them in the United States. Updated 23 Dec 2026.**
+**22 open, 19 of them in the United States. Updated 24 Dec 2026.**
 
 How Planet's internship program works, who may apply and when: [Planet internships on SpaceJobs.Now](https://spacejobs.now/employers/planet/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

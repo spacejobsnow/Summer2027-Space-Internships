@@ -1,11 +1,11 @@
 ---
 title: "Ursa Major internships 2027: open roles, pay and how to apply"
-description: "5 open Ursa Major internships and co-ops in the US (Business and programs; Software and IT; Propulsion), updated daily."
+description: "5 open Ursa Major internships and co-ops in the US (Business and programs; Software and IT; Supply chain and facilities), updated daily."
 ---
 
 # Ursa Major internships (2027)
 
-**5 open in the United States. Updated 23 Dec 2026.**
+**5 open in the United States. Updated 24 Dec 2026.**
 
 How Ursa Major's internship program works, who may apply and when: [Ursa Major internships on SpaceJobs.Now](https://spacejobs.now/employers/ursa-major/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
