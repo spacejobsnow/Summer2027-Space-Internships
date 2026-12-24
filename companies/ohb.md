@@ -1,6 +1,6 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "27 open OHB internships and co-ops outside the US (Software and IT; Business and programs; Mechanical, structures and thermal), updated daily."
+description: "27 open OHB internships and co-ops outside the US (Software and IT; Mechanical, structures and thermal; Business and programs), updated daily."
 ---
 
 # OHB internships (2027)

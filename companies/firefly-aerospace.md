@@ -1,6 +1,6 @@
 ---
 title: "Firefly Aerospace internships 2027: open roles, pay and how to apply"
-description: "24 open Firefly Aerospace internships and co-ops in the US (Systems, integration and test; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "24 open Firefly Aerospace internships and co-ops in the US (Manufacturing; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # Firefly Aerospace internships (2027)

@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "54 open flight software and gnc internships and co-ops at space companies in the US (NASA, Astranis, Rendezvous Robotics, Overview Energy and more), updated daily."
+description: "54 open flight software and gnc internships and co-ops at space companies in the US (NASA, Astranis, Inversion Space, Overview Energy and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**54 open in the United States at 18 companies, most at NASA, Astranis, Rendezvous Robotics, Overview Energy, Reflect Orbital. Updated 24 Dec 2026.**
+**54 open in the United States at 18 companies, most at NASA, Astranis, Inversion Space, Overview Energy, Intuitive Machines. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

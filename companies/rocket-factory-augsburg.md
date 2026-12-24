@@ -1,6 +1,6 @@
 ---
 title: "Rocket Factory Augsburg internships 2027: open roles, pay and how to apply"
-description: "23 open Rocket Factory Augsburg internships and co-ops outside the US (Launch and mission operations; Flight software and GNC; Avionics and electrical), updated daily."
+description: "23 open Rocket Factory Augsburg internships and co-ops outside the US (Avionics and electrical; Flight software and GNC; Launch and mission operations), updated daily."
 ---
 
 # Rocket Factory Augsburg internships (2027)

@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "89 open software and it internships and co-ops at space companies in the US (NASA, Reflect Orbital, The Exploration Company, Planet and more), updated daily."
+description: "89 open software and it internships and co-ops at space companies in the US (NASA, Varda Space Industries, MIT Lincoln Laboratory, Reflect Orbital and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**89 open in the United States at 27 companies, most at NASA, Reflect Orbital, The Exploration Company, Planet, Iridium. Updated 24 Dec 2026.**
+**89 open in the United States at 27 companies, most at NASA, Varda Space Industries, MIT Lincoln Laboratory, Reflect Orbital, Intuitive Machines. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

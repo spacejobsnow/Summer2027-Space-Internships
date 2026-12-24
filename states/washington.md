@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Washington (2027)"
-description: "12 open space internships and co-ops in Washington (Starfish Space, Stoke Space, Interlune, Cowboy Space and more), updated daily."
+description: "12 open space internships and co-ops in Washington (Starfish Space, Interlune, Gravitics, Stoke Space and more), updated daily."
 ---
 
 # Space and aerospace internships in Washington (2027)
 
-**12 open at 6 companies, most at Starfish Space, Stoke Space, Interlune, Cowboy Space, Gravitics. Updated 24 Dec 2026.**
+**12 open at 6 companies, most at Starfish Space, Interlune, Gravitics, Stoke Space, Cowboy Space. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/washington?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

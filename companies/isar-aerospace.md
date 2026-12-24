@@ -1,6 +1,6 @@
 ---
 title: "Isar Aerospace internships 2027: open roles, pay and how to apply"
-description: "9 open Isar Aerospace internships and co-ops outside the US (Business and programs; Quality and mission assurance; Mechanical, structures and thermal), updated daily."
+description: "9 open Isar Aerospace internships and co-ops outside the US (Business and programs; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
 ---
 
 # Isar Aerospace internships (2027)

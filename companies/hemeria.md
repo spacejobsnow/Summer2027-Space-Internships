@@ -1,6 +1,6 @@
 ---
 title: "Hemeria internships 2027: open roles, pay and how to apply"
-description: "5 open Hemeria internships and co-ops outside the US (Avionics and electrical; Science, imaging and Earth data; Software and IT), updated daily."
+description: "5 open Hemeria internships and co-ops outside the US (Avionics and electrical; Flight software and GNC; Science, imaging and Earth data), updated daily."
 ---
 
 # Hemeria internships (2027)

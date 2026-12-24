@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab internships 2027: open roles, pay and how to apply"
-description: "23 open Rocket Lab internships and co-ops (21 in the US) (Business and programs; Mechanical, structures and thermal; Propulsion), updated daily."
+description: "23 open Rocket Lab internships and co-ops (21 in the US) (Business and programs; Mechanical, structures and thermal; Supply chain and facilities), updated daily."
 ---
 
 # Rocket Lab internships (2027)

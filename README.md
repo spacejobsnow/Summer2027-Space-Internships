@@ -12,7 +12,7 @@ A role is added when the company posts it and taken off when the company takes i
 - International students: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)
 - Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
 - The same list as data: [data/internships.json](data/internships.json) (CC BY 4.0)
-- The next launch: Electron, BlackSky Gen-3 7, 26 Dec 2026 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/electron-blacksky-gen-3-7?utm_source=github&utm_medium=internship-list)
+- The next launch: Falcon 9 Block 5, Starlink Group 15-21, 26 Dec 2026 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/falcon-9-starlink-15-21?utm_source=github&utm_medium=internship-list)
 - Track your applications: [Space Internship Tracker 2027](https://west-jet-aee.notion.site/Space-Internship-Tracker-2027-41aa3227c17f80eea5b6e2c782d07180), a free Notion template with every company on this list and the deadlines
 - Run a space club, a rocketry team or a career center? Post the new internships in your Discord every day with the free [SpaceJobs.Now bot](https://discord.com/oauth2/authorize?client_id=1572871323687059558) (`/subscribe`, then internships), or put them in your newsletter or Slack from the [internships RSS feed](https://spacejobs.now/rss/jobs.xml?list=internships&source=github)
 
