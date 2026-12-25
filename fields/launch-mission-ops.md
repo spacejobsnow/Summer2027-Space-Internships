@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations internships at space companies (2027)"
-description: "15 open launch and mission operations internships and co-ops at space companies in the US (NASA, Firefly Aerospace, Intuitive Machines, Omitron and more), updated daily."
+description: "15 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Planet and more), updated daily."
 ---
 
 # Launch and mission operations internships at space companies (2027)
 
-**15 open in the United States at 8 companies, most at NASA, Firefly Aerospace, Intuitive Machines, Omitron, Virginia Space. Updated 25 Dec 2026.**
+**15 open in the United States at 8 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Planet, Virginia Space. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/launch-mission-ops?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

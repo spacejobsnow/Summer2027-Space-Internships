@@ -1,6 +1,6 @@
 ---
 title: "Overview Energy internships 2027: open roles, pay and how to apply"
-description: "6 open Overview Energy internships and co-ops in the US (Flight software and GNC; Science, imaging and Earth data; Systems, integration and test), updated daily."
+description: "6 open Overview Energy internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Avionics and electrical), updated daily."
 ---
 
 # Overview Energy internships (2027)

@@ -1,6 +1,6 @@
 ---
 title: "SpaceX internships 2027: open roles, pay and how to apply"
-description: "13 open SpaceX internships and co-ops in the US (Software and IT; Avionics and electrical; Business and programs), updated daily."
+description: "13 open SpaceX internships and co-ops in the US (Business and programs; Avionics and electrical; Software and IT), updated daily."
 ---
 
 # SpaceX internships (2027)
