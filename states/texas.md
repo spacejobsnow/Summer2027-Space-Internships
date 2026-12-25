@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Texas (2027)"
-description: "74 open space internships and co-ops in Texas (NASA, Firefly Aerospace, Intuitive Machines, CesiumAstro and more), updated daily."
+description: "74 open space internships and co-ops in Texas (Firefly Aerospace, NASA, Intuitive Machines, CesiumAstro and more), updated daily."
 ---
 
 # Space and aerospace internships in Texas (2027)
 
-**74 open at 10 companies, most at NASA, Firefly Aerospace, Intuitive Machines, CesiumAstro, Barrios Technology. Updated 25 Dec 2026.**
+**74 open at 10 companies, most at Firefly Aerospace, NASA, Intuitive Machines, CesiumAstro, The Exploration Company. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/texas?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

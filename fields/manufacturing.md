@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "30 open manufacturing internships and co-ops at space companies in the US (NASA, L3Harris, Firefly Aerospace, Rocket Lab and more), updated daily."
+description: "30 open manufacturing internships and co-ops at space companies in the US (NASA, Firefly Aerospace, L3Harris, Rocket Lab and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**30 open in the United States at 15 companies, most at NASA, L3Harris, Firefly Aerospace, Rocket Lab, Astranis. Updated 25 Dec 2026.**
+**30 open in the United States at 15 companies, most at NASA, Firefly Aerospace, L3Harris, Rocket Lab, Astranis. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

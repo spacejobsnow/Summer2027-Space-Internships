@@ -1,6 +1,6 @@
 ---
 title: "MIT Lincoln Laboratory internships 2027: open roles, pay and how to apply"
-description: "15 open MIT Lincoln Laboratory internships and co-ops in the US (RF, communications and payloads; Science, imaging and Earth data; Software and IT), updated daily."
+description: "15 open MIT Lincoln Laboratory internships and co-ops in the US (Science, imaging and Earth data; RF, communications and payloads; Software and IT), updated daily."
 ---
 
 # MIT Lincoln Laboratory internships (2027)

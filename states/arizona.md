@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Arizona (2027)"
-description: "11 open space internships and co-ops in Arizona (Iridium, L3Harris, Rocket Lab, Intuitive Machines and more), updated daily."
+description: "11 open space internships and co-ops in Arizona (Iridium, Rocket Lab, L3Harris, Northern Arizona University and more), updated daily."
 ---
 
 # Space and aerospace internships in Arizona (2027)
 
-**11 open at 6 companies, most at Iridium, L3Harris, Rocket Lab, Intuitive Machines, Viasat. Updated 25 Dec 2026.**
+**11 open at 6 companies, most at Iridium, Rocket Lab, L3Harris, Northern Arizona University, Viasat. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/arizona?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

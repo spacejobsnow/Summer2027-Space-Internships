@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "94 open software and it internships and co-ops at space companies in the US (NASA, Lockheed Martin, Reflect Orbital, MIT Lincoln Laboratory and more), updated daily."
+description: "94 open software and it internships and co-ops at space companies in the US (NASA, Lockheed Martin, Reflect Orbital, Varda Space Industries and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**94 open in the United States at 29 companies, most at NASA, Lockheed Martin, Reflect Orbital, MIT Lincoln Laboratory, Amazon Leo. Updated 25 Dec 2026.**
+**94 open in the United States at 29 companies, most at NASA, Lockheed Martin, Reflect Orbital, Varda Space Industries, Apex. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
