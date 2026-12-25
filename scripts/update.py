@@ -79,7 +79,17 @@ def in_us(job):
 
 
 def term(job):
-    return ", ".join(TERMS.get(f, f) for f in (job.get("facets") or []))
+    """The terms it names. Its other sub-lists (a country, "posted-this-week") are the site's own names, never a term: until
+    25 Dec 2026 they stood in this column as written there."""
+    return ", ".join(TERMS[f] for f in (job.get("facets") or []) if f in TERMS)
+
+
+# What else a posting says that a student looks for, in words.
+NOTES = {"freshmen-and-sophomores": "freshmen and sophomores", "graduate-students": "graduate students", "with-housing": "housing"}
+
+
+def notes(job):
+    return [NOTES[f] for f in (job.get("facets") or []) if f in NOTES]
 
 
 # What an employer's internships usually pay where that is published and its postings state none (NASA's stipend), from the
@@ -189,9 +199,9 @@ def write_company_pages(us, today):
 
 
 def rows(jobs):
-    out = ["| Company | Role | Location | Pay | Term | Posted |", "|---|---|---|---|---|---|"]
+    out = ["| Company | Role | Location | Pay | Term and notes | Posted |", "|---|---|---|---|---|---|"]
     for j in jobs:
-        out.append(f"| **{cell(j['company'])}** | [{cell(j['title'])}]({link(j['path'])}) | {cell(j.get('place'))} | {cell(pay(j))} | {term(j)} | {posted(j)} |")
+        out.append(f"| **{cell(j['company'])}** | [{cell(j['title'])}]({link(j['path'])}) | {cell(j.get('place'))} | {cell(pay(j))} | {'; '.join(t for t in [term(j), *notes(j)] if t)} | {posted(j)} |")
     return out
 
 
@@ -318,7 +328,7 @@ def main():
     write_pages(us_by_field, us_by_state, today, us)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     data = [{"company": j["company"], "title": j["title"], "location": j.get("place"), "in_us": in_us(j), "states": j.get("states") or [],
-             "pay": j.get("pay"), "pay_typical": None if j.get("pay") else USUAL_PAY.get(j["employer"]), "term": term(j) or None, "field": j.get("kind"), "posted": (j.get("postedAt") or "")[:10], "url": link(j["path"])} for j in ordered]
+             "pay": j.get("pay"), "pay_typical": None if j.get("pay") else USUAL_PAY.get(j["employer"]), "term": term(j) or None, "notes": notes(j), "field": j.get("kind"), "posted": (j.get("postedAt") or "")[:10], "url": link(j["path"])} for j in ordered]
     with open(os.path.join(ROOT, "data", "internships.json"), "w") as f:
         json.dump({"source": "SpaceJobs.Now (https://spacejobs.now)", "license": "CC BY 4.0", "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"), "internships": data}, f, indent=1)
     print(f"{len(us)} US, {len(abroad)} abroad, {companies} companies")
