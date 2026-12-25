@@ -5,18 +5,18 @@ description: "24 open Firefly Aerospace internships and co-ops in the US (Manufa
 
 # Firefly Aerospace internships (2027)
 
-**24 open in the United States. Updated 24 Dec 2026.**
+**24 open in the United States. Updated 25 Dec 2026.**
 
 How Firefly Aerospace's internship program works, who may apply and when: [Firefly Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/firefly-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
 [All space internships](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state) · [Europe, Canada and Asia-Pacific](../INTERNATIONAL.md)
 
-| Company | Role | Location | Pay | Term | Posted |
+| Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
+| **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Accounting - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-accounting-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Human Resources - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-human-resources-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
-| **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing (Tooling Design) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-tooling-design-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Materials & Processes - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-materials-processes-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
@@ -34,6 +34,6 @@ How Firefly Aerospace's internship program works, who may apply and when: [Firef
 | **Firefly Aerospace** | [Internship - Launch Site Development - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-development-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Launch Site - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-launch-site-summer-2027?utm_source=github&utm_medium=internship-list) | Vandenberg AFB, CA |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Mission Operations (Spacecraft) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mission-operations-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
-| **Firefly Aerospace** | [Internship - Propulsion Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Supply Chain - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-supply-chain-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
+| **Firefly Aerospace** | [Internship - Propulsion Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Quality Assurance - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-quality-assurance-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |

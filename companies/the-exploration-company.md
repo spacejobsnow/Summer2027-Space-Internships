@@ -1,22 +1,22 @@
 ---
 title: "The Exploration Company internships 2027: open roles, pay and how to apply"
-description: "8 open The Exploration Company internships and co-ops (4 in the US) (Systems, integration and test; Software and IT; Flight software and GNC), updated daily."
+description: "8 open The Exploration Company internships and co-ops (4 in the US) (Systems, integration and test; Software and IT; Mechanical, structures and thermal), updated daily."
 ---
 
 # The Exploration Company internships (2027)
 
-**8 open, 4 of them in the United States. Updated 24 Dec 2026.**
+**8 open, 4 of them in the United States. Updated 25 Dec 2026.**
 
 How The Exploration Company's internship program works, who may apply and when: [The Exploration Company internships on SpaceJobs.Now](https://spacejobs.now/employers/the-exploration-company/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
 [All space internships](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state) · [Europe, Canada and Asia-Pacific](../INTERNATIONAL.md)
 
-| Company | Role | Location | Pay | Term | Posted |
+| Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
-| **The Exploration Company** | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]](https://spacejobs.now/jobs/the-exploration-company/internship-mission-analysis-and-adaptation-of-space-vehicles-for-cryogenic-in-space?utm_source=github&utm_medium=internship-list) | Luxembourg |  | with-housing, in-luxembourg | Dec 17 |
-| **The Exploration Company** | [Intern- GNC](https://spacejobs.now/jobs/the-exploration-company/intern-gnc?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | with-housing, in-germany | Dec 15 |
-| **The Exploration Company** | [TPS Intern](https://spacejobs.now/jobs/the-exploration-company/tps-intern?utm_source=github&utm_medium=internship-list) | Bordeaux, France |  | with-housing, in-france | Dec 7 |
-| **The Exploration Company** | [ECLSS V&V Engineer Intern](https://spacejobs.now/jobs/the-exploration-company/eclss-v-v-engineer-intern?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | with-housing, in-germany | Nov 11 |
+| **The Exploration Company** | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]](https://spacejobs.now/jobs/the-exploration-company/internship-mission-analysis-and-adaptation-of-space-vehicles-for-cryogenic-in-space?utm_source=github&utm_medium=internship-list) | Luxembourg |  | housing | Dec 17 |
+| **The Exploration Company** | [Intern- GNC](https://spacejobs.now/jobs/the-exploration-company/intern-gnc?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | housing | Dec 15 |
+| **The Exploration Company** | [TPS Intern](https://spacejobs.now/jobs/the-exploration-company/tps-intern?utm_source=github&utm_medium=internship-list) | Bordeaux, France |  | housing | Dec 7 |
+| **The Exploration Company** | [ECLSS V&V Engineer Intern](https://spacejobs.now/jobs/the-exploration-company/eclss-v-v-engineer-intern?utm_source=github&utm_medium=internship-list) | Munich, Germany |  | housing | Nov 11 |
 | **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Summer 2027 | Sep 3 |
 | **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027 | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=internship-list) | Los Angeles, CA |  | Spring 2027 | Sep 3 |

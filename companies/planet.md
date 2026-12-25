@@ -5,16 +5,16 @@ description: "22 open Planet internships and co-ops (19 in the US) (Business and
 
 # Planet internships (2027)
 
-**22 open, 19 of them in the United States. Updated 24 Dec 2026.**
+**22 open, 19 of them in the United States. Updated 25 Dec 2026.**
 
 How Planet's internship program works, who may apply and when: [Planet internships on SpaceJobs.Now](https://spacejobs.now/employers/planet/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
 [All space internships](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state) · [Europe, Canada and Asia-Pacific](../INTERNATIONAL.md)
 
-| Company | Role | Location | Pay | Term | Posted |
+| Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
-| **Planet** | [Intern, RF Engineer](https://spacejobs.now/jobs/planet/intern-rf-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 18 |
-| **Planet** | [Intern, Electrical Engineer](https://spacejobs.now/jobs/planet/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr | posted-this-week | Dec 18 |
+| **Planet** | [Intern, RF Engineer](https://spacejobs.now/jobs/planet/intern-rf-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 18 |
+| **Planet** | [Intern, Electrical Engineer](https://spacejobs.now/jobs/planet/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 18 |
 | **Planet** | [Intern, Edge AI](https://spacejobs.now/jobs/planet/intern-edge-ai?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 17 |
 | **Planet** | [Intern, Geometric Software Engineer](https://spacejobs.now/jobs/planet/intern-geometric-software-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 17 |
 | **Planet** | [Intern, Total Rewards](https://spacejobs.now/jobs/planet/intern-total-rewards?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 17 |
@@ -32,6 +32,6 @@ How Planet's internship program works, who may apply and when: [Planet internshi
 | **Planet** | [Intern, Content Marketing (Customer Storytelling)](https://spacejobs.now/jobs/planet/intern-content-marketing-customer-storytelling?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 10 |
 | **Planet** | [Intern, Engineering Program Management](https://spacejobs.now/jobs/planet/intern-engineering-program-management?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |
 | **Planet** | [Intern, Inventory and Procurement Operations](https://spacejobs.now/jobs/planet/intern-inventory-and-procurement-operations?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |
-| **Planet** | [Working Student, Export Control/ International Trade Compliance (m/f/d)](https://spacejobs.now/jobs/planet/working-student-export-control-international-trade-compliance-m-f-d?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  | in-germany | Nov 23 |
-| **Planet** | [Working Student, SpaceOps](https://spacejobs.now/jobs/planet/working-student-spaceops?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  | in-germany | Oct 28 |
-| **Planet** | [Working Student, Professional Services](https://spacejobs.now/jobs/planet/working-student-professional-services?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  | in-germany | Sep 8 |
+| **Planet** | [Working Student, Export Control/ International Trade Compliance (m/f/d)](https://spacejobs.now/jobs/planet/working-student-export-control-international-trade-compliance-m-f-d?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  |  | Nov 23 |
+| **Planet** | [Working Student, SpaceOps](https://spacejobs.now/jobs/planet/working-student-spaceops?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  |  | Oct 28 |
+| **Planet** | [Working Student, Professional Services](https://spacejobs.now/jobs/planet/working-student-professional-services?utm_source=github&utm_medium=internship-list) | Berlin, Germany |  |  | Sep 8 |

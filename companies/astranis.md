@@ -5,15 +5,15 @@ description: "28 open Astranis internships and co-ops in the US (Avionics and el
 
 # Astranis internships (2027)
 
-**28 open in the United States. Updated 24 Dec 2026.**
+**28 open in the United States. Updated 25 Dec 2026.**
 
 How Astranis's internship program works, who may apply and when: [Astranis internships on SpaceJobs.Now](https://spacejobs.now/employers/astranis/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
 [All space internships](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state) · [Europe, Canada and Asia-Pacific](../INTERNATIONAL.md)
 
-| Company | Role | Location | Pay | Term | Posted |
+| Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
-| **Astranis** | [Avionics Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | posted-this-week, Spring 2027 | Dec 22 |
+| **Astranis** | [Avionics Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Spring 2027 | Dec 22 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Nov 11 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Nov 6 |
 | **Astranis** | [Procurement Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/procurement-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Oct 29 |

@@ -1,17 +1,17 @@
 ---
 title: "Voyager Technologies internships 2027: open roles, pay and how to apply"
-description: "7 open Voyager Technologies internships and co-ops in the US (Business and programs; Systems, integration and test; Avionics and electrical), updated daily."
+description: "7 open Voyager Technologies internships and co-ops in the US (Business and programs; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Voyager Technologies internships (2027)
 
-**7 open in the United States. Updated 24 Dec 2026.**
+**7 open in the United States. Updated 25 Dec 2026.**
 
 How Voyager Technologies's internship program works, who may apply and when: [Voyager Technologies internships on SpaceJobs.Now](https://spacejobs.now/employers/voyager/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
 [All space internships](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state) · [Europe, Canada and Asia-Pacific](../INTERNATIONAL.md)
 
-| Company | Role | Location | Pay | Term | Posted |
+| Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
 | **Voyager Technologies** | [2027 Accounting / Finance Intern](https://spacejobs.now/jobs/voyager/2027-accounting-finance-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Voyager Technologies** | [2027 Systems Engineering Intern](https://spacejobs.now/jobs/voyager/2027-systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |

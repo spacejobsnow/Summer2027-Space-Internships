@@ -5,12 +5,13 @@ CNES (French space agency)	cnes	29
 Astranis	astranis	28
 OHB	ohb	27
 Firefly Aerospace	firefly-aerospace	24
+Smithsonian National Air and Space Museum	national-air-and-space-museum	23
+Lockheed Martin	lockheed-martin	23
 Rocket Lab	rocket-lab	23
 Rocket Factory Augsburg	rocket-factory-augsburg	23
 Planet	planet	22
 Intuitive Machines	intuitive-machines	21
 MIT Lincoln Laboratory	mit-lincoln-laboratory	15
-Lockheed Martin	lockheed-martin	13
 SpaceX	spacex	13
 Varda Space Industries	varda	11
 Lunar Outpost	lunar-outpost	10
@@ -20,8 +21,8 @@ Isar Aerospace	isar-aerospace	9
 Apex	apex	9
 Iridium	iridium	9
 Constellr	constellr	8
-Impulse Space	impulse-space	8
 The Exploration Company	the-exploration-company	8
+Impulse Space	impulse-space	7
 Starfish Space	starfish-space	7
 CesiumAstro	cesiumastro	7
 Voyager Technologies	voyager	7
