@@ -82,6 +82,16 @@ def term(job):
     return ", ".join(TERMS.get(f, f) for f in (job.get("facets") or []))
 
 
+# What an employer's internships usually pay where that is published and its postings state none (NASA's stipend), from the
+# index's own record of each employer; main() fills it.
+USUAL_PAY = {}
+
+
+def pay(job):
+    usual = USUAL_PAY.get(job["employer"])
+    return job.get("pay") or (f"{usual} (typical)" if usual else None)
+
+
 def posted(job):
     try:
         return dt.datetime.fromisoformat(job["postedAt"].replace("Z", "+00:00")).strftime("%b %-d")
@@ -181,7 +191,7 @@ def write_company_pages(us, today):
 def rows(jobs):
     out = ["| Company | Role | Location | Pay | Term | Posted |", "|---|---|---|---|---|---|"]
     for j in jobs:
-        out.append(f"| **{cell(j['company'])}** | [{cell(j['title'])}]({link(j['path'])}) | {cell(j.get('place'))} | {cell(j.get('pay'))} | {term(j)} | {posted(j)} |")
+        out.append(f"| **{cell(j['company'])}** | [{cell(j['title'])}]({link(j['path'])}) | {cell(j.get('place'))} | {cell(pay(j))} | {term(j)} | {posted(j)} |")
     return out
 
 
@@ -206,6 +216,7 @@ def next_launch():
 
 def main():
     index = get("index")
+    USUAL_PAY.update({e["slug"]: e["internPay"] for e in index.get("employers", []) if e.get("internPay")})
     names = [f"kind-{k['kind']}" for k in index["kinds"]] + [s["code"] for s in index["states"]] + [f"facet-{f['facet']}" for f in index.get("facets", []) if f.get("page", True)]
     jobs = {}
     for name in names:
@@ -230,7 +241,7 @@ def main():
         "",
         f"**{len(us)} open in the United States, {len(abroad)} in Europe, Canada and Asia-Pacific, at {companies} companies. {summer} name Summer 2027 so far. Updated {today}.**",
         "",
-        "A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.",
+        "A role is added when the company posts it and taken off when the company takes it down. Pay is shown where the posting states it; NASA's postings state none, so its rows show the stipend its Space Grant programs publish, marked typical. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.",
         "",
         "- United States: the table below",
         f"- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md): ESA, Airbus, Thales Alenia Space, ArianeGroup, DLR, CNES, OHB and more ({len(abroad)} roles)",
@@ -307,7 +318,7 @@ def main():
     write_pages(us_by_field, us_by_state, today, us)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     data = [{"company": j["company"], "title": j["title"], "location": j.get("place"), "in_us": in_us(j), "states": j.get("states") or [],
-             "pay": j.get("pay"), "term": term(j) or None, "field": j.get("kind"), "posted": (j.get("postedAt") or "")[:10], "url": link(j["path"])} for j in ordered]
+             "pay": j.get("pay"), "pay_typical": None if j.get("pay") else USUAL_PAY.get(j["employer"]), "term": term(j) or None, "field": j.get("kind"), "posted": (j.get("postedAt") or "")[:10], "url": link(j["path"])} for j in ordered]
     with open(os.path.join(ROOT, "data", "internships.json"), "w") as f:
         json.dump({"source": "SpaceJobs.Now (https://spacejobs.now)", "license": "CC BY 4.0", "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"), "internships": data}, f, indent=1)
     print(f"{len(us)} US, {len(abroad)} abroad, {companies} companies")
