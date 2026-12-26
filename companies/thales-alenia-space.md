@@ -1,11 +1,11 @@
 ---
 title: "Thales Alenia Space internships 2027: open roles, pay and how to apply"
-description: "47 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Manufacturing), updated daily."
+description: "48 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Business and programs), updated daily."
 ---
 
 # Thales Alenia Space internships (2027)
 
-**47 open. Updated 25 Dec 2026.**
+**48 open. Updated 26 Dec 2026.**
 
 How Thales Alenia Space's internship program works, who may apply and when: [Thales Alenia Space internships on SpaceJobs.Now](https://spacejobs.now/employers/thales-alenia-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -19,6 +19,7 @@ How Thales Alenia Space's internship program works, who may apply and when: [Tha
 | **Thales Alenia Space** | [Stage - Définition d'une alternative de modélisation de composants logiciels conforme au standard SCM (Space Component Model) de l'ESA - F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-definition-d-une-alternative-de-modelisation-de-composants-logiciels-conforme-au?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Dec 18 |
 | **Thales Alenia Space** | [Stage – Ingénieur Systèmes & Outil IA – (H/F)](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-systemes-outil-ia-h-f?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Dec 18 |
 | **Thales Alenia Space** | [STAGE -Ingénieur Optimisation des services 5G par satellite grâce à l'IA -F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-optimisation-des-services-5g-par-satellite-grace-a-l-ia-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Dec 15 |
+| **Thales Alenia Space** | [STAGE - Chargé de projets RH -F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-charge-de-projets-rh-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Dec 4 |
 | **Thales Alenia Space** | [STAGE - Recherche et Développement IA Neuromorphique - Applications spatiales - F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-recherche-et-developpement-ia-neuromorphique-applications-spatiales-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Nov 24 |
 | **Thales Alenia Space** | [STAGE -Ingénieur Développement d'application - Comparaison et analyse de résultats RF - F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-d-application-comparaison-et-analyse-de-resultats-rf-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Nov 24 |
 | **Thales Alenia Space** | [STAGE- Chargé de Communication Evènementielle et Relations Media - F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-charge-de-communication-evenementielle-et-relations-media-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Nov 23 |

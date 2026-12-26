@@ -1,16 +1,16 @@
-NASA	nasa	303
-Thales Alenia Space	thales-alenia-space	47
+NASA	nasa	304
+Thales Alenia Space	thales-alenia-space	48
 German Aerospace Center (DLR)	dlr	31
 CNES (French space agency)	cnes	29
 Astranis	astranis	28
 OHB	ohb	27
 Firefly Aerospace	firefly-aerospace	24
 Smithsonian National Air and Space Museum	national-air-and-space-museum	23
-Lockheed Martin	lockheed-martin	23
 Rocket Lab	rocket-lab	23
 Rocket Factory Augsburg	rocket-factory-augsburg	23
 Planet	planet	22
 Intuitive Machines	intuitive-machines	21
+Lockheed Martin	lockheed-martin	19
 MIT Lincoln Laboratory	mit-lincoln-laboratory	15
 SpaceX	spacex	13
 Varda Space Industries	varda	11

@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "internships": [
   {
    "company": "University of Wyoming",
@@ -27,7 +27,7 @@
    "states": [
     "WI"
    ],
-   "pay": null,
+   "pay": "$7,800 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -43,13 +43,29 @@
    "states": [
     "OH"
    ],
-   "pay": null,
+   "pay": "$7,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
    "posted": "2026-12-25",
    "url": "https://spacejobs.now/jobs/university-of-toledo/astronomy-and-physics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "University of Oklahoma",
+   "title": "Astronomy and Physics Research Intern, Summer 2027",
+   "location": "Norman, OK",
+   "in_us": true,
+   "states": [
+    "OK"
+   ],
+   "pay": "$700/wk",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "science-imaging",
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/university-of-oklahoma/astronomy-and-physics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "University of Florida",
@@ -59,13 +75,29 @@
    "states": [
     "FL"
    ],
-   "pay": null,
+   "pay": "$6,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
    "posted": "2026-12-25",
    "url": "https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Space Vandenberg Intern, Summer 2027",
+   "location": "Vandenberg AFB, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$8,000 for 8 weeks",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "other",
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/us-space-force/space-vandenberg-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Texas Christian University",
@@ -75,7 +107,7 @@
    "states": [
     "TX"
    ],
-   "pay": null,
+   "pay": "$5,400 for 9 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -91,7 +123,7 @@
    "states": [
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 16 weeks",
    "pay_typical": null,
    "term": "Spring 2027",
    "notes": [],
@@ -118,6 +150,22 @@
    "url": "https://spacejobs.now/jobs/seti-institute/astrobiology-and-astronomy-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Rochester Institute of Technology",
+   "title": "Multimessenger Astrophysics Research Intern, Summer 2027",
+   "location": "Rochester, NY",
+   "in_us": true,
+   "states": [
+    "NY"
+   ],
+   "pay": "$6,000 for 10 weeks",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "science-imaging",
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/rochester-institute-of-technology/multimessenger-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Northwestern University",
    "title": "Astrophysics Research Intern, Summer 2027",
    "location": "Evanston, IL",
@@ -141,7 +189,7 @@
    "states": [
     "MA"
    ],
-   "pay": null,
+   "pay": "$7,700 for 11 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -173,7 +221,7 @@
    "states": [
     "LA"
    ],
-   "pay": null,
+   "pay": "$7,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -191,7 +239,7 @@
    ],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "graduate students"
    ],
@@ -214,6 +262,55 @@
    "field": "science-imaging",
    "posted": "2026-12-25",
    "url": "https://spacejobs.now/jobs/lasp/solar-and-space-physics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Institute for Astronomy, University of Hawaii",
+   "title": "Astronomy Research Intern, Summer 2027",
+   "location": "Honolulu, HI",
+   "in_us": true,
+   "states": [
+    "HI"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "science-imaging",
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/institute-for-astronomy-hawaii/astronomy-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Center for Astrophysics, Harvard & Smithsonian",
+   "title": "AI and Astrophysics Research Intern, Summer 2027",
+   "location": "Cambridge, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "science-imaging",
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/center-for-astrophysics/ai-and-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Student Airborne Research Program, Summer Intern",
+   "location": "San Diego, CA and 1 more",
+   "in_us": true,
+   "states": [
+    "CA",
+    "VA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": null,
+   "notes": [],
+   "field": "science-imaging",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/nasa/student-airborne-research-program-summer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Kepler Communications",
@@ -271,7 +368,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -290,7 +387,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -309,7 +406,7 @@
    ],
    "pay": "$25.50\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -328,7 +425,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -347,7 +444,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
    ],
@@ -365,7 +462,7 @@
    ],
    "pay": "$25.50\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -419,7 +516,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -438,7 +535,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
    ],
@@ -456,7 +553,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -493,7 +590,7 @@
    ],
    "pay": "$25\u2013$43.50/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores",
     "housing"
@@ -714,7 +811,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -730,7 +827,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -998,7 +1095,7 @@
    "states": [
     "MA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -1097,7 +1194,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1115,7 +1212,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1133,7 +1230,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1151,7 +1248,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1169,7 +1266,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1187,7 +1284,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -1203,7 +1300,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -1219,7 +1316,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1237,7 +1334,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1255,7 +1352,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -1271,7 +1368,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1289,7 +1386,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -1491,14 +1588,12 @@
   {
    "company": "Lockheed Martin",
    "title": "College Student - Technical - Summer Intern",
-   "location": "Huntsville, AL and 2 more",
+   "location": "Huntsville, AL",
    "in_us": true,
    "states": [
-    "AL",
-    "CA",
-    "CO"
+    "AL"
    ],
-   "pay": "$20.14\u2013$35.19/hr",
+   "pay": "$20.14\u2013$28.15/hr",
    "pay_typical": null,
    "term": null,
    "notes": [],
@@ -1631,7 +1726,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1649,7 +1744,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1667,7 +1762,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -1683,7 +1778,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -1929,7 +2024,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1947,7 +2042,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1965,7 +2060,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -1981,7 +2076,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -1999,7 +2094,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2017,7 +2112,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "avionics-electrical",
@@ -2073,6 +2168,22 @@
    "field": "business-programs",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/planet/intern-communications?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Redwire",
+   "title": "Hardware Engineering Internship - Marlborough, MA",
+   "location": "Marlborough, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$28.00\u2013$36.00/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "avionics-electrical",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/redwire/hardware-engineering-internship-marlborough-ma?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Viasat",
@@ -2163,7 +2274,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2181,7 +2292,7 @@
     "MS"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2309,7 +2420,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2325,7 +2436,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2341,7 +2452,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -2357,7 +2468,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -2373,7 +2484,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -2389,7 +2500,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "rf-communications",
@@ -2469,7 +2580,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -2485,7 +2596,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -2501,7 +2612,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2517,7 +2628,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2533,7 +2644,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2549,7 +2660,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2565,7 +2676,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -2581,7 +2692,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2599,7 +2710,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2617,7 +2728,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2635,7 +2746,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2653,7 +2764,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -2669,7 +2780,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -2846,7 +2957,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -2862,7 +2973,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -3055,7 +3166,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -3071,7 +3182,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -3087,7 +3198,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -3103,7 +3214,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "manufacturing",
@@ -3119,7 +3230,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -3237,7 +3348,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -3253,7 +3364,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -3269,7 +3380,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3287,7 +3398,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3303,7 +3414,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3319,7 +3430,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3335,7 +3446,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3351,7 +3462,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -3367,7 +3478,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3441,39 +3552,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/post-grad-student-technical-n5?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Manufacturing Engineering Intern",
-   "location": "Sunnyvale, CA and 1 more",
-   "in_us": true,
-   "states": [
-    "CA",
-    "CO"
-   ],
-   "pay": "$22.66\u2013$31.67/hr",
-   "pay_typical": null,
-   "term": null,
-   "notes": [],
-   "field": "manufacturing",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Project Management Intern",
-   "location": "Sunnyvale, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$25.18\u2013$35.19/hr",
-   "pay_typical": null,
-   "term": null,
-   "notes": [],
-   "field": "business-programs",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/project-management-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "Frontgrade Technologies",
    "title": "Mechanical Engineer Intern",
    "location": "Hauppauge, NY",
@@ -3520,22 +3598,6 @@
    "field": "avionics-electrical",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/frontgrade/electronics-engineer-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer (System Safety) - Intern",
-   "location": "King of Prussia, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$22.66\u2013$31.67/hr",
-   "pay_typical": null,
-   "term": null,
-   "notes": [],
-   "field": "quality-safety",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-system-safety-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Look Up Space",
@@ -3594,7 +3656,7 @@
     "LA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3612,7 +3674,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3628,7 +3690,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3644,7 +3706,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -3660,7 +3722,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -3676,7 +3738,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3694,7 +3756,7 @@
     "LA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3803,7 +3865,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$7,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -3820,7 +3882,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3838,7 +3900,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3856,7 +3918,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3874,7 +3936,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3892,7 +3954,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -3908,7 +3970,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -3924,7 +3986,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -3942,7 +4004,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4492,6 +4554,20 @@
    "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Thales Alenia Space",
+   "title": "STAGE - Charg\u00e9 de projets RH -F/H",
+   "location": "Toulouse, Haute-Garonne, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-charge-de-projets-rh-f-h?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "OHB",
    "title": "Bachelor\u2019s or Master\u2019s Student (m/f/d) in Materials Science and Metal Forming",
    "location": "Augsburg, Germany",
@@ -4514,7 +4590,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -4530,7 +4606,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -4546,7 +4622,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4564,7 +4640,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4582,7 +4658,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4600,7 +4676,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4618,7 +4694,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4636,7 +4712,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4654,7 +4730,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "manufacturing",
@@ -4670,7 +4746,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4774,7 +4850,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4792,7 +4868,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4810,7 +4886,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -4826,7 +4902,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4844,7 +4920,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4862,7 +4938,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4880,7 +4956,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -4896,7 +4972,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4914,7 +4990,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -4944,7 +5020,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4962,7 +5038,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -4980,7 +5056,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -4996,7 +5072,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -5012,7 +5088,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5030,7 +5106,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -5046,7 +5122,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -5062,7 +5138,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -5078,7 +5154,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5096,7 +5172,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -5112,7 +5188,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -5128,7 +5204,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5146,7 +5222,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5164,7 +5240,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5182,7 +5258,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5200,7 +5276,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5218,7 +5294,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5236,7 +5312,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5254,7 +5330,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5272,7 +5348,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -5288,7 +5364,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -5304,7 +5380,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -5320,7 +5396,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5338,7 +5414,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -5354,7 +5430,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5427,7 +5503,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5443,7 +5519,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5459,7 +5535,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5475,7 +5551,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5491,7 +5567,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5507,7 +5583,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5523,7 +5599,7 @@
    "states": [
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5540,7 +5616,7 @@
     "DC",
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5557,7 +5633,7 @@
     "DC",
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5573,7 +5649,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5589,7 +5665,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5605,7 +5681,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5621,7 +5697,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5637,7 +5713,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5653,7 +5729,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5669,7 +5745,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5685,7 +5761,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5701,7 +5777,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5717,7 +5793,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5733,7 +5809,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5749,7 +5825,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5765,7 +5841,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5809,7 +5885,7 @@
    "states": [
     "AZ"
    ],
-   "pay": null,
+   "pay": "$7,000 for the summer",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [],
@@ -5826,7 +5902,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5844,7 +5920,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5862,7 +5938,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -5878,7 +5954,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -5894,7 +5970,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5912,7 +5988,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -5928,7 +6004,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -5944,7 +6020,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5962,7 +6038,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -5980,7 +6056,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -5996,7 +6072,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -6026,7 +6102,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6044,7 +6120,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6080,22 +6156,6 @@
    "field": "launch-mission-ops",
    "posted": "2026-11-27",
    "url": "https://spacejobs.now/jobs/isar-aerospace/intern-working-student-flight-safety-f-m-d?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "IT Project Engineer- Intern",
-   "location": "Cape Canaveral, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$20.14\u2013$28.15/hr",
-   "pay_typical": null,
-   "term": null,
-   "notes": [],
-   "field": "ground-software",
-   "posted": "2026-11-27",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/it-project-engineer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "ICEYE",
@@ -6168,7 +6228,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -6184,7 +6244,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6202,7 +6262,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6220,7 +6280,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6376,7 +6436,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6394,7 +6454,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6412,7 +6472,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -6470,7 +6530,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "manufacturing",
@@ -6633,7 +6693,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6651,7 +6711,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6803,7 +6863,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -6819,7 +6879,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6893,7 +6953,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6911,7 +6971,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -6927,7 +6987,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -6945,7 +7005,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7041,7 +7101,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "graduate students"
@@ -7059,7 +7119,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7077,7 +7137,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7095,7 +7155,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7271,7 +7331,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7303,7 +7363,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "avionics-electrical",
@@ -7429,7 +7489,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7447,7 +7507,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -7463,7 +7523,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -7496,7 +7556,7 @@
    ],
    "pay": "$30.00/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
    "posted": "2026-11-12",
@@ -7665,7 +7725,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -7681,7 +7741,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -7697,7 +7757,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -7817,7 +7877,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7835,7 +7895,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -7853,7 +7913,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -7869,7 +7929,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -7982,7 +8042,7 @@
    "states": [
     "UT"
    ],
-   "pay": null,
+   "pay": "$7,000 for 10 weeks",
    "pay_typical": null,
    "term": "Summer 2027",
    "notes": [
@@ -8001,7 +8061,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "graduate students"
@@ -8019,7 +8079,7 @@
     "MS"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8037,7 +8097,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8055,7 +8115,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8073,7 +8133,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8091,7 +8151,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8151,7 +8211,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8169,7 +8229,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8187,7 +8247,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8360,7 +8420,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8454,7 +8514,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8472,7 +8532,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -8488,7 +8548,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8506,7 +8566,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8552,7 +8612,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8570,7 +8630,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -8586,7 +8646,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -8602,7 +8662,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -8618,7 +8678,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -8634,7 +8694,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8652,7 +8712,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8670,7 +8730,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8688,7 +8748,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8706,7 +8766,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8724,7 +8784,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8742,7 +8802,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8760,7 +8820,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8778,7 +8838,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8933,7 +8993,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8951,7 +9011,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -8969,7 +9029,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -8985,7 +9045,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -9001,7 +9061,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -9017,7 +9077,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -9060,7 +9120,7 @@
    "states": [],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
    "posted": "2026-11-01",
@@ -9074,7 +9134,7 @@
    "states": [],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "avionics-electrical",
    "posted": "2026-11-01",
@@ -9618,7 +9678,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9636,7 +9696,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9654,7 +9714,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9672,7 +9732,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -9778,7 +9838,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9796,7 +9856,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9828,7 +9888,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -9844,7 +9904,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -9860,7 +9920,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -9908,7 +9968,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -9924,7 +9984,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -9940,7 +10000,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -9956,7 +10016,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -9974,7 +10034,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "other",
@@ -10074,7 +10134,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10092,7 +10152,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10180,7 +10240,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10198,7 +10258,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10216,7 +10276,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10234,7 +10294,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10269,7 +10329,7 @@
    ],
    "pay": "$30.00/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
    "posted": "2026-10-22",
@@ -10312,7 +10372,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10330,7 +10390,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -10346,7 +10406,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -10362,7 +10422,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10380,7 +10440,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -10396,7 +10456,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10414,7 +10474,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10488,7 +10548,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -10504,7 +10564,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -10520,7 +10580,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -10536,7 +10596,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -10552,7 +10612,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10570,7 +10630,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -10586,7 +10646,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10634,7 +10694,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10652,7 +10712,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10670,7 +10730,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10688,7 +10748,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10706,7 +10766,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -10722,7 +10782,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -10738,7 +10798,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10756,7 +10816,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10774,7 +10834,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10792,7 +10852,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -10808,7 +10868,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10826,7 +10886,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10844,7 +10904,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10862,7 +10922,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10880,7 +10940,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10898,7 +10958,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -10933,7 +10993,7 @@
    ],
    "pay": "$30.00/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
    "posted": "2026-10-19",
@@ -10949,7 +11009,7 @@
    ],
    "pay": "$30.00/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "supply-chain-facilities",
    "posted": "2026-10-19",
@@ -10965,7 +11025,7 @@
    ],
    "pay": "$30.00/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
    "posted": "2026-10-19",
@@ -10981,7 +11041,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
    "posted": "2026-10-19",
@@ -10996,7 +11056,7 @@
     "DC"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11014,7 +11074,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11032,7 +11092,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11083,7 +11143,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "ground-software",
@@ -11099,7 +11159,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11117,7 +11177,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -11133,7 +11193,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11151,7 +11211,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -11167,7 +11227,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "avionics-electrical",
@@ -11183,7 +11243,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -11200,7 +11260,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
    "posted": "2026-10-15",
@@ -11216,7 +11276,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
    "posted": "2026-10-15",
@@ -11231,7 +11291,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11249,7 +11309,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11267,7 +11327,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11285,7 +11345,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "propulsion",
@@ -11301,7 +11361,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11320,7 +11380,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "manufacturing",
    "posted": "2026-10-14",
@@ -11336,7 +11396,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
    "posted": "2026-10-14",
@@ -11365,7 +11425,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11383,7 +11443,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11401,7 +11461,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "business-programs",
@@ -11417,7 +11477,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11435,7 +11495,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11453,7 +11513,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11471,7 +11531,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11489,7 +11549,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -11505,7 +11565,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11523,7 +11583,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11541,7 +11601,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11560,7 +11620,7 @@
    ],
    "pay": "$38\u2013$41/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "rf-communications",
    "posted": "2026-10-13",
@@ -11653,7 +11713,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11671,7 +11731,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11689,7 +11749,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11707,7 +11767,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11725,7 +11785,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11743,7 +11803,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11761,7 +11821,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11779,7 +11839,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11797,7 +11857,7 @@
     "MD"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "science-imaging",
@@ -11813,7 +11873,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11831,7 +11891,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -11847,7 +11907,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "mechanical-structures",
@@ -11863,7 +11923,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11881,7 +11941,7 @@
     "AL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11899,7 +11959,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11917,7 +11977,7 @@
     "TX"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11935,7 +11995,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -11951,7 +12011,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "systems-test",
@@ -11967,7 +12027,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -11985,7 +12045,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "gnc-flight-software",
@@ -12001,7 +12061,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -12019,7 +12079,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -12037,7 +12097,7 @@
     "OH"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "rf-communications",
@@ -12053,7 +12113,7 @@
     "FL"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "launch-mission-ops",
@@ -12069,7 +12129,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [],
    "field": "supply-chain-facilities",
@@ -12085,7 +12145,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -12103,7 +12163,7 @@
     "CA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -12121,7 +12181,7 @@
     "VA"
    ],
    "pay": null,
-   "pay_typical": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
    "term": "Summer 2027",
    "notes": [
     "freshmen and sophomores"
@@ -12216,7 +12276,7 @@
    ],
    "pay": "$22/hr",
    "pay_typical": null,
-   "term": null,
+   "term": "Winter 2026",
    "notes": [
     "freshmen and sophomores"
    ],
@@ -13703,7 +13763,7 @@
    ],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Summer 2027",
    "notes": [],
    "field": "other",
    "posted": "2026-09-11",
@@ -14151,7 +14211,7 @@
    "states": [],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Winter 2027",
    "notes": [],
    "field": "mechanical-structures",
    "posted": "2026-08-13",
@@ -14165,7 +14225,7 @@
    "states": [],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Winter 2027",
    "notes": [],
    "field": "avionics-electrical",
    "posted": "2026-08-13",
@@ -14509,7 +14569,7 @@
    "states": [],
    "pay": null,
    "pay_typical": null,
-   "term": null,
+   "term": "Fall 2026",
    "notes": [],
    "field": "avionics-electrical",
    "posted": "2026-05-25",

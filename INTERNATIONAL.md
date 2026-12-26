@@ -1,12 +1,12 @@
 # Space internships in Europe, Canada and Asia-Pacific
 
-219 open internships, traineeships and student roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list). Updated 25 Dec 2026.
+220 open internships, traineeships and student roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list). Updated 26 Dec 2026.
 
 [Back to the United States list](README.md)
 
 ## By company
 
-[Thales Alenia Space](companies/thales-alenia-space.md) (47), [German Aerospace Center (DLR)](companies/dlr.md) (31), [CNES (French space agency)](companies/cnes.md) (29), [OHB](companies/ohb.md) (27), [Rocket Factory Augsburg](companies/rocket-factory-augsburg.md) (23), [Isar Aerospace](companies/isar-aerospace.md) (9), [Constellr](companies/constellr.md) (8), [Eutelsat](companies/eutelsat.md) (6), [Hemeria](companies/hemeria.md) (5), [Spaceium](companies/spaceium.md) (5)
+[Thales Alenia Space](companies/thales-alenia-space.md) (48), [German Aerospace Center (DLR)](companies/dlr.md) (31), [CNES (French space agency)](companies/cnes.md) (29), [OHB](companies/ohb.md) (27), [Rocket Factory Augsburg](companies/rocket-factory-augsburg.md) (23), [Isar Aerospace](companies/isar-aerospace.md) (9), [Constellr](companies/constellr.md) (8), [Eutelsat](companies/eutelsat.md) (6), [Hemeria](companies/hemeria.md) (5), [Spaceium](companies/spaceium.md) (5)
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
@@ -69,6 +69,7 @@
 | **German Aerospace Center (DLR)** | [Bachelor/Masterarbeit: Konzeptstudie für neuartige Optische Bodenstationen (w/m/d)](https://spacejobs.now/jobs/dlr/bachelor-masterarbeit-konzeptstudie-fur-neuartige-optische-bodenstationen-w-m-d?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  |  | Dec 5 |
 | **German Aerospace Center (DLR)** | [Bachelor's/ Master's thesis: Development of a concept study for novel optical ground stations(f/m/d)](https://spacejobs.now/jobs/dlr/bachelor-s-master-s-thesis-development-of-a-concept-study-for-novel-optical-ground?utm_source=github&utm_medium=internship-list) | Oberpfaffenhofen, Germany |  | graduate students | Dec 5 |
 | **CNES (French space agency)** | [STAGE - Mesures d'émissivité entre 30 K et 300 K H/F](https://spacejobs.now/jobs/cnes/stage-mesures-d-emissivite-entre-30-k-et-300-k-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  |  | Dec 5 |
+| **Thales Alenia Space** | [STAGE - Chargé de projets RH -F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-charge-de-projets-rh-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Dec 4 |
 | **OHB** | [Bachelor’s or Master’s Student (m/f/d) in Materials Science and Metal Forming](https://spacejobs.now/jobs/ohb/bachelor-s-or-master-s-student-m-f-d-in-materials-science-and-metal-forming?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  |  | Dec 4 |
 | **OHB** | [Working Student (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Dec 2 |
 | **Constellr** | [Working Student - Tech Mission Planning](https://spacejobs.now/jobs/constellr/working-student-tech-mission-planning?utm_source=github&utm_medium=internship-list) | Munich / Hybrid, Germany |  |  | Dec 1 |
@@ -133,8 +134,8 @@
 | **Thales Alenia Space** | [STAGE – Ingénieur tests et automatisation de logiciels embarqués spatiaux – F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-tests-et-automatisation-de-logiciels-embarques-spatiaux-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Nov 2 |
 | **CNES (French space agency)** | [STAGE - Ingénieur.e IA appliquée à la navigation spatiale H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-ia-appliquee-a-la-navigation-spatiale-h-f?utm_source=github&utm_medium=internship-list) | Toulouse, France |  |  | Nov 2 |
 | **CNES (French space agency)** | [Stage - Ingénieur.e Santé et Sécurité au Travail H/F](https://spacejobs.now/jobs/cnes/stage-ingenieur-e-sante-et-securite-au-travail-h-f?utm_source=github&utm_medium=internship-list) | Kourou, French Guiana |  |  | Nov 2 |
-| **Spaceium** | [Mechanical Intern (Summer 27)](https://spacejobs.now/jobs/spaceium/mechanical-intern-summer-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  |  | Nov 1 |
-| **Spaceium** | [Electrical Intern (Summer 27)](https://spacejobs.now/jobs/spaceium/electrical-intern-summer-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  |  | Nov 1 |
+| **Spaceium** | [Mechanical Intern (Summer 27)](https://spacejobs.now/jobs/spaceium/mechanical-intern-summer-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  | Summer 2027 | Nov 1 |
+| **Spaceium** | [Electrical Intern (Summer 27)](https://spacejobs.now/jobs/spaceium/electrical-intern-summer-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  | Summer 2027 | Nov 1 |
 | **European Space Agency (ESA)** | [Intern in the Future Missions and Architecture Department - Microwave Instruments Section](https://spacejobs.now/jobs/esa/intern-in-the-future-missions-and-architecture-department-microwave-instruments-section?utm_source=github&utm_medium=internship-list) | Noordwijk, Netherlands |  |  | Nov 1 |
 | **European Space Agency (ESA)** | [Intern in the Mission Operations Department - Deep Space and External Services Section](https://spacejobs.now/jobs/esa/intern-in-the-mission-operations-department-deep-space-and-external-services-section?utm_source=github&utm_medium=internship-list) | Darmstadt, Germany |  |  | Nov 1 |
 | **German Aerospace Center (DLR)** | [Masterthesis (f/m/x) - Neural Horizon Mapping](https://spacejobs.now/jobs/dlr/masterthesis-f-m-x-neural-horizon-mapping?utm_source=github&utm_medium=internship-list) | Braunschweig, Germany |  |  | Oct 31 |
@@ -201,12 +202,12 @@
 | **OHB** | [Working Student (m/f/d) Engineering Unsolicited](https://spacejobs.now/jobs/ohb/working-student-m-f-d-engineering-unsolicited?utm_source=github&utm_medium=internship-list) | Mainz, Germany |  |  | Aug 18 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Systems Engineering](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-systems-engineering?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | Aug 17 |
 | **Astroscale** | [品質保証インターンシップ - Quality Assurance Internship](https://spacejobs.now/jobs/astroscale/quality-assurance-internship?utm_source=github&utm_medium=internship-list) | Tokyo, Sumida-ku, Japan |  |  | Aug 14 |
-| **Spaceium** | [Mechanical Intern (Winter 27)](https://spacejobs.now/jobs/spaceium/mechanical-intern-winter-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  |  | Aug 13 |
-| **Spaceium** | [Electrical Intern (Winter 27)](https://spacejobs.now/jobs/spaceium/electrical-intern-winter-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  |  | Aug 13 |
+| **Spaceium** | [Mechanical Intern (Winter 27)](https://spacejobs.now/jobs/spaceium/mechanical-intern-winter-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  | Winter 2027 | Aug 13 |
+| **Spaceium** | [Electrical Intern (Winter 27)](https://spacejobs.now/jobs/spaceium/electrical-intern-winter-27?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  | Winter 2027 | Aug 13 |
 | **OHB** | [Students (working students, internships, thesis) unsolicited (m/f/d)](https://spacejobs.now/jobs/ohb/students-working-students-internships-thesis-unsolicited-m-f-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  |  | Jul 13 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Development Engineer](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-development-engineer?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | Jul 3 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Institutional Projects](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-institutional-projects?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | May 29 |
-| **Spaceium** | [Electrical Intern (Fall 26)](https://spacejobs.now/jobs/spaceium/electrical-intern-fall-26?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  |  | May 25 |
+| **Spaceium** | [Electrical Intern (Fall 26)](https://spacejobs.now/jobs/spaceium/electrical-intern-fall-26?utm_source=github&utm_medium=internship-list) | Ottawa, Canada |  | Fall 2026 | May 25 |
 | **Rocket Factory Augsburg** | [Intern (f/m/d) Project Management](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-f-m-d-project-management?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | May 6 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Propulsion Test Data Engineer](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-propulsion-test-data-engineer?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | May 6 |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Launch Systems Engineering](https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-launch-systems-engineering?utm_source=github&utm_medium=internship-list) | Augsburg, Bavaria, Germany |  |  | Apr 21 |
