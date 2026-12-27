@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "93 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, Intuitive Machines, Rocket Lab, Firefly Aerospace and more), updated daily."
+description: "100 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, Intuitive Machines, MIT Lincoln Laboratory, Rocket Lab and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**93 open in the United States at 27 companies, most at NASA, Intuitive Machines, Rocket Lab, Firefly Aerospace, Astranis. Updated 26 Dec 2026.**
+**100 open in the United States at 29 companies, most at NASA, Intuitive Machines, MIT Lincoln Laboratory, Rocket Lab, Firefly Aerospace. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,14 +13,21 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [CAD Design Specialist CO-OP / Group 07-71 / June - November 2027](https://spacejobs.now/jobs/mit-lincoln-laboratory/cad-design-specialist-co-op-group-07-71-june-november-2027?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.00–$32.00/hr |  | Dec 26 |
+| **MIT Lincoln Laboratory** | [Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74](https://spacejobs.now/jobs/mit-lincoln-laboratory/structural-thermal-fluids-engineering-co-op-spring-summer-2027-group-07-74?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | Summer 2027 | Dec 26 |
+| **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Mechanical Engineering (Group 07-71)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-mechanical-engineering-group-07-71?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
+| **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Structural & Thermal-Fluids Engineering (Group 07-74)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-structural-thermal-fluids-engineering-group-07-74?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **Overview Energy** | [Mechanical Engineering Intern](https://spacejobs.now/jobs/overview-energy/mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | United States | $30–$40/hr |  | Dec 23 |
 | **NASA** | [Aircraft Conceptual Design for Advanced Air Mobility (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/aircraft-conceptual-design-for-advanced-air-mobility-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Cape Canaveral, FL | $20.14–$28.15/hr |  | Dec 22 |
+| **Lockheed Martin** | [Materials and Process Engineering - Intern](https://spacejobs.now/jobs/lockheed-martin/materials-and-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Ocala, FL | $20.14–$28.15/hr |  | Dec 21 |
 | **L3Harris** | [Material Process Engineering Intern](https://spacejobs.now/jobs/l3harris/material-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 19 |
 | **NASA** | [Thermal Technology Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/thermal-technology-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | housing | Dec 16 |
+| **RTX** | [Chemical Analysis Intern (Summer 2027) (On-Site)](https://spacejobs.now/jobs/rtx/chemical-analysis-intern-summer-2027-on-site?utm_source=github&utm_medium=internship-list) | Tucson, AZ | $37,000–$82,000/yr | Summer 2027 | Dec 14 |
 | **NASA** | [NASA Jet Propulsion Laboratory (JPL) Internship Opportunities. SG -27 (Summer 2027)](https://spacejobs.now/jobs/nasa/nasa-jet-propulsion-laboratory-jpl-internship-opportunities-sg-27-summer-2027?utm_source=github&utm_medium=internship-list) | Pasadena, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 14 |
 | **L3Harris** | [Intern, Tool Design Engineer](https://spacejobs.now/jobs/l3harris/intern-tool-design-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 14 |
+| **L3Harris** | [Structural Engineer Internship](https://spacejobs.now/jobs/l3harris/structural-engineer-internship?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 11 |
 | **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://spacejobs.now/jobs/spaceworks/aerospace-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Atlanta, GA |  | Summer 2027 | Dec 10 |
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/structures-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027; housing | Dec 9 |
 | **NASA** | [Advanced Thermoplastic Composites for Aircraft Manufacturing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-thermoplastic-composites-for-aircraft-manufacturing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |

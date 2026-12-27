@@ -1,11 +1,11 @@
 ---
 title: "Overview Energy internships 2027: open roles, pay and how to apply"
-description: "6 open Overview Energy internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Mechanical, structures and thermal), updated daily."
+description: "6 open Overview Energy internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Science, imaging and Earth data), updated daily."
 ---
 
 # Overview Energy internships (2027)
 
-**6 open in the United States. Updated 26 Dec 2026.**
+**6 open in the United States. Updated 27 Dec 2026.**
 
 How Overview Energy's internship program works, who may apply and when: [Overview Energy internships on SpaceJobs.Now](https://spacejobs.now/employers/overview-energy/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

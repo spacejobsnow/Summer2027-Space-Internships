@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "90 open business and programs internships and co-ops at space companies in the US (NASA, Planet, Iridium, Rocket Lab and more), updated daily."
+description: "96 open business and programs internships and co-ops at space companies in the US (NASA, Planet, Iridium, Lockheed Martin and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**90 open in the United States at 24 companies, most at NASA, Planet, Iridium, Rocket Lab, NASA Jet Propulsion Laboratory (JPL). Updated 26 Dec 2026.**
+**96 open in the United States at 26 companies, most at NASA, Planet, Iridium, Lockheed Martin, Rocket Lab. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Contracting and Logistics Department Co-Op (Jan - June 2027) - Group 16-01](https://spacejobs.now/jobs/mit-lincoln-laboratory/contracting-and-logistics-department-co-op-jan-june-2027-group-16-01?utm_source=github&utm_medium=internship-list) | Lexington, MA | $23–$27/hr |  | Dec 26 |
 | **Lockheed Martin** | [Contracts Intern](https://spacejobs.now/jobs/lockheed-martin/contracts-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Financial Strategy, Planning & Analysis Intern](https://spacejobs.now/jobs/jpl/financial-strategy-planning-analysis-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen and sophomores | Dec 21 |
 | **NASA** | [Strategic Communication Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/strategic-communication-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
@@ -36,8 +37,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Planet** | [Intern, Financial Planning & Analysis](https://spacejobs.now/jobs/planet/intern-financial-planning-analysis?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 10 |
 | **Planet** | [Intern, Content Marketing (Customer Storytelling)](https://spacejobs.now/jobs/planet/intern-content-marketing-customer-storytelling?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $35–$50/hr |  | Dec 10 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 10 |
+| **Lockheed Martin** | [Finance Summer Intern](https://spacejobs.now/jobs/lockheed-martin/finance-summer-intern?utm_source=github&utm_medium=internship-list) | Troy, AL and 1 more | $20.14–$28.15/hr |  | Dec 10 |
 | **Iridium** | [Accounting Internship - Summer 2027](https://spacejobs.now/jobs/iridium/accounting-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **Iridium** | [Product Management (Sales & Marketing) Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-sales-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 10 |
+| **RTX** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/advanced-integrated-surface-sensors-product-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tewksbury, MA | $37,000–$82,000/yr | Summer 2027 | Dec 9 |
 | **NASA** | [NASA MSFC/SSC Human Capital Systems Automation and Policy Integration Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/nasa-msfc-ssc-human-capital-systems-automation-and-policy-integration-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 9 |
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Iridium** | [Product Management Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
@@ -50,6 +53,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Iridium** | [Procurement Contracts Internship - Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027; freshmen and sophomores | Dec 5 |
 | **Starfish Space** | [Finance Intern](https://spacejobs.now/jobs/starfish-space/finance-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1.2K-$1.4K/wk • Multiple Ranges |  | Dec 5 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |
+| **RTX** | [MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)](https://spacejobs.now/jobs/rtx/mba-intern-collins-aerospace-strategy-business-development-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $95,500–$181,700/yr | Summer 2027 | Dec 4 |
 | **NASA** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/project-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 3 |
 | **NASA** | [Archives Metadata Intern - NASA Johnson Space Center (Summer 2027)](https://spacejobs.now/jobs/nasa/archives-metadata-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 2 |
 | **NASA** | [Archives Processing Intern - NASA Johnson Space Center (Summer 2027)](https://spacejobs.now/jobs/nasa/archives-processing-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 2 |
@@ -62,6 +66,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Earth Systems Science Training and Interpretation (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/earth-systems-science-training-and-interpretation-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 1 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **NASA** | [Center Data Analysis & SharePoint Integrator (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/center-data-analysis-sharepoint-integrator-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 25 |
+| **RTX** | [MBA Intern: Corporate Strategy & Development (Summer 2027)](https://spacejobs.now/jobs/rtx/mba-intern-corporate-strategy-development-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $95,500–$181,700/yr | Summer 2027 | Nov 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Business Administration Academic Part-time Intern](https://spacejobs.now/jobs/jpl/business-administration-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA |  | freshmen and sophomores | Nov 20 |
 | **NASA** | [Multimedia, Social Media, Public Engagement, and Internal Communications (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/multimedia-social-media-public-engagement-and-internal-communications-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 20 |
 | **Rocket Lab** | [Total Rewards Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/total-rewards-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027; housing | Nov 19 |
@@ -100,6 +105,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Network Planning Sales Engineer Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/network-planning-sales-engineer-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, California | $29.00/hr | Winter 2027 | Sep 18 |
 | **Lunar Outpost** | [Project Management Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/project-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 15 |
 | **Rocket Lab** | [People & Culture Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/people-culture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Summer 2027; housing | Sep 11 |
+| **L3Harris** | [HR Business Partner Intern](https://spacejobs.now/jobs/l3harris/hr-business-partner-intern?utm_source=github&utm_medium=internship-list) | Rochester, NY | $18.50–$36.50/hr | housing | Sep 10 |
+| **L3Harris** | [Intern, Central Sales](https://spacejobs.now/jobs/l3harris/intern-central-sales?utm_source=github&utm_medium=internship-list) | Rochester, NY | $18.50–$36.50/hr |  | Sep 10 |
 | **SpaceX** | [Summer 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/summer-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50–$26/hr | Summer 2027; freshmen and sophomores; housing | Aug 3 |
 | **SpaceX** | [Spring 2027 Business Operations Internship/Co-op](https://spacejobs.now/jobs/spacex/spring-2027-business-operations-internship-co-op?utm_source=github&utm_medium=internship-list) | Flexible | $24.50–$26/hr | Spring 2027; freshmen and sophomores; housing | Aug 3 |
-| **SciTec** | [DoD Skillbridge Internship for Transitioning Military Service Members](https://spacejobs.now/jobs/scitec/dod-skillbridge-internship-for-transitioning-military-service-members?utm_source=github&utm_medium=internship-list) | Princeton, California |  |  | Jan 8 |

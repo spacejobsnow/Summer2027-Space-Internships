@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "29 open manufacturing internships and co-ops at space companies in the US (NASA, Firefly Aerospace, L3Harris, Rocket Lab and more), updated daily."
+description: "36 open manufacturing internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Firefly Aerospace, L3Harris and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**29 open in the United States at 14 companies, most at NASA, Firefly Aerospace, L3Harris, Rocket Lab, Astranis. Updated 26 Dec 2026.**
+**36 open in the United States at 16 companies, most at NASA, MIT Lincoln Laboratory, Firefly Aerospace, L3Harris, Rocket Lab. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,14 +13,21 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Microfabrication Engineering Co-Op, August 2027 - December 2027 (Group 08-84)](https://spacejobs.now/jobs/mit-lincoln-laboratory/microfabrication-engineering-co-op-august-2027-december-2027-group-08-84?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | freshmen and sophomores | Dec 26 |
+| **MIT Lincoln Laboratory** | [Microfabrication Industrial Engineering Co-Op, June 2027 - Dec 2027 (Group 08-84)](https://spacejobs.now/jobs/mit-lincoln-laboratory/microfabrication-industrial-engineering-co-op-june-2027-dec-2027-group-08-84?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | freshmen and sophomores | Dec 26 |
+| **MIT Lincoln Laboratory** | [Optical Engineering Intern - Optical Specialist (Summer 2027) - Group 78](https://spacejobs.now/jobs/mit-lincoln-laboratory/optical-engineering-intern-optical-specialist-summer-2027-group-78?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
+| **MIT Lincoln Laboratory** | [RDTEU - Mechanical Fabrication CO-OP Student](https://spacejobs.now/jobs/mit-lincoln-laboratory/rdteu-mechanical-fabrication-co-op-student?utm_source=github&utm_medium=internship-list) | Lexington, MA | $29.73–$32.64/hr |  | Dec 26 |
+| **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Fabrication Engineering Integration (Group 07-72)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-fabrication-engineering-integration-group-07-72?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
+| **MIT Lincoln Laboratory** | [Summer Research Program Microelectronics Intern 2027, Advanced Imager Technology (Group 08-87)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-microelectronics-intern-2027-advanced-imager-technology-group-08?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$41/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **CACI** | [Optical Coating Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/optical-coating-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Summer 2027 | Dec 23 |
+| **Lockheed Martin** | [Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/engineering-intern?utm_source=github&utm_medium=internship-list) | Liverpool, NY and 1 more | $20.14–$31.67/hr |  | Dec 21 |
 | **NASA** | [Additive Manufacturing Combustion Devices and Turbomachinery Hardware (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/additive-manufacturing-combustion-devices-and-turbomachinery-hardware-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 10 |
 | **Firefly Aerospace** | [Internship - Electrical Components Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-components-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing - (Machine Shop) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-machine-shop-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Propulsion Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Structures Manufacturing (Composites) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-structures-manufacturing-composites-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **NASA** | [Polymer Composite Materials and Manufacturing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/polymer-composite-materials-and-manufacturing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 4 |
-| **L3Harris** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Mason, OH |  |  | Dec 4 |
+| **L3Harris** | [Manufacturing Engineering Intern](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Mason, OH and 1 more |  |  | Dec 4 |
 | **NASA** | [Additive Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 23 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | housing | Nov 6 |

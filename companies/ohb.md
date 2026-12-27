@@ -1,11 +1,11 @@
 ---
 title: "OHB internships 2027: open roles, pay and how to apply"
-description: "27 open OHB internships and co-ops outside the US (Software and IT; Business and programs; Mechanical, structures and thermal), updated daily."
+description: "31 open OHB internships and co-ops outside the US (Software and IT; Mechanical, structures and thermal; Business and programs), updated daily."
 ---
 
 # OHB internships (2027)
 
-**27 open. Updated 26 Dec 2026.**
+**31 open. Updated 27 Dec 2026.**
 
 How OHB's internship program works, who may apply and when: [OHB internships on SpaceJobs.Now](https://spacejobs.now/employers/ohb/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -28,6 +28,10 @@ How OHB's internship program works, who may apply and when: [OHB internships on 
 | **OHB** | [Pupil internship Technology Workshop Augsburg 22.03.2027 - 25.03.2027](https://spacejobs.now/jobs/ohb/pupil-internship-technology-workshop-augsburg-22-03-2027-25-03-2027?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  |  | Nov 19 |
 | **OHB** | [Working student (m/f/d) Project Management Launcher](https://spacejobs.now/jobs/ohb/working-student-m-f-d-project-management-launcher?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  |  | Nov 18 |
 | **OHB** | [Working Student Operational Purchasing (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-operational-purchasing-m-f-d?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Nov 12 |
+| **OHB** | [Schülerpraktikant:in (m/w/d) Satelliten- und Raumfahrttechnik](https://spacejobs.now/jobs/ohb/schulerpraktikant-in-m-w-d-satelliten-und-raumfahrttechnik?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Nov 6 |
+| **OHB** | [Schülerpraktikant:in (m/w/d) Informatik & Software](https://spacejobs.now/jobs/ohb/schulerpraktikant-in-m-w-d-informatik-software?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Nov 6 |
+| **OHB** | [Schülerpraktikant:in (m/w/d) Anlagen- & Gebäudetechnik](https://spacejobs.now/jobs/ohb/schulerpraktikant-in-m-w-d-anlagen-gebaudetechnik?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Nov 6 |
+| **OHB** | [Schülerpraktikant:in (m/w/d) Business & Management](https://spacejobs.now/jobs/ohb/schulerpraktikant-in-m-w-d-business-management?utm_source=github&utm_medium=internship-list) | Bremen, Germany |  |  | Nov 6 |
 | **OHB** | [Working student in quality assurance (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-in-quality-assurance-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  |  | Oct 23 |
 | **OHB** | [Working Student, End User Services (f/m/d)](https://spacejobs.now/jobs/ohb/working-student-end-user-services-f-m-d?utm_source=github&utm_medium=internship-list) | Weßling bei München, Germany |  |  | Oct 9 |
 | **OHB** | [Working Student: User Support for SAP & Authorizations (m/f/d)](https://spacejobs.now/jobs/ohb/working-student-user-support-for-sap-authorizations-m-f-d?utm_source=github&utm_medium=internship-list) | Augsburg, Germany |  |  | Oct 9 |

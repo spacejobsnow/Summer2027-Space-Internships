@@ -1,11 +1,11 @@
 ---
 title: "Constellr internships 2027: open roles, pay and how to apply"
-description: "8 open Constellr internships and co-ops outside the US (Business and programs; Launch and mission operations; Software and IT), updated daily."
+description: "8 open Constellr internships and co-ops outside the US (Business and programs; Launch and mission operations; Supply chain and facilities), updated daily."
 ---
 
 # Constellr internships (2027)
 
-**8 open. Updated 26 Dec 2026.**
+**8 open. Updated 27 Dec 2026.**
 
 How Constellr's internship program works, who may apply and when: [Constellr internships on SpaceJobs.Now](https://spacejobs.now/employers/constellr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

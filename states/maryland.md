@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Maryland (2027)"
-description: "60 open space internships and co-ops in Maryland (NASA, Rocket Lab, Intuitive Machines, Viasat and more), updated daily."
+description: "62 open space internships and co-ops in Maryland (NASA, Rocket Lab, Intuitive Machines, National Institute of Standards and Technology (NIST) and more), updated daily."
 ---
 
 # Space and aerospace internships in Maryland (2027)
 
-**60 open at 5 companies, most at NASA, Rocket Lab, Intuitive Machines, Viasat, Johns Hopkins APL. Updated 26 Dec 2026.**
+**62 open at 7 companies, most at NASA, Rocket Lab, Intuitive Machines, National Institute of Standards and Technology (NIST), Viasat. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **National Institute of Standards and Technology (NIST)** | [Physical Science and Engineering Research Intern (NIST SURF Gaithersburg), Summer 2027](https://spacejobs.now/jobs/nist/physical-science-and-engineering-research-intern-nist-surf-gaithersburg-summer-2027?utm_source=github&utm_medium=internship-list) | Gaithersburg, MD | $710/wk | Summer 2027 | Dec 25 |
 | **NASA** | [Expanding Earthdata Resources (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/expanding-earthdata-resources-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 23 |
 | **NASA** | [Chunks and Shards and Zarrs, oh my! (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/chunks-and-shards-and-zarrs-oh-my-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Cloud Security Telemetry & Dashboards (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/cloud-security-telemetry-dashboards-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
@@ -27,6 +28,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Orbit and orbital drag analysis for thermospheric density calibration objects (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/orbit-and-orbital-drag-analysis-for-thermospheric-density-calibration-objects-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
 | **NASA** | [Visualization and Automation for EUN DB (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/visualization-and-automation-for-eun-db-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **NASA** | [Advancing Orbit Estimation and Prediction Methodologies (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advancing-orbit-estimation-and-prediction-methodologies-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 18 |
+| **Lockheed Martin** | [Flight Test Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/flight-test-engineering-intern?utm_source=github&utm_medium=internship-list) | MD | $22.66–$31.67/hr |  | Dec 15 |
 | **NASA** | [Organic Preservation in Mars Analog Settings (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/organic-preservation-in-mars-analog-settings-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **NASA** | [The fate of rocky planet outgassing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/the-fate-of-rocky-planet-outgassing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **NASA** | [ESDIS Model Based Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/esdis-model-based-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
@@ -65,9 +67,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Laser Mass Spectrometry (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/laser-mass-spectrometry-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 22 |
 | **NASA** | [Onboard Machine Learning (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/onboard-machine-learning-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 21 |
 | **Rocket Lab** | [Supply Chain Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $22–$25/hr | Summer 2027; housing | Oct 16 |
-| **NASA** | [Machine-Learning-Powered Space Commercialization Analyst (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/machine-learning-powered-space-commercialization-analyst-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **NASA** | [Heliophysics and Planetary Instrument Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/heliophysics-and-planetary-instrument-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **NASA** | [Organic compounds in meteorites (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/organic-compounds-in-meteorites-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |
+| **NASA** | [Machine-Learning-Powered Space Commercialization Analyst (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/machine-learning-powered-space-commercialization-analyst-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **Rocket Lab** | [Supply Chain Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/supply-chain-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ and 1 more | $22.00/hr | Spring 2027; housing | Sep 17 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027; housing | Sep 17 |
 | **Rocket Lab** | [Mechanical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Silver Spring, MD | $25.00/hr | Summer 2027; housing | Sep 16 |

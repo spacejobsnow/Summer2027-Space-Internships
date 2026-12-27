@@ -1,11 +1,11 @@
 ---
 title: "Propulsion internships at space companies (2027)"
-description: "20 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Intuitive Machines, Ursa Major and more), updated daily."
+description: "22 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Firefly Aerospace, Ursa Major and more), updated daily."
 ---
 
 # Propulsion internships at space companies (2027)
 
-**20 open in the United States at 5 companies, most at NASA, Rocket Lab, Intuitive Machines, Ursa Major, Firefly Aerospace. Updated 26 Dec 2026.**
+**22 open in the United States at 6 companies, most at NASA, Rocket Lab, Firefly Aerospace, Ursa Major, Intuitive Machines. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/propulsion?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **RTX** | [F135 EDSI SRI/IEG Summer Intern 2027 - Onsite](https://spacejobs.now/jobs/rtx/f135-edsi-sri-ieg-summer-intern-2027-onsite?utm_source=github&utm_medium=internship-list) | East Hartford, CT | $37,000–$82,000/yr | Summer 2027 | Dec 16 |
 | **NASA** | [Nuclear Fuel Materials Characterization Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/nuclear-fuel-materials-characterization-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 11 |
+| **Firefly Aerospace** | [Internship - Propulsion Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | TX · Cedar Park, TX |  | Spring 2027 | Dec 10 |
 | **NASA** | [Advanced Gas Turbine Cycle Design (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-gas-turbine-cycle-design-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 10 |
 | **NASA** | [Combustion Visualization for CFD Validation (CVCV) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/combustion-visualization-for-cfd-validation-cvcv-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |
 | **NASA** | [Space Nuclear Propulsion Materials Development Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/space-nuclear-propulsion-materials-development-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 7 |
