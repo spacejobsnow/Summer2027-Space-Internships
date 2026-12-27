@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Maryland (2027)"
-description: "62 open space internships and co-ops in Maryland (NASA, Rocket Lab, Intuitive Machines, National Institute of Standards and Technology (NIST) and more), updated daily."
+description: "62 open space internships and co-ops in Maryland (NASA, Rocket Lab, Intuitive Machines, Viasat and more), updated daily."
 ---
 
 # Space and aerospace internships in Maryland (2027)
 
-**62 open at 7 companies, most at NASA, Rocket Lab, Intuitive Machines, National Institute of Standards and Technology (NIST), Viasat. Updated 27 Dec 2026.**
+**62 open at 7 companies, most at NASA, Rocket Lab, Intuitive Machines, Viasat, Lockheed Martin. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

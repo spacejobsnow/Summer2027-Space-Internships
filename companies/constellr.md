@@ -1,6 +1,6 @@
 ---
 title: "Constellr internships 2027: open roles, pay and how to apply"
-description: "8 open Constellr internships and co-ops outside the US (Business and programs; Launch and mission operations; Supply chain and facilities), updated daily."
+description: "8 open Constellr internships and co-ops outside the US (Business and programs; Supply chain and facilities; Launch and mission operations), updated daily."
 ---
 
 # Constellr internships (2027)

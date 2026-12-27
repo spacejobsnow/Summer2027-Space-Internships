@@ -5,7 +5,7 @@ description: "64 open flight software and gnc internships and co-ops at space co
 
 # Flight software and GNC internships at space companies (2027)
 
-**64 open in the United States at 21 companies, most at NASA, L3Harris, MIT Lincoln Laboratory, Astranis, Apex. Updated 27 Dec 2026.**
+**64 open in the United States at 21 companies, most at NASA, L3Harris, MIT Lincoln Laboratory, Astranis, Reflect Orbital. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

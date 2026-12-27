@@ -1,11 +1,11 @@
 ---
 title: "Propulsion internships at space companies (2027)"
-description: "22 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Firefly Aerospace, Ursa Major and more), updated daily."
+description: "22 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Firefly Aerospace, Intuitive Machines and more), updated daily."
 ---
 
 # Propulsion internships at space companies (2027)
 
-**22 open in the United States at 6 companies, most at NASA, Rocket Lab, Firefly Aerospace, Ursa Major, Intuitive Machines. Updated 27 Dec 2026.**
+**22 open in the United States at 6 companies, most at NASA, Rocket Lab, Firefly Aerospace, Intuitive Machines, Ursa Major. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/propulsion?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
