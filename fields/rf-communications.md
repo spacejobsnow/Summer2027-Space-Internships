@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "25 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, NASA, RTX, Planet and more), updated daily."
+description: "29 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, Southwest Research Institute, NASA, RTX and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**25 open in the United States at 10 companies, most at MIT Lincoln Laboratory, NASA, RTX, Planet, Inversion Space. Updated 27 Dec 2026.**
+**29 open in the United States at 13 companies, most at MIT Lincoln Laboratory, Southwest Research Institute, NASA, RTX, Impulse Space. Updated 28 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Southwest Research Institute** | [Graduate Student-R&D - RF/Antenna Internship](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-rf-antenna-internship?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
+| **Southwest Research Institute** | [Graduate Student-R&D - Signal Processing Engineer](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-signal-processing-engineer?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
 | **MIT Lincoln Laboratory** | [Laser Communications Intern (Summer 2027) - Group 66](https://spacejobs.now/jobs/mit-lincoln-laboratory/laser-communications-intern-summer-2027-group-66?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **MIT Lincoln Laboratory** | [Strategic & Long-Range Communications Intern (Summer 2027) - Group 61](https://spacejobs.now/jobs/mit-lincoln-laboratory/strategic-long-range-communications-intern-summer-2027-group-61?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Advanced Concepts and Technologies (Group 03-39)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-advanced-concepts-and-technologies-group-03-39?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
@@ -22,6 +24,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Integrated RF & Photonics (Group 08-85)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-integrated-rf-photonics-group-08-85?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores | Dec 26 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, - RF, Radar, and Signal Processing (Group 10-07)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-rf-radar-and-signal-processing-group-10-07?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores | Dec 26 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Tactical Edge Communications (Group 06-62)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-tactical-edge-communications-group-06-62?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores | Dec 26 |
+| **BAE Systems** | [Research Engineering Intern IV, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/research-engineering-intern-iv-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Merrimack, NH | $58,344–$81,128/yr | Summer 2027 | Dec 26 |
 | **MIT Lincoln Laboratory** | [Optical & Quantum Communications Intern (Summer 2027) - Group 67](https://spacejobs.now/jobs/mit-lincoln-laboratory/optical-quantum-communications-intern-summer-2027-group-67?utm_source=github&utm_medium=internship-list) | Lexington, MA |  | Summer 2027; freshmen and sophomores; housing | Dec 23 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Lincoln Space Surveillance Complex (Group 09-92)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-lincoln-space-surveillance-complex-group-09-92?utm_source=github&utm_medium=internship-list) | Westford, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 23 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Space Surveillance Systems (Group 09-92)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-space-surveillance-systems-group-09-92?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores | Dec 23 |
@@ -31,6 +34,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Quantum Sensing of RF Signals (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/quantum-sensing-of-rf-signals-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | housing | Dec 4 |
 | **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $42,000–$88,000/yr | Summer 2027 | Nov 30 |
+| **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Sarasota, FL | $39,400–$75,900/yr | Summer 2027 | Nov 30 |
 | **Intuitive Machines** | [Communications Test and Analysis Intern](https://spacejobs.now/jobs/intuitive-machines/communications-test-and-analysis-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Impulse Space** | [RF Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/rf-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Nov 13 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Nov 6 |

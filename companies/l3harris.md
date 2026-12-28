@@ -5,7 +5,7 @@ description: "27 open L3Harris internships and co-ops in the US (Flight software
 
 # L3Harris internships (2027)
 
-**27 open in the United States. Updated 27 Dec 2026.**
+**27 open in the United States. Updated 28 Dec 2026.**
 
 How L3Harris's internship program works, who may apply and when: [L3Harris internships on SpaceJobs.Now](https://spacejobs.now/employers/l3harris/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -24,8 +24,8 @@ How L3Harris's internship program works, who may apply and when: [L3Harris inter
 | **L3Harris** | [Intern, Information Security Systems Engineer (Salt Lake City, UT)](https://spacejobs.now/jobs/l3harris/intern-information-security-systems-engineer-salt-lake-city-ut?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT |  |  | Oct 10 |
 | **L3Harris** | [Manufacturing Engineering Intern (Salt Lake City, UT)](https://spacejobs.now/jobs/l3harris/manufacturing-engineering-intern-salt-lake-city-ut?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT | $22–$40.50/hr |  | Oct 6 |
 | **L3Harris** | [Systems Engineering Intern](https://spacejobs.now/jobs/l3harris/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT and 1 more |  |  | Sep 30 |
-| **L3Harris** | [Intern, Software Engineer](https://spacejobs.now/jobs/l3harris/intern-software-engineer?utm_source=github&utm_medium=internship-list) | Clifton, NJ | $29–$53.50/hr |  | Sep 30 |
 | **L3Harris** | [Electrical Engineer Intern](https://spacejobs.now/jobs/l3harris/electrical-engineer-intern?utm_source=github&utm_medium=internship-list) | Clifton, NJ | $25.50–$48/hr |  | Sep 30 |
+| **L3Harris** | [Intern, Software Engineer](https://spacejobs.now/jobs/l3harris/intern-software-engineer?utm_source=github&utm_medium=internship-list) | Clifton, NJ | $29–$53.50/hr |  | Sep 30 |
 | **L3Harris** | [Intern, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
 | **L3Harris** | [Intern, Manufacturing Engineering (Tempe, AZ)](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering-tempe-az?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
 | **L3Harris** | [Intern, Supply Chain Management (Melbourne, FL)](https://spacejobs.now/jobs/l3harris/intern-supply-chain-management-melbourne-fl?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  |  | Sep 30 |

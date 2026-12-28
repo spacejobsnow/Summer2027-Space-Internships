@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations internships at space companies (2027)"
-description: "15 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Planet and more), updated daily."
+description: "17 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Anduril and more), updated daily."
 ---
 
 # Launch and mission operations internships at space companies (2027)
 
-**15 open in the United States at 8 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Planet, Omitron. Updated 27 Dec 2026.**
+**17 open in the United States at 9 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Anduril, MIT Lincoln Laboratory. Updated 28 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/launch-mission-ops?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,6 +20,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Mission Operations (Spacecraft) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mission-operations-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **NASA** | [Mission Operations and Control Center Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/mission-operations-and-control-center-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 4 |
 | **NASA** | [Fight Operations Directorate Summer Internship in the Fight Dynamics Division (Summer 2027)](https://spacejobs.now/jobs/nasa/fight-operations-directorate-summer-internship-in-the-fight-dynamics-division-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 20 |
+| **Anduril** | [2027 Mission Operations Engineer Intern](https://spacejobs.now/jobs/anduril/2027-mission-operations-engineer-intern?utm_source=github&utm_medium=internship-list) | Honolulu, Hawaii and 1 more | $28–$45/hr |  | Nov 16 |
+| **Anduril** | [2027 Deployment Operations Intern](https://spacejobs.now/jobs/anduril/2027-deployment-operations-intern?utm_source=github&utm_medium=internship-list) | Quincy, Massachusetts | $28–$45/hr |  | Nov 16 |
 | **Intuitive Machines** | [Mission Operations Support Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mission-operations-support-engineering-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Intuitive Machines** | [Lunar Lander Mission Operations Intern](https://spacejobs.now/jobs/intuitive-machines/lunar-lander-mission-operations-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |

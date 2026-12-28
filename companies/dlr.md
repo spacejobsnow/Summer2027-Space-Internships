@@ -5,7 +5,7 @@ description: "33 open German Aerospace Center (DLR) internships and co-ops outsi
 
 # German Aerospace Center (DLR) internships (2027)
 
-**33 open. Updated 27 Dec 2026.**
+**33 open. Updated 28 Dec 2026.**
 
 How German Aerospace Center (DLR)'s internship program works, who may apply and when: [German Aerospace Center (DLR) internships on SpaceJobs.Now](https://spacejobs.now/employers/dlr/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -13,9 +13,9 @@ How German Aerospace Center (DLR)'s internship program works, who may apply and 
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **German Aerospace Center (DLR)** | [Studentische Tätigkeit - Konstruktion und Auslegung einer mobilen Raketenstartrampe](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-und-auslegung-einer-mobilen-raketenstartrampe?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Master´s Thesis - Design and development of a nowcasting system](https://spacejobs.now/jobs/dlr/master-s-thesis-design-and-development-of-a-nowcasting-system?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Masterarbeit - Konzeptionierung und Entwicklung eines Nowcastings](https://spacejobs.now/jobs/dlr/masterarbeit-konzeptionierung-und-entwicklung-eines-nowcastings?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 22 |
-| **German Aerospace Center (DLR)** | [Studentische Tätigkeit - Konstruktion und Auslegung einer mobilen Raketenstartrampe](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-und-auslegung-einer-mobilen-raketenstartrampe?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Studentische Hilfskraft (w/m/d) - Teilzeit 19,5 Std/Woche](https://spacejobs.now/jobs/dlr/studentische-hilfskraft-w-m-d-teilzeit-19-5-std-woche?utm_source=github&utm_medium=internship-list) | Bonn, Germany |  |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Student (f/m/x) - Set-up, commissioning and evaluation of a SHIMM / RINGSS and C-DIMM](https://spacejobs.now/jobs/dlr/student-f-m-x-set-up-commissioning-and-evaluation-of-a-shimm-ringss-and-c-dimm?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 19 |
 | **German Aerospace Center (DLR)** | [Studentische Tätigkeit (w/m/d) - Aufbau, Inbetriebnahme u. Evaluation eines SHIMM / RINGSS u. C-DIMM](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-w-m-d-aufbau-inbetriebnahme-u-evaluation-eines-shimm-ringss-u-c?utm_source=github&utm_medium=internship-list) | Trauen, Germany |  |  | Dec 19 |
