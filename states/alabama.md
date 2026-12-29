@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Alabama (2027)"
-description: "74 open space internships and co-ops in Alabama (NASA, General Atomics, Lockheed Martin, L3Harris and more), updated daily."
+description: "79 open space internships and co-ops in Alabama (NASA, General Atomics, Lockheed Martin, L3Harris and more), updated daily."
 ---
 
 # Space and aerospace internships in Alabama (2027)
 
-**74 open at 7 companies, most at NASA, General Atomics, Lockheed Martin, L3Harris, Bastion Technologies. Updated 29 Dec 2026.**
+**79 open at 7 companies, most at NASA, General Atomics, Lockheed Martin, L3Harris, Mercury Systems. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/alabama?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,15 +13,20 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **NASA** | [Gamma-ray detector signal processing for Habitable Worlds Observatory Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/gamma-ray-detector-signal-processing-for-habitable-worlds-observatory-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **General Atomics** | [Intern - Mechanical Engineer](https://spacejobs.now/jobs/general-atomics/intern-mechanical-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL and 3 more | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Aerospace Systems Engineering](https://spacejobs.now/jobs/general-atomics/intern-aerospace-systems-engineering?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Mechanical Test Engineer](https://spacejobs.now/jobs/general-atomics/intern-mechanical-test-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Guidance, Navigation & Controls](https://spacejobs.now/jobs/general-atomics/intern-guidance-navigation-controls?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
+| **NASA** | [Welding and Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/welding-and-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 23 |
+| **NASA** | [NASA Intern – Logistics and Integrated Product Support (IPS) (Summer 2027)](https://spacejobs.now/jobs/nasa/nasa-intern-logistics-and-integrated-product-support-ips-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
 | **Bastion Technologies** | [Engineering Intern - Part Time (BT-26245)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26245?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | freshmen and sophomores | Dec 21 |
 | **L3Harris** | [Material Process Engineering Intern](https://spacejobs.now/jobs/l3harris/material-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 19 |
 | **Lockheed Martin** | [College Student - Technical - Summer Intern](https://spacejobs.now/jobs/lockheed-martin/college-student-technical-summer-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $20.14–$28.15/hr |  | Dec 18 |
+| **NASA** | [Cryocooler Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/cryocooler-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Bastion Technologies** | [Business Innovation Intern - Part Time (BT-26249)](https://spacejobs.now/jobs/bastion-technologies/business-innovation-intern-part-time-bt-26249?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | freshmen and sophomores | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $20.14–$28.15/hr | Summer 2027 | Dec 16 |
+| **NASA** | [Human Systems Integration Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/human-systems-integration-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 15 |
 | **NASA** | [Structural Dynamics Test Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/structural-dynamics-test-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 14 |
 | **L3Harris** | [Intern, Tool Design Engineer](https://spacejobs.now/jobs/l3harris/intern-tool-design-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 14 |
 | **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr |  | Dec 13 |

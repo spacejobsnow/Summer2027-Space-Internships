@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "170 open software and it internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, BAE Systems and more), updated daily."
+description: "172 open software and it internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, BAE Systems and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**170 open in the United States at 44 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, BAE Systems, Lockheed Martin. Updated 29 Dec 2026.**
+**172 open in the United States at 45 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, BAE Systems, Lockheed Martin. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | freshmen and sophomores | Dec 28 |
 | **General Atomics** | [Intern - Information Technology Systems](https://spacejobs.now/jobs/general-atomics/intern-information-technology-systems?utm_source=github&utm_medium=internship-list) | San Diego, CA | $27–$33/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Software/ Computer Engineering, Computer Science](https://spacejobs.now/jobs/general-atomics/intern-software-computer-engineering-computer-science?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$38/hr | housing | Dec 27 |
+| **General Atomics** | [Intern - Software Engineer](https://spacejobs.now/jobs/general-atomics/intern-software-engineer?utm_source=github&utm_medium=internship-list) | Charlottesville, VA and 1 more | $30–$32/hr | housing | Dec 27 |
 | **Southwest Research Institute** | [Student Analyst - Student Assistant-R&D - Student Engineer - Software Developer](https://spacejobs.now/jobs/southwest-research-institute/student-analyst-student-assistant-r-d-student-engineer-software-developer?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | freshmen and sophomores | Dec 27 |
 | **MIT Lincoln Laboratory** | [Active Optical Systems, IT/Systems Administrator Co-Op (Spring 2027) - Group 10-06](https://spacejobs.now/jobs/mit-lincoln-laboratory/active-optical-systems-it-systems-administrator-co-op-spring-2027-group-10-06?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.00–$32.00/hr | Spring 2027 | Dec 26 |
 | **MIT Lincoln Laboratory** | [Co-Op, Student-Applied AI Engineer - Group 11-80](https://spacejobs.now/jobs/mit-lincoln-laboratory/co-op-student-applied-ai-engineer-group-11-80?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | freshmen and sophomores | Dec 26 |
@@ -40,7 +42,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **MIT Lincoln Laboratory** | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://spacejobs.now/jobs/mit-lincoln-laboratory/electronics-for-contested-space-it-co-op-spring-2027-group-09-94?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$32/hr | Spring 2027 | Dec 23 |
 | **MIT Lincoln Laboratory** | [IT CO-OP, Advanced Sensors and Techniques (January - June 2027) - Group 09-92](https://spacejobs.now/jobs/mit-lincoln-laboratory/it-co-op-advanced-sensors-and-techniques-january-june-2027-group-09-92?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr |  | Dec 23 |
 | **NASA** | [Expanding Earthdata Resources (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/expanding-earthdata-resources-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 23 |
-| **CACI** | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://spacejobs.now/jobs/caci/configuration-control-data-management-co-op-spring-summer-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Summer 2027 | Dec 23 |
 | **Infleqtion** | [Summer 2027 Internship - Quantum Software (QSW)](https://spacejobs.now/jobs/infleqtion/summer-2027-internship-quantum-software-qsw?utm_source=github&utm_medium=internship-list) | Chicago, Illinois |  | Summer 2027 | Dec 22 |
 | **BAE Systems** | [Software Engineering Intern I, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-i-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Fort Wayne, IN | $36,360–$49,050/yr | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Chunks and Shards and Zarrs, oh my! (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/chunks-and-shards-and-zarrs-oh-my-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
@@ -158,6 +159,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Varda Space Industries** | [Cybersecurity Internship - Summer 2027](https://spacejobs.now/jobs/varda/cybersecurity-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027; housing | Oct 1 |
 | **Oceaneering** | [IT/OT CyberSecurity Intern](https://spacejobs.now/jobs/oceaneering/it-ot-cybersecurity-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Oct 1 |
 | **Virginia Space** | [IT Intern](https://spacejobs.now/jobs/virginia-space/it-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
+| **Oceaneering** | [IT Security Architecture Intern](https://spacejobs.now/jobs/oceaneering/it-security-architecture-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Sep 30 |
 | **Oceaneering** | [CyberSecurity SOC Intern](https://spacejobs.now/jobs/oceaneering/cybersecurity-soc-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Sep 29 |
 | **Voyager Technologies** | [2027 Software Engineering Intern](https://spacejobs.now/jobs/voyager/2027-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $23.50–$30.00/hr |  | Sep 28 |
 | **Lawrence Livermore National Laboratory** | [Data Science Institute Graduate Student Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/data-science-institute-graduate-student-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Livermore, California | $10,215/mo | Summer 2027; graduate students | Sep 28 |

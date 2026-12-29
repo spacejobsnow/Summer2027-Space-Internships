@@ -1,6 +1,6 @@
-NASA	nasa	304
+NASA	nasa	309
 MIT Lincoln Laboratory	mit-lincoln-laboratory	71
-BAE Systems	bae-systems-space	66
+BAE Systems	bae-systems-space	67
 Thales Alenia Space	thales-alenia-space	52
 Lockheed Martin	lockheed-martin	45
 General Atomics	general-atomics	38
@@ -23,23 +23,23 @@ Shield AI	shield-ai	18
 GE Aerospace	ge-aerospace	16
 ATI	ati	15
 Mercury Systems	mercury-systems	14
-CACI	caci	13
 SpaceX	spacex	13
+CACI	caci	11
 Varda Space Industries	varda	11
 Leonardo DRS	leonardo-drs	10
 Southwest Research Institute	southwest-research-institute	10
 Infleqtion	infleqtion	10
-Lunar Outpost	lunar-outpost	10
-Muon Space	muon-space	10
 Virginia Space	virginia-space	10
 Isar Aerospace	isar-aerospace	9
-Apex	apex	9
 Iridium	iridium	9
+Lunar Outpost	lunar-outpost	9
 Constellr	constellr	8
 The Exploration Company	the-exploration-company	8
 Honeywell Aerospace	honeywell-aerospace	8
+Muon Space	muon-space	8
 Rocketdyne	rocketdyne	7
 Impulse Space	impulse-space	7
+Apex	apex	7
 Eutelsat	eutelsat	7
 Starfish Space	starfish-space	7
 CesiumAstro	cesiumastro	7

@@ -1,6 +1,6 @@
 ---
 title: "Honeywell Aerospace internships 2027: open roles, pay and how to apply"
-description: "8 open Honeywell Aerospace internships and co-ops in the US (Supply chain and facilities; Software and IT; Manufacturing), updated daily."
+description: "8 open Honeywell Aerospace internships and co-ops in the US (Software and IT; Manufacturing; Supply chain and facilities), updated daily."
 ---
 
 # Honeywell Aerospace internships (2027)

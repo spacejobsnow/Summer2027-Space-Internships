@@ -1,11 +1,11 @@
 ---
 title: "BAE Systems internships 2027: open roles, pay and how to apply"
-description: "66 open BAE Systems internships and co-ops in the US (Business and programs; Software and IT; Manufacturing), updated daily."
+description: "67 open BAE Systems internships and co-ops in the US (Business and programs; Software and IT; Manufacturing), updated daily."
 ---
 
 # BAE Systems internships (2027)
 
-**66 open in the United States. Updated 29 Dec 2026.**
+**67 open in the United States. Updated 29 Dec 2026.**
 
 How BAE Systems's internship program works, who may apply and when: [BAE Systems internships on SpaceJobs.Now](https://spacejobs.now/employers/bae-systems-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ How BAE Systems's internship program works, who may apply and when: [BAE Systems
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
 | **BAE Systems** | [Software Engineering Intern III, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-iii-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | San Diego, CA and 1 more | $40,973–$67,640/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Electronic Systems Finance Intern III, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electronic-systems-finance-intern-iii-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $44,724–$60,326/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Electronic Systems Finance Intern III, Summer 2027 (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/electronic-systems-finance-intern-iii-summer-2027-hybrid?utm_source=github&utm_medium=internship-list) | Endicott, NY and 1 more | $36,593–$54,841/yr | Summer 2027 | Dec 26 |
@@ -51,9 +52,9 @@ How BAE Systems's internship program works, who may apply and when: [BAE Systems
 | **BAE Systems** | [Quality Engineering Intern III (Summer 2027) San Diego, CA](https://spacejobs.now/jobs/bae-systems-space/quality-engineering-intern-iii-summer-2027-san-diego-ca?utm_source=github&utm_medium=internship-list) | San Diego, CA | $49,592–$68,993/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Software Engineering Intern III, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-iii-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $49,592–$68,993/yr | Summer 2027; freshmen and sophomores | Dec 26 |
 | **BAE Systems** | [Software Engineering Intern IV, (Summer 2027) Onsite](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-iv-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Nashua, NH | $58,344–$81,128/yr | Summer 2027; freshmen and sophomores | Dec 26 |
-| **BAE Systems** | [Contracts Intern, Summer 2027 - Endicott, NY (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-endicott-ny-hybrid?utm_source=github&utm_medium=internship-list) | Endicott, NY | $40,658–$54,841/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Manufacturing Engineering Intern III (Summer 2027), Greenlawn, NY](https://spacejobs.now/jobs/bae-systems-space/manufacturing-engineering-intern-iii-summer-2027-greenlawn-ny?utm_source=github&utm_medium=internship-list) | Greenlawn, NY | $55,724–$75,265/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Supply Chain Intern III (Summer 2027), Greenlawn, NY](https://spacejobs.now/jobs/bae-systems-space/supply-chain-intern-iii-summer-2027-greenlawn-ny?utm_source=github&utm_medium=internship-list) | Greenlawn, NY | $48,790–$65,809/yr | Summer 2027 | Dec 26 |
+| **BAE Systems** | [Contracts Intern, Summer 2027 - Endicott, NY (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-endicott-ny-hybrid?utm_source=github&utm_medium=internship-list) | Endicott, NY | $40,658–$54,841/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Program Management Intern III (Summer 2027) - Wayne, NJ](https://spacejobs.now/jobs/bae-systems-space/program-management-intern-iii-summer-2027-wayne-nj?utm_source=github&utm_medium=internship-list) | Wayne Township, NJ | $48,790–$65,809/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Contracts Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $23.25–$30.75/hr | Summer 2027; freshmen and sophomores | Dec 23 |
 | **BAE Systems** | [Systems Engineering Internship - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/systems-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Hudson, NH | $48,290–$70,950/yr | Summer 2027 | Dec 23 |

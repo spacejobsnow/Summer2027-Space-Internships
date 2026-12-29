@@ -1,6 +1,6 @@
 ---
 title: "GE Aerospace internships 2027: open roles, pay and how to apply"
-description: "16 open GE Aerospace internships and co-ops in the US (Mechanical, structures and thermal; Quality and mission assurance; Manufacturing), updated daily."
+description: "16 open GE Aerospace internships and co-ops in the US (Mechanical, structures and thermal; Quality and mission assurance; Avionics and electrical), updated daily."
 ---
 
 # GE Aerospace internships (2027)

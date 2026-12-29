@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "54 open supply chain and facilities internships and co-ops at space companies in the US (BAE Systems, Lockheed Martin, General Atomics, NASA and more), updated daily."
+description: "55 open supply chain and facilities internships and co-ops at space companies in the US (BAE Systems, Lockheed Martin, NASA, General Atomics and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**54 open in the United States at 26 companies, most at BAE Systems, Lockheed Martin, General Atomics, NASA, Anduril. Updated 29 Dec 2026.**
+**55 open in the United States at 26 companies, most at BAE Systems, Lockheed Martin, NASA, General Atomics, L3Harris. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -30,6 +30,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Enjet Aero** | [Supply Chain Intern](https://spacejobs.now/jobs/enjet-aero/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Bloomfield, CT | $800–$1,000/wk |  | Dec 21 |
 | **Lockheed Martin** | [Global Supply Chain - Intern](https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 1 more | $20.14–$28.15/hr |  | Dec 21 |
 | **Lockheed Martin** | [Subcontract Administrator - Intern](https://spacejobs.now/jobs/lockheed-martin/subcontract-administrator-intern?utm_source=github&utm_medium=internship-list) | Owego, NY | $20.14–$28.15/hr |  | Dec 21 |
+| **NASA** | [NASA Intern – Logistics and Integrated Product Support (IPS) (Summer 2027)](https://spacejobs.now/jobs/nasa/nasa-intern-logistics-and-integrated-product-support-ips-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
 | **Shield AI** | [2027 Summer Intern - Supplier Development Engineer - 6463](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-supplier-development-engineer-6463?utm_source=github&utm_medium=internship-list) | Dallas, TX | $35–$75/hr | Summer 2027 | Dec 18 |
 | **Anduril** | [2027 Product Sourcing Engineer Intern](https://spacejobs.now/jobs/anduril/2027-product-sourcing-engineer-intern?utm_source=github&utm_medium=internship-list) | Bellevue, Washington and 3 more |  |  | Dec 16 |
 | **CACI** | [Supply Chain Intern - Summer 2027](https://spacejobs.now/jobs/caci/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Florham Park, NJ and 2 more | $39,400–$63,900/yr | Summer 2027 | Dec 16 |

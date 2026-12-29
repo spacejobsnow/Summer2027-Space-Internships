@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "67 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro and more), updated daily."
+description: "68 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**67 open at 17 companies, most at Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro, York Space Systems. Updated 29 Dec 2026.**
+**68 open at 18 companies, most at Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro, Infleqtion. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Intern - Software Engineer - Summer 2027 - Centennial, CO](https://spacejobs.now/jobs/redwire/intern-software-engineer-summer-2027-centennial-co?utm_source=github&utm_medium=internship-list) | Centennial, CO | $28.00–$36.00/hr | Summer 2027 | Dec 28 |
+| **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
 | **General Atomics** | [Intern - Systems Engineer](https://spacejobs.now/jobs/general-atomics/intern-systems-engineer?utm_source=github&utm_medium=internship-list) | Englewood, CO and 1 more | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Spacecraft Manufacturing and Assembly Engineer](https://spacejobs.now/jobs/general-atomics/intern-spacecraft-manufacturing-and-assembly-engineer?utm_source=github&utm_medium=internship-list) | Centennial, CO | $30–$32/hr | housing | Dec 27 |
 | **National Institute of Standards and Technology (NIST)** | [Physical Science and Engineering Research Intern (NIST SURF Boulder), Summer 2027](https://spacejobs.now/jobs/nist/physical-science-and-engineering-research-intern-nist-surf-boulder-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO | $710/wk | Summer 2027 | Dec 25 |
@@ -63,7 +65,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **RTX** | [2027 Network Engineering Intern](https://spacejobs.now/jobs/rtx/2027-network-engineering-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO | $37,000–$82,000/yr |  | Sep 25 |
 | **Lunar Outpost** | [Ground Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/ground-software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 21 |
 | **Lunar Outpost** | [Business Development Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/business-development-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 21 |
-| **Lunar Outpost** | [Test Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 21 |
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **Rendezvous Robotics** | [GNC Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **CesiumAstro** | [Summer 2027 - Supply Chain Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-supply-chain-internship?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 16 |

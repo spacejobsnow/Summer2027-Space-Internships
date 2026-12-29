@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "83 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, Shield AI, BAE Systems and more), updated daily."
+description: "83 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, BAE Systems, Shield AI and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**83 open in the United States at 40 companies, most at NASA, Astranis, Shield AI, BAE Systems, Lockheed Martin. Updated 29 Dec 2026.**
+**83 open in the United States at 40 companies, most at NASA, Astranis, BAE Systems, Shield AI, Lockheed Martin. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **NASA** | [Gamma-ray detector signal processing for Habitable Worlds Observatory Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/gamma-ray-detector-signal-processing-for-habitable-worlds-observatory-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **Leonardo DRS** | [2027 Summer - Product Engineering Intern - Melbourne FL](https://spacejobs.now/jobs/leonardo-drs/2027-summer-product-engineering-intern-melbourne-fl?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Dec 27 |
 | **General Atomics** | [Intern - Electrical Engineer](https://spacejobs.now/jobs/general-atomics/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | Herndon, VA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Electrical Engineering](https://spacejobs.now/jobs/general-atomics/intern-electrical-engineering?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$38/hr | housing | Dec 27 |
@@ -49,7 +50,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Shield AI** | [Electrical Engineering - 2027 January Co-Op](https://spacejobs.now/jobs/shield-ai/electrical-engineering-2027-january-co-op?utm_source=github&utm_medium=internship-list) | San Diego, CA | $35–$65/hr |  | Nov 24 |
 | **RTX** | [Electrical Engineering Electromagnetic Environmental Effects Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/electrical-engineering-electromagnetic-environmental-effects-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ | $37,000–$82,000/yr | Summer 2027 | Nov 23 |
 | **Oceaneering** | [2027 Electrical Engineering Intern](https://spacejobs.now/jobs/oceaneering/2027-electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Hanover, MD |  |  | Nov 23 |
-| **Muon Space** | [Harness Design Co-Op](https://spacejobs.now/jobs/muon-space/harness-design-co-op?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40–$50/hr |  | Nov 21 |
 | **NASA** | [RTMD and Ground Control Station (GCS) and Flight System for Open eVTOL/RAVEN (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/rtmd-and-ground-control-station-gcs-and-flight-system-for-open-evtol-raven-summer-2027?utm_source=github&utm_medium=internship-list) | Edwards AFB, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 18 |
 | **Shield AI** | [June 2027 Co-Op - Electrical Engineering Inter](https://spacejobs.now/jobs/shield-ai/june-2027-co-op-electrical-engineering-inter?utm_source=github&utm_medium=internship-list) | Dallas, TX |  |  | Nov 17 |
 | **Intuitive Machines** | [Avionics Engineer – EE Design Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-ee-design-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |

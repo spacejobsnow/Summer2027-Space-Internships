@@ -1,6 +1,6 @@
 ---
 title: "Mercury Systems internships 2027: open roles, pay and how to apply"
-description: "14 open Mercury Systems internships and co-ops in the US (Supply chain and facilities; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "14 open Mercury Systems internships and co-ops in the US (Supply chain and facilities; Mechanical, structures and thermal; Manufacturing), updated daily."
 ---
 
 # Mercury Systems internships (2027)

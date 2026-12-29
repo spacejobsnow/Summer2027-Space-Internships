@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "145 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, Anduril, General Atomics and more), updated daily."
+description: "146 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, Planet, General Atomics and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**145 open in the United States at 34 companies, most at NASA, BAE Systems, Anduril, General Atomics, Planet. Updated 29 Dec 2026.**
+**146 open in the United States at 35 companies, most at NASA, BAE Systems, Planet, General Atomics, Anduril. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
+| **Vast** | [Space Food Systems Intern](https://spacejobs.now/jobs/vast/space-food-systems-intern?utm_source=github&utm_medium=internship-list) | Long Beach, California | $30–$35/hr |  | Dec 28 |
 | **Leonardo DRS** | [2027 Summer - Business Development /Marketing Intern - Melbourne FL](https://spacejobs.now/jobs/leonardo-drs/2027-summer-business-development-marketing-intern-melbourne-fl?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Dec 27 |
 | **Leonardo DRS** | [Contracts Intern / Summer 2027](https://spacejobs.now/jobs/leonardo-drs/contracts-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Menomonee Falls, WI |  | Summer 2027 | Dec 27 |
 | **Leonardo DRS** | [Program Management Intern / Summer 2027](https://spacejobs.now/jobs/leonardo-drs/program-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Menomonee Falls, WI |  | Summer 2027 | Dec 27 |
@@ -140,7 +142,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Export Compliance Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/export-compliance-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $25.00/hr | Spring 2027; housing | Oct 12 |
 | **Advanced Space** | [2026-2027 Technical Growth and Capture Intern/Co-op](https://spacejobs.now/jobs/advanced-space/2026-2027-technical-growth-and-capture-intern-co-op?utm_source=github&utm_medium=internship-list) | Westminster, CO | $21–$27/hr |  | Oct 10 |
 | **Oceaneering** | [Project Management Intern](https://spacejobs.now/jobs/oceaneering/project-management-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Oct 7 |
-| **Muon Space** | [People Operations Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/people-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mountain View, CA | $40–$50/hr | Summer 2027 | Oct 2 |
 | **Rocket Lab** | [Government Operations Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/government-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Washington, DC | $22.00/hr | Summer 2027; housing | Oct 2 |
 | **Muon Space** | [Legal Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/legal-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Remote (United States) | $50/hr | Summer 2027 | Sep 30 |
 | **Virginia Space** | [Branding and Design Intern](https://spacejobs.now/jobs/virginia-space/branding-and-design-intern?utm_source=github&utm_medium=internship-list) | Norfolk, VA | $22/hr |  | Sep 30 |

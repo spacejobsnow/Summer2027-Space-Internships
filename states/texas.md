@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Texas (2027)"
-description: "118 open space internships and co-ops in Texas (Firefly Aerospace, NASA, Intuitive Machines, Oceaneering and more), updated daily."
+description: "119 open space internships and co-ops in Texas (Firefly Aerospace, NASA, Intuitive Machines, Oceaneering and more), updated daily."
 ---
 
 # Space and aerospace internships in Texas (2027)
 
-**118 open at 16 companies, most at Firefly Aerospace, NASA, Intuitive Machines, Oceaneering, Southwest Research Institute. Updated 29 Dec 2026.**
+**119 open at 17 companies, most at Firefly Aerospace, NASA, Intuitive Machines, Oceaneering, Southwest Research Institute. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/texas?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | freshmen and sophomores | Dec 28 |
 | **Southwest Research Institute** | [Student Analyst - Student Assistant-R&D - Student Engineer - Software Developer](https://spacejobs.now/jobs/southwest-research-institute/student-analyst-student-assistant-r-d-student-engineer-software-developer?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | freshmen and sophomores | Dec 27 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Student Engineer - Rotating Machinery Design, Development, and Test](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-student-engineer-rotating-machinery-design-development-and-test?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
@@ -40,6 +41,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Propulsion Engineering - Spring 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-propulsion-engineering-spring-2027?utm_source=github&utm_medium=internship-list) | TX · Cedar Park, TX |  | Spring 2027 | Dec 10 |
 | **Lockheed Martin** | [IT Health Digital Solutions / AI Intern](https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=internship-list) | Fort Worth, TX and 6 more | $20.14–$28.15/hr |  | Dec 9 |
 | **Firefly Aerospace** | [Internship - Accounting - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-accounting-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
+| **Firefly Aerospace** | [Internship - Systems Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-systems-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | TX · Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Firefly Aerospace** | [Internship - Electrical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Firefly Aerospace** | [Internship - Marketing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-marketing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
@@ -50,7 +52,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Internship - Mechanical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mechanical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-assembly-integration-test-spacecraft-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Engine Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-engine-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
-| **Firefly Aerospace** | [Internship - Systems Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-systems-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX and 1 more |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Test - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-test-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-guidance-navigation-controls-gnc-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Firefly Aerospace** | [Internship - Electrical Components Manufacturing - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-electrical-components-manufacturing-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |

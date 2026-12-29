@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Maryland (2027)"
-description: "73 open space internships and co-ops in Maryland (NASA, Oceaneering, Rocket Lab, Intuitive Machines and more), updated daily."
+description: "74 open space internships and co-ops in Maryland (NASA, Oceaneering, Rocket Lab, Intuitive Machines and more), updated daily."
 ---
 
 # Space and aerospace internships in Maryland (2027)
 
-**73 open at 9 companies, most at NASA, Oceaneering, Rocket Lab, Intuitive Machines, CACI. Updated 29 Dec 2026.**
+**74 open at 10 companies, most at NASA, Oceaneering, Rocket Lab, Intuitive Machines, Trinzic. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | freshmen and sophomores | Dec 28 |
 | **National Institute of Standards and Technology (NIST)** | [Physical Science and Engineering Research Intern (NIST SURF Gaithersburg), Summer 2027](https://spacejobs.now/jobs/nist/physical-science-and-engineering-research-intern-nist-surf-gaithersburg-summer-2027?utm_source=github&utm_medium=internship-list) | Gaithersburg, MD | $710/wk | Summer 2027 | Dec 25 |
 | **NASA** | [Expanding Earthdata Resources (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/expanding-earthdata-resources-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 23 |
 | **NASA** | [Chunks and Shards and Zarrs, oh my! (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/chunks-and-shards-and-zarrs-oh-my-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |

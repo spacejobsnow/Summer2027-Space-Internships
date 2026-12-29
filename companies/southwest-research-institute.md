@@ -1,6 +1,6 @@
 ---
 title: "Southwest Research Institute internships 2027: open roles, pay and how to apply"
-description: "10 open Southwest Research Institute internships and co-ops in the US (Mechanical, structures and thermal; RF, communications and payloads; Avionics and electrical), updated daily."
+description: "10 open Southwest Research Institute internships and co-ops in the US (Mechanical, structures and thermal; Avionics and electrical; RF, communications and payloads), updated daily."
 ---
 
 # Southwest Research Institute internships (2027)

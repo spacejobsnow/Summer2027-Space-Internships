@@ -1,6 +1,6 @@
 ---
 title: "Oceaneering internships 2027: open roles, pay and how to apply"
-description: "25 open Oceaneering internships and co-ops in the US (Business and programs; Software and IT; Mechanical, structures and thermal), updated daily."
+description: "25 open Oceaneering internships and co-ops in the US (Software and IT; Business and programs; Mechanical, structures and thermal), updated daily."
 ---
 
 # Oceaneering internships (2027)

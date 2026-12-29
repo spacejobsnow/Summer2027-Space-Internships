@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "79 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, MIT Lincoln Laboratory, General Atomics and more), updated daily."
+description: "79 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, Astranis, MIT Lincoln Laboratory and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**79 open in the United States at 31 companies, most at NASA, L3Harris, MIT Lincoln Laboratory, General Atomics, Astranis. Updated 29 Dec 2026.**
+**79 open in the United States at 32 companies, most at NASA, L3Harris, Astranis, MIT Lincoln Laboratory, BAE Systems. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,10 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Intern - Software Engineer - Summer 2027 - Centennial, CO](https://spacejobs.now/jobs/redwire/intern-software-engineer-summer-2027-centennial-co?utm_source=github&utm_medium=internship-list) | Centennial, CO | $28.00–$36.00/hr | Summer 2027 | Dec 28 |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/embedded-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Goleta, CA | $62,967/yr | freshmen and sophomores | Dec 27 |
 | **General Atomics** | [Intern - Computer Engineer](https://spacejobs.now/jobs/general-atomics/intern-computer-engineer?utm_source=github&utm_medium=internship-list) | Fredericksburg, VA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Guidance, Navigation & Controls](https://spacejobs.now/jobs/general-atomics/intern-guidance-navigation-controls?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
-| **General Atomics** | [Intern - Software Engineer](https://spacejobs.now/jobs/general-atomics/intern-software-engineer?utm_source=github&utm_medium=internship-list) | Herndon, VA and 2 more | $30–$32/hr | housing | Dec 27 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Embedded and AI Systems (Group 10-02)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-embedded-and-ai-systems-group-10-02?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-tactical-autonomy-group-10-03?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
 | **MIT Lincoln Laboratory** | [Tactical Autonomy Co-Op (Spring 2027) - Group 10-03](https://spacejobs.now/jobs/mit-lincoln-laboratory/tactical-autonomy-co-op-spring-2027-group-10-03?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | Spring 2027 | Dec 26 |

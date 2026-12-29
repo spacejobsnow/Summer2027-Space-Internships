@@ -1,6 +1,6 @@
 ---
 title: "Leonardo DRS internships 2027: open roles, pay and how to apply"
-description: "10 open Leonardo DRS internships and co-ops in the US (Mechanical, structures and thermal; Business and programs; Flight software and GNC), updated daily."
+description: "10 open Leonardo DRS internships and co-ops in the US (Business and programs; Mechanical, structures and thermal; Flight software and GNC), updated daily."
 ---
 
 # Leonardo DRS internships (2027)

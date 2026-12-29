@@ -1,11 +1,11 @@
 ---
 title: "CACI internships 2027: open roles, pay and how to apply"
-description: "13 open CACI internships and co-ops in the US (Software and IT; Flight software and GNC; Manufacturing), updated daily."
+description: "11 open CACI internships and co-ops in the US (Software and IT; Flight software and GNC; Avionics and electrical), updated daily."
 ---
 
 # CACI internships (2027)
 
-**13 open in the United States. Updated 29 Dec 2026.**
+**11 open in the United States. Updated 29 Dec 2026.**
 
 How CACI's internship program works, who may apply and when: [CACI internships on SpaceJobs.Now](https://spacejobs.now/employers/caci/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,6 @@ How CACI's internship program works, who may apply and when: [CACI internships o
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
-| **CACI** | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://spacejobs.now/jobs/caci/configuration-control-data-management-co-op-spring-summer-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Summer 2027 | Dec 23 |
-| **CACI** | [Optical Coating Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/optical-coating-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Summer 2027 | Dec 23 |
 | **CACI** | [Cyber Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/cyber-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Aberdeen Proving Ground, MD | $43,900–$87,900/yr | Summer 2027 | Dec 18 |
 | **CACI** | [Supply Chain Intern - Summer 2027](https://spacejobs.now/jobs/caci/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Florham Park, NJ and 2 more | $39,400–$63,900/yr | Summer 2027 | Dec 16 |
 | **CACI** | [Application Developer Intern - Summer 2027](https://spacejobs.now/jobs/caci/application-developer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | King George, VA | $43,900–$87,900/yr | Summer 2027 | Dec 15 |
