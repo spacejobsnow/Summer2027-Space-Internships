@@ -5,7 +5,7 @@ description: "83 open avionics and electrical internships and co-ops at space co
 
 # Avionics and electrical internships at space companies (2027)
 
-**83 open in the United States at 40 companies, most at NASA, Astranis, Shield AI, BAE Systems, Lockheed Martin. Updated 28 Dec 2026.**
+**83 open in the United States at 40 companies, most at NASA, Astranis, Shield AI, BAE Systems, Lockheed Martin. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

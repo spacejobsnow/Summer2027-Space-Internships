@@ -1,11 +1,11 @@
 ---
 title: "GE Aerospace internships 2027: open roles, pay and how to apply"
-description: "16 open GE Aerospace internships and co-ops in the US (Quality and mission assurance; Mechanical, structures and thermal; Manufacturing), updated daily."
+description: "16 open GE Aerospace internships and co-ops in the US (Mechanical, structures and thermal; Quality and mission assurance; Manufacturing), updated daily."
 ---
 
 # GE Aerospace internships (2027)
 
-**16 open in the United States. Updated 28 Dec 2026.**
+**16 open in the United States. Updated 29 Dec 2026.**
 
 How GE Aerospace's internship program works, who may apply and when: [GE Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/ge-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

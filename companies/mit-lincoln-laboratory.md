@@ -5,7 +5,7 @@ description: "71 open MIT Lincoln Laboratory internships and co-ops in the US (S
 
 # MIT Lincoln Laboratory internships (2027)
 
-**71 open in the United States. Updated 28 Dec 2026.**
+**71 open in the United States. Updated 29 Dec 2026.**
 
 How MIT Lincoln Laboratory's internship program works, who may apply and when: [MIT Lincoln Laboratory internships on SpaceJobs.Now](https://spacejobs.now/employers/mit-lincoln-laboratory/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

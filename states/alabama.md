@@ -5,7 +5,7 @@ description: "74 open space internships and co-ops in Alabama (NASA, General Ato
 
 # Space and aerospace internships in Alabama (2027)
 
-**74 open at 7 companies, most at NASA, General Atomics, Lockheed Martin, L3Harris, Mercury Systems. Updated 28 Dec 2026.**
+**74 open at 7 companies, most at NASA, General Atomics, Lockheed Martin, L3Harris, Bastion Technologies. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/alabama?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Honeywell Aerospace internships 2027: open roles, pay and how to apply"
-description: "8 open Honeywell Aerospace internships and co-ops in the US (Manufacturing; Software and IT; Supply chain and facilities), updated daily."
+description: "8 open Honeywell Aerospace internships and co-ops in the US (Supply chain and facilities; Software and IT; Manufacturing), updated daily."
 ---
 
 # Honeywell Aerospace internships (2027)
 
-**8 open in the United States. Updated 28 Dec 2026.**
+**8 open in the United States. Updated 29 Dec 2026.**
 
 How Honeywell Aerospace's internship program works, who may apply and when: [Honeywell Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/honeywell-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
