@@ -1,6 +1,6 @@
 ---
 title: "Varda Space Industries internships 2027: open roles, pay and how to apply"
-description: "11 open Varda Space Industries internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Systems, integration and test), updated daily."
+description: "11 open Varda Space Industries internships and co-ops in the US (Mechanical, structures and thermal; Software and IT; Systems, integration and test), updated daily."
 ---
 
 # Varda Space Industries internships (2027)

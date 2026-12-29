@@ -1,6 +1,6 @@
 ---
 title: "CACI internships 2027: open roles, pay and how to apply"
-description: "11 open CACI internships and co-ops in the US (Software and IT; Flight software and GNC; Avionics and electrical), updated daily."
+description: "11 open CACI internships and co-ops in the US (Software and IT; Avionics and electrical; Science, imaging and Earth data), updated daily."
 ---
 
 # CACI internships (2027)
