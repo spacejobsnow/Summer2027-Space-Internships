@@ -1,6 +1,6 @@
 ---
 title: "Trinzic internships 2027: open roles, pay and how to apply"
-description: "11 open Trinzic internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Avionics and electrical), updated daily."
+description: "11 open Trinzic internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; RF, communications and payloads), updated daily."
 ---
 
 # Trinzic internships (2027)

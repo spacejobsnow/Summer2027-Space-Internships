@@ -1,11 +1,11 @@
 ---
 title: "Shield AI internships 2027: open roles, pay and how to apply"
-description: "18 open Shield AI internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Software and IT), updated daily."
+description: "17 open Shield AI internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Shield AI internships (2027)
 
-**18 open in the United States. Updated 30 Dec 2026.**
+**17 open in the United States. Updated 30 Dec 2026.**
 
 How Shield AI's internship program works, who may apply and when: [Shield AI internships on SpaceJobs.Now](https://spacejobs.now/employers/shield-ai/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ How Shield AI's internship program works, who may apply and when: [Shield AI int
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
 | **Shield AI** | [2027 Summer Intern - Supplier Development Engineer - 6463](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-supplier-development-engineer-6463?utm_source=github&utm_medium=internship-list) | Dallas, TX | $35–$75/hr | Summer 2027 | Dec 18 |
-| **Shield AI** | [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://spacejobs.now/jobs/shield-ai/june-2027-co-op-software-engineer-hardware-test-6381?utm_source=github&utm_medium=internship-list) | Seattle, WA |  |  | Dec 15 |
 | **Shield AI** | [2027 June Co-op - Electrical Engineering, Hardware Test - 6382](https://spacejobs.now/jobs/shield-ai/2027-june-co-op-electrical-engineering-hardware-test-6382?utm_source=github&utm_medium=internship-list) | Seattle, WA | $35–$65/hr |  | Dec 2 |
 | **Shield AI** | [2027 Summer Intern - X-BAT Engineering Avionics - 5923](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-x-bat-engineering-avionics-5923?utm_source=github&utm_medium=internship-list) | Dallas, TX | $35–$75/hr | Summer 2027 | Nov 25 |
 | **Shield AI** | [Electrical Engineering - 2027 January Co-Op](https://spacejobs.now/jobs/shield-ai/electrical-engineering-2027-january-co-op?utm_source=github&utm_medium=internship-list) | San Diego, CA | $35–$65/hr |  | Nov 24 |

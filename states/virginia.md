@@ -5,7 +5,7 @@ description: "124 open space internships and co-ops in Virginia (NASA, Virginia 
 
 # Space and aerospace internships in Virginia (2027)
 
-**124 open at 22 companies, most at NASA, Virginia Space, Trinzic, General Atomics, Iridium. Updated 30 Dec 2026.**
+**124 open at 21 companies, most at NASA, Virginia Space, Trinzic, General Atomics, Iridium. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Lynchburg, VA and 6 more |  |  | Dec 30 |
 | **General Atomics** | [Intern - Software Engineer](https://spacejobs.now/jobs/general-atomics/intern-software-engineer?utm_source=github&utm_medium=internship-list) | Charlottesville, VA and 1 more | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Mechanical Engineer](https://spacejobs.now/jobs/general-atomics/intern-mechanical-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL and 3 more | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Systems Engineer](https://spacejobs.now/jobs/general-atomics/intern-systems-engineer?utm_source=github&utm_medium=internship-list) | Englewood, CO and 1 more | $30–$32/hr | housing | Dec 27 |
@@ -21,7 +22,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Smithsonian National Air and Space Museum** | [School Programs Intern, Spring 2027](https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Chantilly, VA | $8,000 for 16 weeks | Spring 2027 | Dec 25 |
 | **NASA** | [Student Airborne Research Program, Summer Intern](https://spacejobs.now/jobs/nasa/student-airborne-research-program-summer-intern?utm_source=github&utm_medium=internship-list) | San Diego, CA and 1 more | $8,200–$9,900 for 10 weeks (typical) |  | Dec 23 |
 | **NASA** | [Aircraft Conceptual Design for Advanced Air Mobility (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/aircraft-conceptual-design-for-advanced-air-mobility-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 23 |
-| **Umbra** | [Engineering Internship Opportunities (2027)](https://spacejobs.now/jobs/umbra/engineering-internship-opportunities-2027?utm_source=github&utm_medium=internship-list) | Arlington, Virginia | $30–$40/hr |  | Dec 18 |
 | **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
 | **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Dec 16 |
 | **CACI** | [Supply Chain Intern - Summer 2027](https://spacejobs.now/jobs/caci/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Florham Park, NJ and 2 more | $39,400–$63,900/yr | Summer 2027 | Dec 16 |
@@ -102,8 +102,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Super Intelligence / Machine Learning Engineer / Developer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/super-intelligence-machine-learning-engineer-developer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 20 |
 | **NASA** | [Air quality prediction using Satellite data (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/air-quality-prediction-using-satellite-data-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 16 |
 | **NASA** | [Assessing the Air Quality Impact of Traffic Jams Due to Construction (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/assessing-the-air-quality-impact-of-traffic-jams-due-to-construction-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 16 |
-| **NASA** | [Research Intern in Public Health Impact Assessment (Summer 2027)](https://spacejobs.now/jobs/nasa/research-intern-in-public-health-impact-assessment-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 16 |
 | **NASA** | [Computer Vision Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/computer-vision-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 16 |
+| **NASA** | [Research Intern in Public Health Impact Assessment (Summer 2027)](https://spacejobs.now/jobs/nasa/research-intern-in-public-health-impact-assessment-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 16 |
 | **NASA** | [Polymer Electrolytes for All-Solid-State High Performance Batteries (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/polymer-electrolytes-for-all-solid-state-high-performance-batteries-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **NASA** | [Wallops Sustainability & Energy Program Smart Labs Assessment (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/wallops-sustainability-energy-program-smart-labs-assessment-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Wallops Island, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **NASA** | [Aerospace Energy Storage Materials and Solutions (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/aerospace-energy-storage-materials-and-solutions-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |

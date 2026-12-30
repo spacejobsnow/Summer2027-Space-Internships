@@ -1,11 +1,11 @@
 ---
 title: "CACI internships 2027: open roles, pay and how to apply"
-description: "11 open CACI internships and co-ops in the US (Software and IT; Supply chain and facilities; Flight software and GNC), updated daily."
+description: "10 open CACI internships and co-ops in the US (Software and IT; RF, communications and payloads; Avionics and electrical), updated daily."
 ---
 
 # CACI internships (2027)
 
-**11 open in the United States. Updated 30 Dec 2026.**
+**10 open in the United States. Updated 30 Dec 2026.**
 
 How CACI's internship program works, who may apply and when: [CACI internships on SpaceJobs.Now](https://spacejobs.now/employers/caci/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,7 +20,6 @@ How CACI's internship program works, who may apply and when: [CACI internships o
 | **CACI** | [Intelligence Analyst Intern - Summer 2027](https://spacejobs.now/jobs/caci/intelligence-analyst-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Remote (United States) | $39,900–$79,900/yr | Summer 2027 | Dec 9 |
 | **CACI** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Sarasota, FL | $39,400–$75,900/yr | Summer 2027 | Dec 7 |
 | **CACI** | [Electrical Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Sarasota, FL | $45,900–$91,700/yr | Summer 2027 | Dec 7 |
-| **CACI** | [Embedded Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/embedded-software-engineering-co-op-spring-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Spring 2027 | Dec 7 |
 | **CACI** | [Cleared Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/caci/cleared-software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Denver, CO and 1 more | $39,900–$79,900/yr | Summer 2027 | Nov 30 |
 | **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Sarasota, FL | $39,400–$75,900/yr | Summer 2027 | Nov 30 |
 | **CACI** | [Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/software-engineering-co-op-spring-2027?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $43,900–$87,900/yr | Spring 2027 | Nov 6 |

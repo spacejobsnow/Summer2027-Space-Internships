@@ -13,11 +13,11 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Lynchburg, VA and 6 more |  |  | Dec 30 |
 | **Lockheed Martin** | [Software Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Orlando, FL and 1 more | $20.14–$28.15/hr |  | Dec 24 |
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 15 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 10 |
 | **Lockheed Martin** | [Architecture or Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/architecture-or-engineering-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 7 |
-| **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Rochester, NY and 5 more |  | housing | Nov 9 |
 | **CACI** | [Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/software-engineering-co-op-spring-2027?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $43,900–$87,900/yr | Spring 2027 | Nov 6 |
 | **ATI** | [Summer 2027 Intern - Finance (Financial Planning & Analysis)](https://spacejobs.now/jobs/ati/summer-2027-intern-finance-financial-planning-analysis?utm_source=github&utm_medium=internship-list) | Natrona Heights, PA |  | Summer 2027 | Oct 23 |
 | **ATI** | [Summer 2027 Intern - Metallurgical R&D](https://spacejobs.now/jobs/ati/summer-2027-intern-metallurgical-r-d?utm_source=github&utm_medium=internship-list) | Natrona Heights, PA |  | Summer 2027 | Oct 23 |

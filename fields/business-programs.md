@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "150 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, Anduril, Planet and more), updated daily."
+description: "152 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, Anduril, Planet and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**150 open in the United States at 38 companies, most at NASA, BAE Systems, Anduril, Planet, General Atomics. Updated 30 Dec 2026.**
+**152 open in the United States at 39 companies, most at NASA, BAE Systems, Anduril, Planet, General Atomics. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Cowboy Space** | [Legal Intern](https://spacejobs.now/jobs/cowboy-space/legal-intern?utm_source=github&utm_medium=internship-list) | San Carlos, California | $1,800/wk |  | Dec 30 |
+| **BAE Systems** | [Accounting Internship Winter 2027](https://spacejobs.now/jobs/bae-systems-space/accounting-internship-winter-2027?utm_source=github&utm_medium=internship-list) | Kingsport, TN | $37,710–$50,940/yr | Winter 2027 | Dec 29 |
 | **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
 | **Vast** | [Space Food Systems Intern](https://spacejobs.now/jobs/vast/space-food-systems-intern?utm_source=github&utm_medium=internship-list) | Long Beach, California | $30–$35/hr |  | Dec 28 |
 | **Leonardo DRS** | [2027 Summer - Business Development /Marketing Intern - Melbourne FL](https://spacejobs.now/jobs/leonardo-drs/2027-summer-business-development-marketing-intern-melbourne-fl?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Dec 27 |

@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance internships at space companies (2027)"
-description: "29 open quality and mission assurance internships and co-ops at space companies in the US (BAE Systems, NASA, Anduril, GE Aerospace and more), updated daily."
+description: "30 open quality and mission assurance internships and co-ops at space companies in the US (BAE Systems, NASA, Anduril, GE Aerospace and more), updated daily."
 ---
 
 # Quality and mission assurance internships at space companies (2027)
 
-**29 open in the United States at 15 companies, most at BAE Systems, NASA, Anduril, GE Aerospace, Lockheed Martin. Updated 30 Dec 2026.**
+**30 open in the United States at 15 companies, most at BAE Systems, NASA, Anduril, GE Aerospace, Lockheed Martin. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/quality-safety?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -25,6 +25,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=internship-list) | Orlando, FL | $23.19–$39.20/hr |  | Dec 16 |
 | **GE Aerospace** | [GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-advanced-manufacturing-lab-inspection-technologies-2027-internship?utm_source=github&utm_medium=internship-list) | Niskayuna, NY | $1,000–$2,200/wk | housing | Dec 16 |
 | **GE Aerospace** | [GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-advanced-manufacturing-lab-ultrasonic-inspection-and-signal?utm_source=github&utm_medium=internship-list) | Niskayuna, NY | $1,000–$2,200/wk | housing | Dec 16 |
+| **NASA** | [Occupational Health Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/occupational-health-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **RTX** | [Intern: Quality Engineering (Summer 2027)](https://spacejobs.now/jobs/rtx/intern-quality-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | East Hartford, CT | $37,000–$82,000/yr | Summer 2027 | Dec 10 |
 | **NASA** | [SMA Liquid Engines Office (LEO) Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/sma-liquid-engines-office-leo-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 9 |
 | **Firefly Aerospace** | [Internship - Quality Assurance - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-quality-assurance-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |

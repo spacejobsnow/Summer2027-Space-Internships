@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "30 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, NASA, RTX, Southwest Research Institute and more), updated daily."
+description: "30 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, NASA, Southwest Research Institute, RTX and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**30 open in the United States at 14 companies, most at MIT Lincoln Laboratory, NASA, RTX, Southwest Research Institute, Inversion Space. Updated 30 Dec 2026.**
+**30 open in the United States at 14 companies, most at MIT Lincoln Laboratory, NASA, Southwest Research Institute, RTX, Trinzic. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

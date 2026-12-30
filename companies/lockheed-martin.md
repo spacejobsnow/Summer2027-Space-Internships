@@ -1,6 +1,6 @@
 ---
 title: "Lockheed Martin internships 2027: open roles, pay and how to apply"
-description: "45 open Lockheed Martin internships and co-ops in the US (Software and IT; Systems, integration and test; Supply chain and facilities), updated daily."
+description: "45 open Lockheed Martin internships and co-ops in the US (Software and IT; Systems, integration and test; Business and programs), updated daily."
 ---
 
 # Lockheed Martin internships (2027)
@@ -47,7 +47,7 @@ How Lockheed Martin's internship program works, who may apply and when: [Lockhee
 | **Lockheed Martin** | [Data Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 2 more | $22.66–$31.67/hr |  | Dec 15 |
 | **Lockheed Martin** | [Supply Chain Management Intern](https://spacejobs.now/jobs/lockheed-martin/supply-chain-management-intern?utm_source=github&utm_medium=internship-list) | Fort Worth, TX | $20.14–$28.15/hr |  | Dec 14 |
 | **Lockheed Martin** | [Classified Cyber Security Intern- Grand Prairie, TX](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-grand-prairie-tx?utm_source=github&utm_medium=internship-list) | Grand Prairie, TX | $20.14–$28.15/hr |  | Dec 14 |
-| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr |  | Dec 13 |
+| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 13 |
 | **Lockheed Martin** | [Project Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/project-engineering-intern?utm_source=github&utm_medium=internship-list) | King of Prussia, PA | $22.66–$31.67/hr |  | Dec 10 |
 | **Lockheed Martin** | [Classified Cyber Security Intern- Orlando, FL](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-orlando-fl?utm_source=github&utm_medium=internship-list) | Orlando, FL | $20.14–$28.15/hr |  | Dec 10 |
 | **Lockheed Martin** | [Finance Summer Intern](https://spacejobs.now/jobs/lockheed-martin/finance-summer-intern?utm_source=github&utm_medium=internship-list) | Troy, AL and 1 more | $20.14–$28.15/hr |  | Dec 10 |

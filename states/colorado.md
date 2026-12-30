@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "68 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro and more), updated daily."
+description: "69 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, Ursa Major and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**68 open at 18 companies, most at Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro, Ursa Major. Updated 30 Dec 2026.**
+**69 open at 18 companies, most at Lockheed Martin, Lunar Outpost, Anduril, Ursa Major, York Space Systems. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Summer Simulation Software Engineering Intern - CO](https://spacejobs.now/jobs/redwire/summer-simulation-software-engineering-intern-co?utm_source=github&utm_medium=internship-list) | CO | $28.00–$36.00/hr |  | Dec 29 |
+| **BAE Systems** | [Space Vehicle Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-vehicle-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 29 |
 | **Redwire** | [Intern - Software Engineer - Summer 2027 - Centennial, CO](https://spacejobs.now/jobs/redwire/intern-software-engineer-summer-2027-centennial-co?utm_source=github&utm_medium=internship-list) | Centennial, CO | $28.00–$36.00/hr | Summer 2027 | Dec 28 |
 | **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
 | **General Atomics** | [Intern - Systems Engineer](https://spacejobs.now/jobs/general-atomics/intern-systems-engineer?utm_source=github&utm_medium=internship-list) | Englewood, CO and 1 more | $30–$32/hr | housing | Dec 27 |
@@ -28,7 +30,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Computer Vision Summer Intern](https://spacejobs.now/jobs/lockheed-martin/computer-vision-summer-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $30.16–$40.67/hr |  | Dec 21 |
 | **BAE Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 21 |
 | **Lockheed Martin** | [Global Supply Chain - Intern](https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 1 more | $20.14–$28.15/hr |  | Dec 21 |
-| **BAE Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 17 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |
 | **Lockheed Martin** | [Data Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 2 more | $22.66–$31.67/hr |  | Dec 15 |
@@ -45,7 +46,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/devops-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **Lunar Outpost** | [Crew Systems Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/crew-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **York Space Systems** | [Ground Software Engineering Intern](https://spacejobs.now/jobs/york-space-systems/ground-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $24–$30/hr |  | Nov 24 |
-| **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | El Segundo, CA and 3 more |  | Summer 2027 | Nov 20 |
 | **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr | Summer 2027 | Nov 13 |
 | **Ursa Major** | [2027 Summer IT Operations & Asset Management Intern](https://spacejobs.now/jobs/ursa-major/2027-summer-it-operations-asset-management-intern?utm_source=github&utm_medium=internship-list) | Berthoud, Colorado | $30.00/hr | Summer 2027 | Nov 12 |
 | **York Space Systems** | [ACS Engineering Intern](https://spacejobs.now/jobs/york-space-systems/acs-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $25–$30/hr |  | Nov 12 |
@@ -68,6 +68,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rendezvous Robotics** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **Rendezvous Robotics** | [GNC Intern (Summer 2027)](https://spacejobs.now/jobs/rendezvous-robotics/gnc-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO |  | Summer 2027 | Sep 16 |
 | **CesiumAstro** | [Summer 2027 - Supply Chain Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-supply-chain-internship?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 16 |
+| **CesiumAstro** | [Summer 2027 - Mechanical Engineering Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list) | Austin, TX and 1 more |  | Summer 2027 | Sep 16 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, RF](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-rf?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 15 |
 | **CesiumAstro** | [Summer 2027 - Electrical Engineering Internship, Hardware](https://spacejobs.now/jobs/cesiumastro/summer-2027-electrical-engineering-internship-hardware?utm_source=github&utm_medium=internship-list) | Westminster, CO |  | Summer 2027 | Sep 15 |
 | **Lunar Outpost** | [Project Management Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/project-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Sep 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "85 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, BAE Systems, Shield AI and more), updated daily."
+description: "84 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, Shield AI, Lockheed Martin and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**85 open in the United States at 42 companies, most at NASA, Astranis, BAE Systems, Shield AI, Lockheed Martin. Updated 30 Dec 2026.**
+**84 open in the United States at 42 companies, most at NASA, Astranis, Shield AI, Lockheed Martin, BAE Systems. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -28,7 +28,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [FPGA Design or Verification Intern - Graduate Student](https://spacejobs.now/jobs/lockheed-martin/fpga-design-or-verification-intern-graduate-student?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $33.51–$44.19/hr | graduate students | Dec 23 |
 | **Astranis** | [Avionics Intern (Spring 2027)](https://spacejobs.now/jobs/astranis/avionics-intern-spring-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Spring 2027 | Dec 22 |
 | **Lockheed Martin** | [Electrical Engineering (Electronics) Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-electronics-intern?utm_source=github&utm_medium=internship-list) | Orlando, FL | $20.14–$28.15/hr |  | Dec 21 |
-| **BAE Systems** | [High School - Electrical Engineering Intern (C4ISR) - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/high-school-electrical-engineering-intern-c4isr-summer-2027?utm_source=github&utm_medium=internship-list) | Fort Wayne, IN | $31,050–$41,940/yr | Summer 2027 | Dec 21 |
 | **Apex** | [Software Engineering (FPGA) Internship (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Dec 18 |
 | **Planet** | [Intern, Electrical Engineer](https://spacejobs.now/jobs/planet/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 18 |
 | **Lockheed Martin** | [Electrical Engineer (Power Design) - Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-power-design-intern?utm_source=github&utm_medium=internship-list) | Liverpool, NY | $20.14–$28.15/hr |  | Dec 17 |

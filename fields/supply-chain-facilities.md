@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "55 open supply chain and facilities internships and co-ops at space companies in the US (BAE Systems, Lockheed Martin, NASA, General Atomics and more), updated daily."
+description: "59 open supply chain and facilities internships and co-ops at space companies in the US (BAE Systems, NASA, Lockheed Martin, General Atomics and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**55 open in the United States at 26 companies, most at BAE Systems, Lockheed Martin, NASA, General Atomics, Anduril. Updated 30 Dec 2026.**
+**59 open in the United States at 28 companies, most at BAE Systems, NASA, Lockheed Martin, General Atomics, Anduril. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Cowboy Space** | [Supply Chain Intern](https://spacejobs.now/jobs/cowboy-space/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Kent, Washington | $1,800/wk |  | Dec 29 |
+| **Vast** | [Construction and Facilities Intern](https://spacejobs.now/jobs/vast/construction-and-facilities-intern?utm_source=github&utm_medium=internship-list) | Long Beach, California | $30–$35/hr |  | Dec 29 |
 | **General Atomics** | [Intern - Architectural Engineering / Landscaping](https://spacejobs.now/jobs/general-atomics/intern-architectural-engineering-landscaping?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Construction Management](https://spacejobs.now/jobs/general-atomics/intern-construction-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Energy Management](https://spacejobs.now/jobs/general-atomics/intern-energy-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
@@ -34,10 +36,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Shield AI** | [2027 Summer Intern - Supplier Development Engineer - 6463](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-supplier-development-engineer-6463?utm_source=github&utm_medium=internship-list) | Dallas, TX | $35–$75/hr | Summer 2027 | Dec 18 |
 | **Anduril** | [2027 Product Sourcing Engineer Intern](https://spacejobs.now/jobs/anduril/2027-product-sourcing-engineer-intern?utm_source=github&utm_medium=internship-list) | Bellevue, Washington and 3 more |  |  | Dec 16 |
 | **CACI** | [Supply Chain Intern - Summer 2027](https://spacejobs.now/jobs/caci/supply-chain-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Florham Park, NJ and 2 more | $39,400–$63,900/yr | Summer 2027 | Dec 16 |
+| **NASA** | [Facilities Assessment and Workspace Planning Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/facilities-assessment-and-workspace-planning-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 15 |
 | **Anduril** | [2027 Operational Support Specialist Intern](https://spacejobs.now/jobs/anduril/2027-operational-support-specialist-intern?utm_source=github&utm_medium=internship-list) | Quincy, Massachusetts | $40–$55/hr |  | Dec 14 |
 | **Lockheed Martin** | [Supply Chain Management Intern](https://spacejobs.now/jobs/lockheed-martin/supply-chain-management-intern?utm_source=github&utm_medium=internship-list) | Fort Worth, TX | $20.14–$28.15/hr |  | Dec 14 |
 | **Oceaneering** | [2027 Support Services Intern](https://spacejobs.now/jobs/oceaneering/2027-support-services-intern?utm_source=github&utm_medium=internship-list) | Hanover, MD | $30/hr | freshmen and sophomores | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA | $21–$26.50/hr | freshmen and sophomores | Dec 14 |
+| **NASA** | [Facilities Design, Engineering, and Construction Project Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/facilities-design-engineering-and-construction-project-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 14 |
 | **Planet** | [Intern, Inventory and Procurement Operations](https://spacejobs.now/jobs/planet/intern-inventory-and-procurement-operations?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 8 |
 | **NASA** | [Michoud Assembly Facility Site Management and Operations (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/michoud-assembly-facility-site-management-and-operations-summer-2027-internship?utm_source=github&utm_medium=internship-list) | New Orleans, Louisiana | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 8 |
 | **Varda Space Industries** | [Supply Chain Internship - Summer 2027](https://spacejobs.now/jobs/varda/supply-chain-internship-summer-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Summer 2027; housing | Dec 7 |

@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "80 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, Astranis, MIT Lincoln Laboratory and more), updated daily."
+description: "78 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, Astranis, MIT Lincoln Laboratory and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**80 open in the United States at 33 companies, most at NASA, L3Harris, Astranis, MIT Lincoln Laboratory, BAE Systems. Updated 30 Dec 2026.**
+**78 open in the United States at 32 companies, most at NASA, L3Harris, Astranis, MIT Lincoln Laboratory, Anduril. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -36,7 +36,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Resilience Analysis and Design (Grad Students) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/resilience-analysis-and-design-grad-students-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 8 |
 | **NASA** | [Resilience Analysis and Design (Undergrads) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/resilience-analysis-and-design-undergrads-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 8 |
 | **Firefly Aerospace** | [Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-guidance-navigation-controls-gnc-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
-| **CACI** | [Embedded Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/embedded-software-engineering-co-op-spring-2027?utm_source=github&utm_medium=internship-list) | Danbury, CT | $45,900–$91,900/yr | Spring 2027 | Dec 7 |
 | **NASA** | [Embedded Rust Pathfinder for Spacecraft Mechanism Control (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/embedded-rust-pathfinder-for-spacecraft-mechanism-control-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 4 |
 | **NASA** | [UAS Hardware and Software Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/uas-hardware-and-software-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 4 |
 | **Starfish Space** | [Guidance, Navigation and Control (GNC) Engineering Intern](https://spacejobs.now/jobs/starfish-space/guidance-navigation-and-control-gnc-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200–$1,400/wk • Multiple Ranges |  | Dec 3 |
@@ -56,7 +55,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [System Identification and Data Analysis for Aircraft and Launch Vehicles (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/system-identification-and-data-analysis-for-aircraft-and-launch-vehicles-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 12 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Nov 11 |
 | **NASA** | [Autonomous Space Food Forest and Plant Tissue Reproduction (High School) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/autonomous-space-food-forest-and-plant-tissue-reproduction-high-school-summer-2027?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 9 |
-| **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Rochester, NY and 5 more |  | housing | Nov 9 |
 | **Apex** | [Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-embedded-systems-spring-or-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
 | **Shield AI** | [June 2027 Co-Op - Software Engineer Intern](https://spacejobs.now/jobs/shield-ai/june-2027-co-op-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Dallas, TX | $35–$95/hr • Offers Equity | housing | Nov 5 |
 | **NASA** | [Onsite - Rotorcraft Aeromechanics Flight Dynamics & Controls - Summer 2027 (Internship)](https://spacejobs.now/jobs/nasa/onsite-rotorcraft-aeromechanics-flight-dynamics-controls-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 4 |

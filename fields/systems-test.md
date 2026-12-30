@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "131 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, Astranis, Lockheed Martin and more), updated daily."
+description: "132 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, Lockheed Martin, Astranis and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**131 open in the United States at 39 companies, most at NASA, RTX, Astranis, Lockheed Martin, MIT Lincoln Laboratory. Updated 30 Dec 2026.**
+**132 open in the United States at 39 companies, most at NASA, RTX, Lockheed Martin, Astranis, MIT Lincoln Laboratory. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Summer Simulation Software Engineering Intern - CO](https://spacejobs.now/jobs/redwire/summer-simulation-software-engineering-intern-co?utm_source=github&utm_medium=internship-list) | CO | $28.00–$36.00/hr |  | Dec 29 |
+| **BAE Systems** | [Space Vehicle Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-vehicle-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 29 |
 | **Leonardo DRS** | [Systems Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/systems-engineer-intern?utm_source=github&utm_medium=internship-list) | Goleta, CA | $47,163–$61,312/yr | freshmen and sophomores | Dec 27 |
 | **General Atomics** | [Intern - Aerospace Systems Engineering](https://spacejobs.now/jobs/general-atomics/intern-aerospace-systems-engineering?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Mechanical Test Engineer](https://spacejobs.now/jobs/general-atomics/intern-mechanical-test-engineer?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $30–$32/hr | housing | Dec 27 |
@@ -30,7 +32,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **BAE Systems** | [Systems Engineering Internship - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/systems-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Hudson, NH | $48,290–$70,950/yr | Summer 2027 | Dec 23 |
 | **Rocketdyne** | [Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redmond, WA | $28–$40.25/hr | Summer 2027; housing | Dec 23 |
 | **NASA** | [Testing Laser Retroreflector Arrays for Astronaut Visual Navigation (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/testing-laser-retroreflector-arrays-for-astronaut-visual-navigation-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
-| **Umbra** | [Engineering Internship Opportunities (2027)](https://spacejobs.now/jobs/umbra/engineering-internship-opportunities-2027?utm_source=github&utm_medium=internship-list) | Arlington, Virginia | $30–$40/hr |  | Dec 18 |
 | **NASA** | [Cryocooler Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/cryocooler-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Antares** | [Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/antares/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $34/hr | Summer 2027; housing | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer (Design) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-design-intern?utm_source=github&utm_medium=internship-list) | Moorestown Township, NJ | $22.66–$31.67/hr |  | Dec 16 |
@@ -40,13 +41,14 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Flight Test Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/flight-test-engineering-intern?utm_source=github&utm_medium=internship-list) | MD | $22.66–$31.67/hr |  | Dec 15 |
 | **NASA** | [ESDIS Model Based Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/esdis-model-based-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **NASA** | [Human Systems Integration Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/human-systems-integration-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 15 |
+| **NASA** | [MSFC Systems Analysis Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/msfc-systems-analysis-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 15 |
 | **Infleqtion** | [Summer 2027 QGG Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-qgg-intern?utm_source=github&utm_medium=internship-list) | Louisville, Colorado | $25–$35/hr | Summer 2027 | Dec 15 |
 | **Infleqtion** | [Summer 2027 Quantum Physicist Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-quantum-physicist-intern?utm_source=github&utm_medium=internship-list) | Madison, Wisconsin | $25–$35/hr | Summer 2027 | Dec 15 |
 | **NASA** | [Bioengineering and Laboratory Automation Instrument Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/bioengineering-and-laboratory-automation-instrument-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 14 |
 | **NASA** | [Bioinstrumentation Operations Testing and Experimental Support (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/bioinstrumentation-operations-testing-and-experimental-support-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 14 |
 | **NASA** | [DAVINCI Descent Sphere Integration and Testing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/davinci-descent-sphere-integration-and-testing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 14 |
 | **NASA** | [Structural Dynamics Test Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/structural-dynamics-test-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 14 |
-| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA and 1 more | $20.14–$35.19/hr |  | Dec 13 |
+| **Lockheed Martin** | [Systems Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Sunnyvale, CA | $25.18–$35.19/hr |  | Dec 13 |
 | **Viasat** | [System Test Automation Engineer Intern](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-intern?utm_source=github&utm_medium=internship-list) | Germantown, MD | $20.91–$56.97/hr | housing | Dec 10 |
 | **NASA** | [Sorbent Analytical Lab Technician Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/sorbent-analytical-lab-technician-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 10 |
 | **Firefly Aerospace** | [Internship - Systems Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-systems-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | TX · Cedar Park, TX |  | Summer 2027 | Dec 9 |
@@ -111,7 +113,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Anduril** | [2027 Flight Test Engineer Intern](https://spacejobs.now/jobs/anduril/2027-flight-test-engineer-intern?utm_source=github&utm_medium=internship-list) | Costa Mesa, California | $32–$40/hr |  | Oct 14 |
 | **NASA** | [Summer 2027 Operations Engineer (Internship)](https://spacejobs.now/jobs/nasa/summer-2027-operations-engineer-internship?utm_source=github&utm_medium=internship-list) | Edwards AFB, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 14 |
 | **Shield AI** | [2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-hardware-test-mechanical-engineering-6426?utm_source=github&utm_medium=internship-list) | Seattle, WA | $35–$75/hr | Summer 2027; housing | Oct 13 |
-| **Muon Space** | [Spacecraft Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/spacecraft-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40–$50/hr | Summer 2027 | Oct 13 |
 | **NASA** | [MBSE Modeler (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/mbse-modeler-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
 | **NASA** | [ONSITE - EPIC Test Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/onsite-epic-test-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Edwards AFB, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |
 | **NASA** | [Onsite - Laser Spark Analysis (Undergraduate) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/onsite-laser-spark-analysis-undergraduate-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |

@@ -1,6 +1,6 @@
 ---
 title: "Smithsonian National Air and Space Museum internships 2027: open roles, pay and how to apply"
-description: "23 open Smithsonian National Air and Space Museum internships and co-ops in the US (Science, imaging and Earth data; Software and IT; Business and programs), updated daily."
+description: "23 open Smithsonian National Air and Space Museum internships and co-ops in the US (Science, imaging and Earth data; Business and programs; Software and IT), updated daily."
 ---
 
 # Smithsonian National Air and Space Museum internships (2027)

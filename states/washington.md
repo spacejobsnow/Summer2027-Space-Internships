@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Washington (2027)"
-description: "35 open space internships and co-ops in Washington (Shield AI, Anduril, Starfish Space, Rocketdyne and more), updated daily."
+description: "35 open space internships and co-ops in Washington (Anduril, Shield AI, Starfish Space, Rocketdyne and more), updated daily."
 ---
 
 # Space and aerospace internships in Washington (2027)
 
-**35 open at 11 companies, most at Shield AI, Anduril, Starfish Space, Rocketdyne, Amazon Leo. Updated 30 Dec 2026.**
+**35 open at 11 companies, most at Anduril, Shield AI, Starfish Space, Rocketdyne, Amazon Leo. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/washington?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,11 +13,11 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Cowboy Space** | [Supply Chain Intern](https://spacejobs.now/jobs/cowboy-space/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Kent, Washington | $1,800/wk |  | Dec 29 |
 | **Rocketdyne** | [Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redmond, WA | $28–$40.25/hr | Summer 2027; housing | Dec 23 |
 | **Rocketdyne** | [Tool Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/tool-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redmond, WA | $28–$40.25/hr | Summer 2027; freshmen and sophomores; housing | Dec 23 |
 | **Rocketdyne** | [Manufacturing Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redmond, WA | $28–$40.25/hr | Summer 2027; housing | Dec 23 |
 | **Anduril** | [2027 Product Sourcing Engineer Intern](https://spacejobs.now/jobs/anduril/2027-product-sourcing-engineer-intern?utm_source=github&utm_medium=internship-list) | Bellevue, Washington and 3 more |  |  | Dec 16 |
-| **Shield AI** | [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://spacejobs.now/jobs/shield-ai/june-2027-co-op-software-engineer-hardware-test-6381?utm_source=github&utm_medium=internship-list) | Seattle, WA |  |  | Dec 15 |
 | **Interlune** | [Lunar Science Intern - Geospatial Tool Development](https://spacejobs.now/jobs/interlune/lunar-science-intern-geospatial-tool-development?utm_source=github&utm_medium=internship-list) | Seattle, WA |  |  | Dec 15 |
 | **Honeywell Aerospace** | [High School Intern (WA) - Engineering (US Persons)](https://spacejobs.now/jobs/honeywell-aerospace/high-school-intern-wa-engineering-us-persons?utm_source=github&utm_medium=internship-list) | Redmond, WA | $18.00–$22.00/hr |  | Dec 11 |
 | **Amazon Leo** | [Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo](https://spacejobs.now/jobs/amazon-leo/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo?utm_source=github&utm_medium=internship-list) | Redmond, Washington | $110,295/yr | Summer 2027 | Dec 11 |

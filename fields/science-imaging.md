@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data internships at space companies (2027)"
-description: "132 open science, imaging and earth data internships and co-ops at space companies in the US (NASA, Lawrence Livermore National Laboratory, MIT Lincoln Laboratory, Smithsonian National Air and Space Museum and more), updated daily."
+description: "133 open science, imaging and earth data internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum and more), updated daily."
 ---
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**132 open in the United States at 40 companies, most at NASA, Lawrence Livermore National Laboratory, MIT Lincoln Laboratory, Smithsonian National Air and Space Museum, BAE Systems. Updated 30 Dec 2026.**
+**133 open in the United States at 40 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, Anduril. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **NASA** | [Data Viz: Mars Science and Engineering Capacity Project (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/data-viz-mars-science-and-engineering-capacity-project-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
+| **NASA** | [Visualizing MEP Science Instrument Capabilities (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/visualizing-mep-science-instrument-capabilities-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Student Analyst - Student Engineer - Computer Vision Software Student](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-student-analyst-student-engineer-computer-vision-software-student?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
 | **MIT Lincoln Laboratory** | [Biomedical Image Processing & Machine Learning Co-Op, (Jan - Aug 2027) - Group 02-24](https://spacejobs.now/jobs/mit-lincoln-laboratory/biomedical-image-processing-machine-learning-co-op-jan-aug-2027-group-02-24?utm_source=github&utm_medium=internship-list) | Lexington, MA | $30–$43/hr |  | Dec 26 |
 | **MIT Lincoln Laboratory** | [Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24](https://spacejobs.now/jobs/mit-lincoln-laboratory/human-health-and-performance-systems-co-op-january-august-2027-group-02-24?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$32/hr |  | Dec 26 |
@@ -62,7 +64,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Evaluation of remote sensing reflectances in GEOS-NOBM (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/evaluation-of-remote-sensing-reflectances-in-geos-nobm-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Exploring Roman Grism slitless spectroscopy in galaxy clusters (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/exploring-roman-grism-slitless-spectroscopy-in-galaxy-clusters-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Optimizing object detection in Roman data with Machine Learning (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/optimizing-object-detection-in-roman-data-with-machine-learning-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
-| **BAE Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Planet** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://spacejobs.now/jobs/planet/intern-radiometry-software-engineering-calibration-validation?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 17 |
 | **NASA** | [Deep space microbial biosensors (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/deep-space-microbial-biosensors-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 17 |
 | **NASA** | [Microbial Assays for Planetary Protection (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/microbial-assays-for-planetary-protection-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 17 |
