@@ -5,7 +5,7 @@ description: "15 open ATI internships and co-ops in the US (Manufacturing; Mecha
 
 # ATI internships (2027)
 
-**15 open in the United States. Updated 29 Dec 2026.**
+**15 open in the United States. Updated 30 Dec 2026.**
 
 How ATI's internship program works, who may apply and when: [ATI internships on SpaceJobs.Now](https://spacejobs.now/employers/ati/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "128 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, Lockheed Martin, MIT Lincoln Laboratory and more), updated daily."
+description: "131 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, Astranis, Lockheed Martin and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**128 open in the United States at 36 companies, most at NASA, RTX, Lockheed Martin, MIT Lincoln Laboratory, Astranis. Updated 29 Dec 2026.**
+**131 open in the United States at 39 companies, most at NASA, RTX, Astranis, Lockheed Martin, MIT Lincoln Laboratory. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -32,6 +32,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Testing Laser Retroreflector Arrays for Astronaut Visual Navigation (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/testing-laser-retroreflector-arrays-for-astronaut-visual-navigation-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **Umbra** | [Engineering Internship Opportunities (2027)](https://spacejobs.now/jobs/umbra/engineering-internship-opportunities-2027?utm_source=github&utm_medium=internship-list) | Arlington, Virginia | $30–$40/hr |  | Dec 18 |
 | **NASA** | [Cryocooler Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/cryocooler-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
+| **Antares** | [Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/antares/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $34/hr | Summer 2027; housing | Dec 17 |
 | **Lockheed Martin** | [Systems Engineer (Design) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-design-intern?utm_source=github&utm_medium=internship-list) | Moorestown Township, NJ | $22.66–$31.67/hr |  | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer (Integration & Test) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-integration-test-intern?utm_source=github&utm_medium=internship-list) | Moorestown Township, NJ | $22.66–$31.67/hr |  | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer (Modeling & Simulation) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-modeling-simulation-intern?utm_source=github&utm_medium=internship-list) | Moorestown Township, NJ | $22.66–$31.67/hr |  | Dec 16 |
@@ -85,6 +86,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [AVISR: Automated Visual Inspection for Surface Rovers (Undergraduate) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/avisr-automated-visual-inspection-for-surface-rovers-undergraduate-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 8 |
 | **NASA** | [EIFDMM - Earth-Independent Fault Diagnosis and Management Methods (Undergraduate (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/eifdmm-earth-independent-fault-diagnosis-and-management-methods-undergraduate-summer-2027?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 8 |
 | **Apex** | [Software Engineering Internship, Test & Automation (Summer 2027)](https://spacejobs.now/jobs/apex/software-engineering-internship-test-automation-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $45/hr | Summer 2027 | Nov 5 |
+| **Trinzic** | [Defense & Intel (D&I) - Systems Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-systems-engineering-internship?utm_source=github&utm_medium=internship-list) | Chantilly, VA | $18–$35/hr |  | Nov 5 |
 | **RTX** | [Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite)](https://spacejobs.now/jobs/rtx/systems-engineering-spring-2027-co-op-richardson-tx-onsite?utm_source=github&utm_medium=internship-list) | Richardson, TX |  | Spring 2027 | Nov 5 |
 | **NASA** | [ECLSS Trace Contaminant Control (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/eclss-trace-contaminant-control-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 3 |
 | **Shield AI** | [Structures / Mechanical Test Co-op - January 2027 Co-op](https://spacejobs.now/jobs/shield-ai/structures-mechanical-test-co-op-january-2027-co-op?utm_source=github&utm_medium=internship-list) | Dallas, TX |  | housing | Nov 2 |
@@ -124,6 +126,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Automation & Controls Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/automation-controls-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 30 |
 | **Astranis** | [Automation & Controls Engineering Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/automation-controls-engineering-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Sep 30 |
 | **TrustPoint** | [Undergraduate Engineering Intern/Co-Op (EE, ME, CS, Aero, IT etc)](https://spacejobs.now/jobs/trustpoint/undergraduate-engineering-intern-co-op-ee-me-cs-aero-it-etc?utm_source=github&utm_medium=internship-list) | Dulles, VA |  |  | Sep 30 |
+| **Nominal** | [Instrumentation Engineer - Internship (Summer 2027)](https://spacejobs.now/jobs/nominal/instrumentation-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list) | New York and 1 more |  | Summer 2027 | Sep 30 |
 | **Muon Space** | [Mission Architecture Intern (Summer 2027)](https://spacejobs.now/jobs/muon-space/mission-architecture-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Woodbridge, VA | $40–$50/hr | Summer 2027 | Sep 30 |
 | **L3Harris** | [Systems Engineering Intern](https://spacejobs.now/jobs/l3harris/systems-engineering-intern?utm_source=github&utm_medium=internship-list) | Salt Lake City, UT and 1 more |  |  | Sep 30 |
 | **RTX** | [Display Systems Engineering Co-Op (Summer/Fall 2027) - Onsite](https://spacejobs.now/jobs/rtx/display-systems-engineering-co-op-summer-fall-2027-onsite?utm_source=github&utm_medium=internship-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Fall 2027 | Sep 29 |

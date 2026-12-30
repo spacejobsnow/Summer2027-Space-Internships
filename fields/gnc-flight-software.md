@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC internships at space companies (2027)"
-description: "79 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, MIT Lincoln Laboratory, Astranis and more), updated daily."
+description: "80 open flight software and gnc internships and co-ops at space companies in the US (NASA, L3Harris, Astranis, MIT Lincoln Laboratory and more), updated daily."
 ---
 
 # Flight software and GNC internships at space companies (2027)
 
-**79 open in the United States at 32 companies, most at NASA, L3Harris, MIT Lincoln Laboratory, Astranis, York Space Systems. Updated 29 Dec 2026.**
+**80 open in the United States at 33 companies, most at NASA, L3Harris, Astranis, MIT Lincoln Laboratory, BAE Systems. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/gnc-flight-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Data Device Corporation** | [Engineering Intern - Software](https://spacejobs.now/jobs/data-device-corporation/engineering-intern-software?utm_source=github&utm_medium=internship-list) | Poway, CA | $20–$25/hr |  | Dec 29 |
 | **Redwire** | [Intern - Software Engineer - Summer 2027 - Centennial, CO](https://spacejobs.now/jobs/redwire/intern-software-engineer-summer-2027-centennial-co?utm_source=github&utm_medium=internship-list) | Centennial, CO | $28.00–$36.00/hr | Summer 2027 | Dec 28 |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/embedded-software-engineer-intern?utm_source=github&utm_medium=internship-list) | Goleta, CA | $62,967/yr | freshmen and sophomores | Dec 27 |
 | **General Atomics** | [Intern - Computer Engineer](https://spacejobs.now/jobs/general-atomics/intern-computer-engineer?utm_source=github&utm_medium=internship-list) | Fredericksburg, VA | $30–$32/hr | housing | Dec 27 |

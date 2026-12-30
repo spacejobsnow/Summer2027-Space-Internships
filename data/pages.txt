@@ -50,6 +50,7 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ge-aerospa
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ati
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/mercury-systems
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spacex
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/trinzic
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/caci
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/varda
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/leonardo-drs
@@ -79,3 +80,4 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/york-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ursa-major
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spaceium
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/reflect-orbital
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/nominal

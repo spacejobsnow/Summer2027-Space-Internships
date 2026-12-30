@@ -1,11 +1,11 @@
 ---
 title: "Thales Alenia Space internships 2027: open roles, pay and how to apply"
-description: "52 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Science, imaging and Earth data; Manufacturing), updated daily."
+description: "52 open Thales Alenia Space internships and co-ops outside the US (Software and IT; Manufacturing; Science, imaging and Earth data), updated daily."
 ---
 
 # Thales Alenia Space internships (2027)
 
-**52 open. Updated 29 Dec 2026.**
+**52 open. Updated 30 Dec 2026.**
 
 How Thales Alenia Space's internship program works, who may apply and when: [Thales Alenia Space internships on SpaceJobs.Now](https://spacejobs.now/employers/thales-alenia-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 
@@ -42,10 +42,10 @@ How Thales Alenia Space's internship program works, who may apply and when: [Tha
 | **Thales Alenia Space** | [Stage – Ingénieur Intelligence Artificielle System – (H/F)](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-intelligence-artificielle-system-h-f?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Oct 31 |
 | **Thales Alenia Space** | [Stage – Ingénieur Développement Web et Applications -F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-web-et-applications-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 31 |
 | **Thales Alenia Space** | [STAGE – Ingénieur Industrie 4.0 & Jumeaux Numériques de production – F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-industrie-4-0-jumeaux-numeriques-de-production-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 30 |
-| **Thales Alenia Space** | [STAGE – Ingénieur IA appliquée à l'exploitation Cloud – F / H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-ia-appliquee-a-l-exploitation-cloud-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [Stage – Ingénieur de recherche – Vers un modèle de fondation multimodal optique / SAR / IR pour l'observation de la Terre – (H/F)](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-de-recherche-vers-un-modele-de-fondation-multimodal-optique-sar-ir-pour-l?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [STAGE – Ingénieur Développement Numérique en Fabrication Additive – F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-numerique-en-fabrication-additive-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [Stage – Technicien développement de supports de formation d’outils d’inspection et de mesure des instruments d’optique – (H/F)](https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-developpement-de-supports-de-formation-d-outils-d-inspection-et-de?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Oct 30 |
+| **Thales Alenia Space** | [STAGE – Ingénieur IA appliquée à l'exploitation Cloud – F / H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-ia-appliquee-a-l-exploitation-cloud-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-outils-a-base-d-ia-sur-programme-satellite-h-f?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [STAGE – Ingénieur développement Data & analyse statistique industrielle – F/H](https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-developpement-data-analyse-statistique-industrielle-f-h?utm_source=github&utm_medium=internship-list) | Toulouse, Haute-Garonne, France |  |  | Oct 30 |
 | **Thales Alenia Space** | [Stage – Technicien Etude d’un moyen d’usinage pour optimiser nos délais d’intégration des instruments d’optique spatiaux – (H/F)](https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-etude-d-un-moyen-d-usinage-pour-optimiser-nos-delais-d-integration-des?utm_source=github&utm_medium=internship-list) | Cannes, Alpes-Maritimes, France |  |  | Oct 28 |

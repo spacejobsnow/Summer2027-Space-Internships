@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Maryland (2027)"
-description: "74 open space internships and co-ops in Maryland (NASA, Oceaneering, Rocket Lab, Intuitive Machines and more), updated daily."
+description: "75 open space internships and co-ops in Maryland (NASA, Oceaneering, Rocket Lab, Trinzic and more), updated daily."
 ---
 
 # Space and aerospace internships in Maryland (2027)
 
-**74 open at 10 companies, most at NASA, Oceaneering, Rocket Lab, Intuitive Machines, National Institute of Standards and Technology (NIST). Updated 29 Dec 2026.**
+**75 open at 10 companies, most at NASA, Oceaneering, Rocket Lab, Trinzic, Intuitive Machines. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/maryland?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -27,10 +27,11 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Optimizing object detection in Roman data with Machine Learning (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/optimizing-object-detection-in-roman-data-with-machine-learning-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
 | **NASA** | [Testing Laser Retroreflector Arrays for Astronaut Visual Navigation (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/testing-laser-retroreflector-arrays-for-astronaut-visual-navigation-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Orbit and orbital drag analysis for thermospheric density calibration objects (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/orbit-and-orbital-drag-analysis-for-thermospheric-density-calibration-objects-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 21 |
-| **NASA** | [Visualization and Automation for EUN DB (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/visualization-and-automation-for-eun-db-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **NASA** | [Advancing Orbit Estimation and Prediction Methodologies (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advancing-orbit-estimation-and-prediction-methodologies-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 18 |
+| **NASA** | [Visualization and Automation for EUN DB (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/visualization-and-automation-for-eun-db-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **CACI** | [Cyber Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/cyber-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Aberdeen Proving Ground, MD | $43,900–$87,900/yr | Summer 2027 | Dec 18 |
 | **Lockheed Martin** | [Flight Test Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/flight-test-engineering-intern?utm_source=github&utm_medium=internship-list) | MD | $22.66–$31.67/hr |  | Dec 15 |
+| **Trinzic** | [Mechanical Engineer Summer Intern](https://spacejobs.now/jobs/trinzic/mechanical-engineer-summer-intern?utm_source=github&utm_medium=internship-list) | Greenbelt, MD |  | housing | Dec 15 |
 | **NASA** | [Organic Preservation in Mars Analog Settings (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/organic-preservation-in-mars-analog-settings-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **NASA** | [The fate of rocky planet outgassing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/the-fate-of-rocky-planet-outgassing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **NASA** | [ESDIS Model Based Systems Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/esdis-model-based-systems-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |

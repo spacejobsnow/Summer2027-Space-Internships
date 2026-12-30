@@ -1,8 +1,106 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "internships": [
+  {
+   "company": "ATA Engineering",
+   "title": "Cooperative Learning Student (Co-op)",
+   "location": "San Diego, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$24.00\u2013$41.00/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "other",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/ata-engineering/cooperative-learning-student-co-op?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "ATA Engineering",
+   "title": "Engineering Intern",
+   "location": "San Diego, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$24.00\u2013$41.00/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [
+    "housing"
+   ],
+   "field": "other",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/ata-engineering/engineering-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Data Device Corporation",
+   "title": "Engineering Intern - Mechnical",
+   "location": "Bohemia, NY",
+   "in_us": true,
+   "states": [
+    "NY"
+   ],
+   "pay": "$20\u2013$25/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "mechanical-structures",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/data-device-corporation/engineering-intern-mechnical?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Data Device Corporation",
+   "title": "Engineering Intern - Electrical",
+   "location": "Poway, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$20\u2013$25/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "avionics-electrical",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/data-device-corporation/engineering-intern-electrical?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Data Device Corporation",
+   "title": "Engineering Intern - Software",
+   "location": "Poway, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$20\u2013$25/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "gnc-flight-software",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/data-device-corporation/engineering-intern-software?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "METECS",
+   "title": "Summer Software Internship",
+   "location": "Houston, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-12-29",
+   "url": "https://spacejobs.now/jobs/metecs/summer-software-internship?utm_source=github&utm_medium=internship-list"
+  },
   {
    "company": "Redwire",
    "title": "Intern - Software Engineer - Summer 2027 - Centennial, CO",
@@ -1244,44 +1342,6 @@
   },
   {
    "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern 2027, CI Cybersecurity, Energy Systems (Group 47)",
-   "location": "Lexington, MA",
-   "in_us": true,
-   "states": [
-    "MA"
-   ],
-   "pay": "$25\u2013$39/hr",
-   "pay_typical": null,
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores",
-    "housing"
-   ],
-   "field": "ground-software",
-   "posted": "2026-12-26",
-   "url": "https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-ci-cybersecurity-energy-systems-group-47?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern 2027, Cyber Operations and Analysis Technology (Group 05-57)",
-   "location": "Lexington, MA",
-   "in_us": true,
-   "states": [
-    "MA"
-   ],
-   "pay": "$25\u2013$43.50/hr",
-   "pay_typical": null,
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores",
-    "housing"
-   ],
-   "field": "ground-software",
-   "posted": "2026-12-26",
-   "url": "https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-cyber-operations-and-analysis-technology-group-05-57?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "MIT Lincoln Laboratory",
    "title": "Contracting and Logistics Department Co-Op (Jan - June 2027) - Group 16-01",
    "location": "Lexington, MA",
    "in_us": true,
@@ -1993,6 +2053,44 @@
   },
   {
    "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern 2027, CI Cybersecurity, Energy Systems (Group 47)",
+   "location": "Lexington, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$25\u2013$39/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores",
+    "housing"
+   ],
+   "field": "ground-software",
+   "posted": "2026-12-26",
+   "url": "https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-ci-cybersecurity-energy-systems-group-47?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern 2027, Cyber Operations and Analysis Technology (Group 05-57)",
+   "location": "Lexington, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$25\u2013$43.50/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores",
+    "housing"
+   ],
+   "field": "ground-software",
+   "posted": "2026-12-26",
+   "url": "https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-cyber-operations-and-analysis-technology-group-05-57?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "MIT Lincoln Laboratory",
    "title": "Summer Research Program Intern 2027, Electric Grid Communications Security, Energy Systems (Gr 47)",
    "location": "Lexington, MA",
    "in_us": true,
@@ -2588,38 +2686,6 @@
   },
   {
    "company": "BAE Systems",
-   "title": "Contracts Intern III, Summer 2027 - Austin, TX",
-   "location": "Austin, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": "$44,724\u2013$60,326/yr",
-   "pay_typical": null,
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "business-programs",
-   "posted": "2026-12-26",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "BAE Systems",
-   "title": "Contracts Intern, Summer 2027 - New Hampshire",
-   "location": "Nashua, NH",
-   "in_us": true,
-   "states": [
-    "NH"
-   ],
-   "pay": "$44,724\u2013$60,326/yr",
-   "pay_typical": null,
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "business-programs",
-   "posted": "2026-12-26",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-new-hampshire?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "BAE Systems",
    "title": "Electrical Engineering Internship Summer 2027",
    "location": "Wayne Township, NJ",
    "in_us": true,
@@ -2729,6 +2795,38 @@
    "field": "quality-safety",
    "posted": "2026-12-26",
    "url": "https://spacejobs.now/jobs/bae-systems-space/quality-engineering-intern-iii-summer-2027-san-diego-ca?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Contracts Intern III, Summer 2027 - Austin, TX",
+   "location": "Austin, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": "$44,724\u2013$60,326/yr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-12-26",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Contracts Intern, Summer 2027 - New Hampshire",
+   "location": "Nashua, NH",
+   "in_us": true,
+   "states": [
+    "NH"
+   ],
+   "pay": "$44,724\u2013$60,326/yr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-12-26",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-new-hampshire?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "BAE Systems",
@@ -4853,24 +4951,6 @@
   },
   {
    "company": "Bastion Technologies",
-   "title": "Engineering Intern - Part Time (BT-26245)",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "pay_typical": null,
-   "term": null,
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "quality-safety",
-   "posted": "2026-12-21",
-   "url": "https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26245?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Bastion Technologies",
    "title": "Engineering Intern - Part Time (BT-26246)",
    "location": "FL",
    "in_us": true,
@@ -4994,6 +5074,24 @@
    "field": "avionics-electrical",
    "posted": "2026-12-18",
    "url": "https://spacejobs.now/jobs/apex/software-engineering-fpga-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Antares",
+   "title": "Communications Intern - Summer 2027",
+   "location": "DC",
+   "in_us": true,
+   "states": [
+    "DC"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [
+    "housing"
+   ],
+   "field": "business-programs",
+   "posted": "2026-12-18",
+   "url": "https://spacejobs.now/jobs/antares/communications-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Planet",
@@ -5161,24 +5259,6 @@
   },
   {
    "company": "NASA",
-   "title": "Visualization and Automation for EUN DB (Summer 2027 internship)",
-   "location": "Greenbelt, Maryland",
-   "in_us": true,
-   "states": [
-    "MD"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "ground-software",
-   "posted": "2026-12-18",
-   "url": "https://spacejobs.now/jobs/nasa/visualization-and-automation-for-eun-db-summer-2027-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
    "title": "Thermal Technology Development (Summer 2027 internship)",
    "location": "Houston, Texas",
    "in_us": true,
@@ -5244,6 +5324,24 @@
    "field": "gnc-flight-software",
    "posted": "2026-12-18",
    "url": "https://spacejobs.now/jobs/nasa/lunar-landing-manual-control-and-pilot-modeling-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Visualization and Automation for EUN DB (Summer 2027 internship)",
+   "location": "Greenbelt, Maryland",
+   "in_us": true,
+   "states": [
+    "MD"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "ground-software",
+   "posted": "2026-12-18",
+   "url": "https://spacejobs.now/jobs/nasa/visualization-and-automation-for-eun-db-summer-2027-internship?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "GE Aerospace",
@@ -5560,6 +5658,24 @@
    "field": "other",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/lockheed-martin/college-student-technical-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Antares",
+   "title": "Systems Engineering Intern - Summer 2027",
+   "location": "Los Angeles, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$34/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [
+    "housing"
+   ],
+   "field": "systems-test",
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/antares/systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -5954,24 +6070,6 @@
   },
   {
    "company": "NASA",
-   "title": "Super Intelligence and Data Lakehouse Engineer (Summer 2027 internship)",
-   "location": "Washington, DC",
-   "in_us": true,
-   "states": [
-    "DC"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "ground-software",
-   "posted": "2026-12-16",
-   "url": "https://spacejobs.now/jobs/nasa/super-intelligence-and-data-lakehouse-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
    "title": "Rocket Propulsion Test Project (Summer 2027 internship)",
    "location": "Mississippi",
    "in_us": true,
@@ -5987,6 +6085,24 @@
    "field": "systems-test",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/nasa/rocket-propulsion-test-project-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Super Intelligence and Data Lakehouse Engineer (Summer 2027 internship)",
+   "location": "Washington, DC",
+   "in_us": true,
+   "states": [
+    "DC"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "ground-software",
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/nasa/super-intelligence-and-data-lakehouse-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "GE Aerospace",
@@ -6321,6 +6437,24 @@
    "field": "business-programs",
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/iridium/demand-and-digital-marketing-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Mechanical Engineer Summer Intern",
+   "location": "Greenbelt, MD",
+   "in_us": true,
+   "states": [
+    "MD"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [
+    "housing"
+   ],
+   "field": "mechanical-structures",
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/trinzic/mechanical-engineer-summer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -9689,24 +9823,6 @@
   },
   {
    "company": "BAE Systems",
-   "title": "Programmer Analyst Intern - Summer 2027",
-   "location": "Fort Wayne, IN",
-   "in_us": true,
-   "states": [
-    "IN"
-   ],
-   "pay": "$41,792\u2013$56,449/yr",
-   "pay_typical": null,
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "ground-software",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/programmer-analyst-intern-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "BAE Systems",
    "title": "Electrical Engineering/Electronics Technology Test Intern/Co-op (2027) Part-Time",
    "location": "Greenlawn, NY",
    "in_us": true,
@@ -9773,19 +9889,21 @@
   },
   {
    "company": "BAE Systems",
-   "title": "Software Developer Intern III, Summer 2027",
-   "location": "Durham, NC",
+   "title": "Programmer Analyst Intern - Summer 2027",
+   "location": "Fort Wayne, IN",
    "in_us": true,
    "states": [
-    "NC"
+    "IN"
    ],
-   "pay": "$47,800\u2013$64,500/yr",
+   "pay": "$41,792\u2013$56,449/yr",
    "pay_typical": null,
    "term": "Summer 2027",
-   "notes": [],
+   "notes": [
+    "freshmen and sophomores"
+   ],
    "field": "ground-software",
    "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/software-developer-intern-iii-summer-2027?utm_source=github&utm_medium=internship-list"
+   "url": "https://spacejobs.now/jobs/bae-systems-space/programmer-analyst-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "BAE Systems",
@@ -9916,22 +10034,6 @@
    "field": "business-programs",
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/nasa/archives-metadata-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
-   "title": "Archives Processing Intern - NASA Johnson Space Center (Summer 2027)",
-   "location": "Houston, Texas",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "business-programs",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/nasa/archives-processing-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -10238,6 +10340,22 @@
    "field": "business-programs",
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/nasa/disaster-response-geospatial-knowledge-management-research-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Archives Processing Intern - NASA Johnson Space Center (Summer 2027)",
+   "location": "Houston, Texas",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/nasa/archives-processing-intern-nasa-johnson-space-center-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -11571,6 +11689,22 @@
   },
   {
    "company": "NASA",
+   "title": "Onsite - RABIT Development (Summer 2027 internship)",
+   "location": "Hampton, Virginia",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "other",
+   "posted": "2026-11-24",
+   "url": "https://spacejobs.now/jobs/nasa/onsite-rabit-development-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
    "title": "Shuttle TPS Knowledge & SI Archive Intern (Summer 2027)",
    "location": "Houston, Texas",
    "in_us": true,
@@ -11588,22 +11722,6 @@
    "url": "https://spacejobs.now/jobs/nasa/shuttle-tps-knowledge-si-archive-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
-   "company": "NASA",
-   "title": "Onsite - RABIT Development (Summer 2027 internship)",
-   "location": "Hampton, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "other",
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/nasa/onsite-rabit-development-summer-2027-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
    "company": "Planet",
    "title": "Working Student, Export Control/ International Trade Compliance (m/f/d)",
    "location": "Berlin, Germany",
@@ -11616,6 +11734,54 @@
    "field": "business-programs",
    "posted": "2026-11-23",
    "url": "https://spacejobs.now/jobs/planet/working-student-export-control-international-trade-compliance-m-f-d?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "First Resonance",
+   "title": "Forward Deployed Engineering Intern (Summer 2027)",
+   "location": "Los Angeles, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$30\u2013$35/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/first-resonance/forward-deployed-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "First Resonance",
+   "title": "Software Engineering Intern, Platform (Summer 2027)",
+   "location": "Los Angeles, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$30\u2013$35/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/first-resonance/software-engineering-intern-platform-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "First Resonance",
+   "title": "Product Management Intern (Summer 2027)",
+   "location": "Los Angeles, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$30\u2013$35/hr",
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/first-resonance/product-management-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Thales Alenia Space",
@@ -12525,6 +12691,22 @@
    "url": "https://spacejobs.now/jobs/constellr/working-student-manufacturing-support?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Radar Research Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "rf-communications",
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-radar-research-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "RTX",
    "title": "Systems Engineering Intern (Summer 2027) - Onsite",
    "location": "Cedar Rapids, IA",
@@ -12891,6 +13073,40 @@
    "field": "gnc-flight-software",
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-controls-optimization-internship-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Falcomm",
+   "title": "AI/ML Software Engineer Graduate Intern - AI/CAD Integration",
+   "location": "Atlanta, Georgia",
+   "in_us": true,
+   "states": [
+    "GA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [
+    "graduate students"
+   ],
+   "field": "ground-software",
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/falcomm/ai-ml-software-engineer-graduate-intern-ai-cad-integration?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Falcomm",
+   "title": "AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration",
+   "location": "Atlanta, Georgia",
+   "in_us": true,
+   "states": [
+    "GA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/falcomm/ai-ml-software-engineer-undergraduate-intern-ai-cad-integration?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "CNES (French space agency)",
@@ -14713,6 +14929,86 @@
    "url": "https://spacejobs.now/jobs/shield-ai/june-2027-co-op-software-engineer-intern?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Computer Science Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-computer-science-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Software Engineering Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-software-engineering-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Mechanical Engineering Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "mechanical-structures",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-mechanical-engineering-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Systems Engineering Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "systems-test",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-systems-engineering-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Electrical or Computer Engineering Internship",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "avionics-electrical",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-electrical-or-computer-engineering-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Thales Alenia Space",
    "title": "Stage \u2013 Ing\u00e9nieur M\u00e9canique \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
@@ -14922,22 +15218,6 @@
   },
   {
    "company": "NASA",
-   "title": "NASA Ames STEM Engagement & Mission Experience Intern (Summer 2027)",
-   "location": "Moffett Field, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "business-programs",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/nasa/nasa-ames-stem-engagement-mission-experience-intern-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
    "title": "Turbulence and Gust (Summer 2027 internship)",
    "location": "Moffett Field, California",
    "in_us": true,
@@ -14951,6 +15231,22 @@
    "field": "other",
    "posted": "2026-11-04",
    "url": "https://spacejobs.now/jobs/nasa/turbulence-and-gust-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "NASA Ames STEM Engagement & Mission Experience Intern (Summer 2027)",
+   "location": "Moffett Field, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-11-04",
+   "url": "https://spacejobs.now/jobs/nasa/nasa-ames-stem-engagement-mission-experience-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -15763,6 +16059,24 @@
    "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-industrie-f-h?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Antares",
+   "title": "Government Affairs Intern",
+   "location": "DC",
+   "in_us": true,
+   "states": [
+    "DC"
+   ],
+   "pay": "$34/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [
+    "housing"
+   ],
+   "field": "business-programs",
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/antares/government-affairs-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Thales Alenia Space",
    "title": "Stage \u2013 Ing\u00e9nieur Intelligence Artificielle System \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
@@ -15806,20 +16120,6 @@
   },
   {
    "company": "Thales Alenia Space",
-   "title": "STAGE \u2013 Ing\u00e9nieur IA appliqu\u00e9e \u00e0 l'exploitation Cloud \u2013 F / H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "pay_typical": null,
-   "term": null,
-   "notes": [],
-   "field": "ground-software",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-ia-appliquee-a-l-exploitation-cloud-f-h?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "Thales Alenia Space",
    "title": "Stage \u2013 Ing\u00e9nieur de recherche \u2013 Vers un mod\u00e8le de fondation multimodal optique / SAR / IR pour l'observation de la Terre \u2013 (H/F)",
    "location": "Cannes, Alpes-Maritimes, France",
    "in_us": false,
@@ -15859,6 +16159,20 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-technicien-developpement-de-supports-de-formation-d-outils-d-inspection-et-de?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Thales Alenia Space",
+   "title": "STAGE \u2013 Ing\u00e9nieur IA appliqu\u00e9e \u00e0 l'exploitation Cloud \u2013 F / H",
+   "location": "Toulouse, Haute-Garonne, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/stage-ingenieur-ia-appliquee-a-l-exploitation-cloud-f-h?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Anduril",
@@ -18259,6 +18573,24 @@
    "url": "https://spacejobs.now/jobs/ati/summer-2027-intern-supply-chain-procurement?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Nominal",
+   "title": "Product Designer - Internship (Summer 2027)",
+   "location": "New York and 2 more",
+   "in_us": true,
+   "states": [
+    "NY",
+    "CA",
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "mechanical-structures",
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/nominal/product-designer-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Inversion Space",
    "title": "Manufacturing Engineer - Summer Internship 2027",
    "location": "Los Angeles, California",
@@ -18352,42 +18684,6 @@
   },
   {
    "company": "NASA",
-   "title": "ES3 Summer Thermal Protection System Intern (Summer 2027)",
-   "location": "Houston, Texas",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "mechanical-structures",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/nasa/es3-summer-thermal-protection-system-intern-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
-   "title": "Fiber Optic Sensing System Intern - Summer 2027",
-   "location": "Edwards AFB, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "mechanical-structures",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/nasa/fiber-optic-sensing-system-intern-summer-2027?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
    "title": "Summer 2027 Operations Engineer (Internship)",
    "location": "Edwards AFB, California",
    "in_us": true,
@@ -18474,6 +18770,24 @@
   },
   {
    "company": "NASA",
+   "title": "Fiber Optic Sensing System Intern - Summer 2027",
+   "location": "Edwards AFB, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "mechanical-structures",
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/nasa/fiber-optic-sensing-system-intern-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
    "title": "3D Animation for the Mars Exploration (Undergraduate) (Summer 2027 internship)",
    "location": "Moffett Field, California",
    "in_us": true,
@@ -18507,6 +18821,24 @@
    "field": "ground-software",
    "posted": "2026-10-14",
    "url": "https://spacejobs.now/jobs/nasa/moon-base-3d-visual-design-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "ES3 Summer Thermal Protection System Intern (Summer 2027)",
+   "location": "Houston, Texas",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "mechanical-structures",
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/nasa/es3-summer-thermal-protection-system-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -18671,40 +19003,6 @@
    "field": "business-programs",
    "posted": "2026-10-13",
    "url": "https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
-   "title": "Aerospace Energy Storage Materials and Solutions (Summer 2027 internship)",
-   "location": "Hampton, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "mechanical-structures",
-   "posted": "2026-10-13",
-   "url": "https://spacejobs.now/jobs/nasa/aerospace-energy-storage-materials-and-solutions-summer-2027-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
-   "title": "CFD Modeling of Boundary Layer Transition (Summer 2027 internship)",
-   "location": "Hampton, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [],
-   "field": "mechanical-structures",
-   "posted": "2026-10-13",
-   "url": "https://spacejobs.now/jobs/nasa/cfd-modeling-of-boundary-layer-transition-summer-2027-internship?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -18894,6 +19192,24 @@
   },
   {
    "company": "NASA",
+   "title": "ONSITE - Quantum Sensing Technology (Summer 2027 internship)",
+   "location": "Edwards AFB, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "other",
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/nasa/onsite-quantum-sensing-technology-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
    "title": "Data Analytics SUMMER 2027 Intern",
    "location": "Edwards AFB, California",
    "in_us": true,
@@ -18948,24 +19264,6 @@
   },
   {
    "company": "NASA",
-   "title": "ONSITE - Quantum Sensing Technology (Summer 2027 internship)",
-   "location": "Edwards AFB, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
-   "term": "Summer 2027",
-   "notes": [
-    "freshmen and sophomores"
-   ],
-   "field": "other",
-   "posted": "2026-10-13",
-   "url": "https://spacejobs.now/jobs/nasa/onsite-quantum-sensing-technology-summer-2027-internship?utm_source=github&utm_medium=internship-list"
-  },
-  {
-   "company": "NASA",
    "title": "Onsite - Small Satellite Web Application (Summer 2027 internship)",
    "location": "Moffett Field, California",
    "in_us": true,
@@ -19002,11 +19300,11 @@
   },
   {
    "company": "NASA",
-   "title": "Digital Engineering Developer (Summer 2027 internship)",
-   "location": "Houston, Texas",
+   "title": "Aerospace Energy Storage Materials and Solutions (Summer 2027 internship)",
+   "location": "Hampton, Virginia",
    "in_us": true,
    "states": [
-    "TX"
+    "VA"
    ],
    "pay": null,
    "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
@@ -19014,9 +19312,25 @@
    "notes": [
     "freshmen and sophomores"
    ],
-   "field": "ground-software",
+   "field": "mechanical-structures",
    "posted": "2026-10-13",
-   "url": "https://spacejobs.now/jobs/nasa/digital-engineering-developer-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+   "url": "https://spacejobs.now/jobs/nasa/aerospace-energy-storage-materials-and-solutions-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "CFD Modeling of Boundary Layer Transition (Summer 2027 internship)",
+   "location": "Hampton, Virginia",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "mechanical-structures",
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/nasa/cfd-modeling-of-boundary-layer-transition-summer-2027-internship?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -19051,6 +19365,24 @@
    "field": "other",
    "posted": "2026-10-13",
    "url": "https://spacejobs.now/jobs/nasa/towards-epistemically-sound-assurance-summer-2027-internship?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Digital Engineering Developer (Summer 2027 internship)",
+   "location": "Houston, Texas",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": "$8,200\u2013$9,900 for 10 weeks",
+   "term": "Summer 2027",
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "ground-software",
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/nasa/digital-engineering-developer-summer-2027-internship?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "NASA",
@@ -19277,6 +19609,23 @@
    "url": "https://spacejobs.now/jobs/l3harris/intern-information-security-systems-engineer-salt-lake-city-ut?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Nominal",
+   "title": "Mission Operations Engineer - Internship (Summer 2027)",
+   "location": "New York and 1 more",
+   "in_us": true,
+   "states": [
+    "NY",
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "launch-mission-ops",
+   "posted": "2026-10-09",
+   "url": "https://spacejobs.now/jobs/nominal/mission-operations-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Omitron",
    "title": "Orbital Analyst Engineering Internship",
    "location": "Remote (United States)",
@@ -19333,6 +19682,56 @@
    "field": "propulsion",
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/isar-aerospace/12-months-internship-propulsion-test-engineer-m-f-d?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Data Processing Systems Engineer Intern",
+   "location": "Sioux Falls, SD",
+   "in_us": true,
+   "states": [
+    "SD"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/data-processing-systems-engineer-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Image Processing Software Engineer Intern",
+   "location": "Sioux Falls, SD",
+   "in_us": true,
+   "states": [
+    "SD"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/image-processing-software-engineer-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "KBR Mission Technology Solutions (MTS) - Defense & Intel Internship Program",
+   "location": "Chantilly, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$18\u2013$35/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [
+    "freshmen and sophomores"
+   ],
+   "field": "other",
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/kbr-mission-technology-solutions-mts-defense-intel-internship-program?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Oceaneering",
@@ -20103,6 +20502,23 @@
    "field": "business-programs",
    "posted": "2026-09-30",
    "url": "https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Nominal",
+   "title": "Instrumentation Engineer - Internship (Summer 2027)",
+   "location": "New York and 1 more",
+   "in_us": true,
+   "states": [
+    "NY",
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "systems-test",
+   "posted": "2026-09-30",
+   "url": "https://spacejobs.now/jobs/nominal/instrumentation-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "Muon Space",
@@ -20916,6 +21332,23 @@
    "url": "https://spacejobs.now/jobs/lunar-outpost/business-development-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Nominal",
+   "title": "Mission Dev Engineer - Internship (Summer 2027)",
+   "location": "New York and 1 more",
+   "in_us": true,
+   "states": [
+    "NY",
+    "CA"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-20",
+   "url": "https://spacejobs.now/jobs/nominal/mission-dev-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Astranis",
    "title": "Harness Manufacturing Intern (Summer 2027)",
    "location": "San Francisco, CA",
@@ -21635,6 +22068,24 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/people-culture-intern-summer-2027?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Nominal",
+   "title": "Software Engineer - Internship (Summer 2027)",
+   "location": "New York and 2 more",
+   "in_us": true,
+   "states": [
+    "NY",
+    "CA",
+    "TX"
+   ],
+   "pay": null,
+   "pay_typical": null,
+   "term": "Summer 2027",
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-10",
+   "url": "https://spacejobs.now/jobs/nominal/software-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "L3Harris",
    "title": "HR Business Partner Intern",
    "location": "Rochester, NY",
@@ -21917,6 +22368,22 @@
    "url": "https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Software Engineer Intern",
+   "location": "Arlington, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$35\u2013$50/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-03",
+   "url": "https://spacejobs.now/jobs/sedaro/software-engineer-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Reflect Orbital",
    "title": "Embedded Firmware Engineering Intern",
    "location": "Hawthorne, CA",
@@ -22033,6 +22500,54 @@
    "url": "https://spacejobs.now/jobs/york-space-systems/flight-software-engineering-intern?utm_source=github&utm_medium=internship-list"
   },
   {
+   "company": "Sedaro",
+   "title": "Compiler Intern, Simulator",
+   "location": "Arlington, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$35\u2013$50/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-02",
+   "url": "https://spacejobs.now/jobs/sedaro/compiler-intern-simulator?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Sedaro",
+   "title": "DevOps Intern",
+   "location": "Arlington, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$35\u2013$50/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-02",
+   "url": "https://spacejobs.now/jobs/sedaro/devops-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Sedaro",
+   "title": "Modeling & Simulation Intern",
+   "location": "Arlington, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$35\u2013$50/hr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "ground-software",
+   "posted": "2026-09-02",
+   "url": "https://spacejobs.now/jobs/sedaro/modeling-simulation-intern?utm_source=github&utm_medium=internship-list"
+  },
+  {
    "company": "Honeywell Aerospace",
    "title": "ISC URDP - Engineering - Summer 2027 Intern Phoenix AZ (U.S. Person Required)",
    "location": "Phoenix, AZ",
@@ -22136,6 +22651,22 @@
    "field": "gnc-flight-software",
    "posted": "2026-08-26",
    "url": "https://spacejobs.now/jobs/rocket-factory-augsburg/intern-m-f-d-redundant-flight-software-development?utm_source=github&utm_medium=internship-list"
+  },
+  {
+   "company": "Starpath",
+   "title": "Intern/Associate Engineer - All Roles",
+   "location": "Carson, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$70,000\u2013$90,000/yr",
+   "pay_typical": null,
+   "term": null,
+   "notes": [],
+   "field": "business-programs",
+   "posted": "2026-08-25",
+   "url": "https://spacejobs.now/jobs/starpath/intern-associate-engineer-all-roles?utm_source=github&utm_medium=internship-list"
   },
   {
    "company": "OHB",

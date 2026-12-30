@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "29 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, RTX, Southwest Research Institute, NASA and more), updated daily."
+description: "30 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, NASA, RTX, Southwest Research Institute and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**29 open in the United States at 13 companies, most at MIT Lincoln Laboratory, RTX, Southwest Research Institute, NASA, National Radio Astronomy Observatory. Updated 29 Dec 2026.**
+**30 open in the United States at 14 companies, most at MIT Lincoln Laboratory, NASA, RTX, Southwest Research Institute, Inversion Space. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -35,6 +35,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | housing | Dec 4 |
 | **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $42,000–$88,000/yr | Summer 2027 | Nov 30 |
 | **CACI** | [RF Systems Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/rf-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Sarasota, FL | $39,400–$75,900/yr | Summer 2027 | Nov 30 |
+| **Trinzic** | [Defense & Intel (D&I) - Radar Research Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-radar-research-internship?utm_source=github&utm_medium=internship-list) | Chantilly, VA |  |  | Nov 18 |
 | **Intuitive Machines** | [Communications Test and Analysis Intern](https://spacejobs.now/jobs/intuitive-machines/communications-test-and-analysis-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Impulse Space** | [RF Test Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/rf-test-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Nov 13 |
 | **Astranis** | [Embedded Software Developer, Network/Payload Intern (Winter 2027)](https://spacejobs.now/jobs/astranis/embedded-software-developer-network-payload-intern-winter-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Winter 2027 | Nov 6 |

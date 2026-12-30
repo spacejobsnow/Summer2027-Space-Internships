@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Texas (2027)"
-description: "119 open space internships and co-ops in Texas (Firefly Aerospace, NASA, Intuitive Machines, Oceaneering and more), updated daily."
+description: "122 open space internships and co-ops in Texas (Firefly Aerospace, NASA, Intuitive Machines, Oceaneering and more), updated daily."
 ---
 
 # Space and aerospace internships in Texas (2027)
 
-**119 open at 17 companies, most at Firefly Aerospace, NASA, Intuitive Machines, Oceaneering, Southwest Research Institute. Updated 29 Dec 2026.**
+**122 open at 19 companies, most at Firefly Aerospace, NASA, Intuitive Machines, Oceaneering, Southwest Research Institute. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/texas?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **METECS** | [Summer Software Internship](https://spacejobs.now/jobs/metecs/summer-software-internship?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Dec 29 |
 | **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | freshmen and sophomores | Dec 28 |
 | **Southwest Research Institute** | [Student Analyst - Student Assistant-R&D - Student Engineer - Software Developer](https://spacejobs.now/jobs/southwest-research-institute/student-analyst-student-assistant-r-d-student-engineer-software-developer?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | freshmen and sophomores | Dec 27 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |
@@ -117,6 +118,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Vehicle Safety Engineering (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/vehicle-safety-engineering-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 15 |
 | **NASA** | [Knowledge Capture (KC) Assistant (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/knowledge-capture-kc-assistant-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 15 |
 | **NASA** | [Multimedia Production Assistant (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/multimedia-production-assistant-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 15 |
+| **Nominal** | [Product Designer - Internship (Summer 2027)](https://spacejobs.now/jobs/nominal/product-designer-internship-summer-2027?utm_source=github&utm_medium=internship-list) | New York and 2 more |  | Summer 2027 | Oct 14 |
 | **Oceaneering** | [C++ Robotics Algorithm Developer Intern](https://spacejobs.now/jobs/oceaneering/c-robotics-algorithm-developer-intern?utm_source=github&utm_medium=internship-list) | Austin, TX |  |  | Oct 14 |
 | **NASA** | [ES3 Summer Thermal Protection System Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/es3-summer-thermal-protection-system-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 14 |
 | **NASA** | [MBSE Modeler (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/mbse-modeler-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |
@@ -130,5 +132,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Oceaneering** | [C++ Software Intern](https://spacejobs.now/jobs/oceaneering/c-software-intern?utm_source=github&utm_medium=internship-list) | Austin, TX and 1 more |  |  | Sep 23 |
 | **CesiumAstro** | [Summer 2027 - Manufacturing Internship](https://spacejobs.now/jobs/cesiumastro/summer-2027-manufacturing-internship?utm_source=github&utm_medium=internship-list) | Austin, TX |  | Summer 2027 | Sep 16 |
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=internship-list) | Arlington, TX |  | Summer 2027 | Sep 11 |
+| **Nominal** | [Software Engineer - Internship (Summer 2027)](https://spacejobs.now/jobs/nominal/software-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list) | New York and 2 more |  | Summer 2027 | Sep 10 |
 | **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Summer 2027 | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  | Spring 2027 | Sep 3 |

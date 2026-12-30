@@ -1,6 +1,6 @@
 NASA	nasa	309
 MIT Lincoln Laboratory	mit-lincoln-laboratory	71
-BAE Systems	bae-systems-space	67
+BAE Systems	bae-systems-space	66
 Thales Alenia Space	thales-alenia-space	52
 Lockheed Martin	lockheed-martin	45
 General Atomics	general-atomics	38
@@ -24,6 +24,7 @@ GE Aerospace	ge-aerospace	16
 ATI	ati	15
 Mercury Systems	mercury-systems	14
 SpaceX	spacex	13
+Trinzic	trinzic	11
 CACI	caci	11
 Varda Space Industries	varda	11
 Leonardo DRS	leonardo-drs	10
@@ -53,3 +54,4 @@ York Space Systems	york-space-systems	5
 Ursa Major	ursa-major	5
 Spaceium	spaceium	5
 Reflect Orbital	reflect-orbital	5
+Nominal	nominal	5

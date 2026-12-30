@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations internships at space companies (2027)"
-description: "17 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Anduril and more), updated daily."
+description: "18 open launch and mission operations internships and co-ops at space companies in the US (NASA, Intuitive Machines, Firefly Aerospace, Anduril and more), updated daily."
 ---
 
 # Launch and mission operations internships at space companies (2027)
 
-**17 open in the United States at 9 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Anduril, Reflect Orbital. Updated 29 Dec 2026.**
+**18 open in the United States at 10 companies, most at NASA, Intuitive Machines, Firefly Aerospace, Anduril, Nominal. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/launch-mission-ops?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -27,6 +27,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 13 |
 | **NASA** | [System for Photogrammetric Imaging, Detection, and Ranging (SPIDR) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/system-for-photogrammetric-imaging-detection-and-ranging-spidr-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 26 |
 | **NASA** | [Launch Operations: Risk-Based Insight (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/launch-operations-risk-based-insight-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |
+| **Nominal** | [Mission Operations Engineer - Internship (Summer 2027)](https://spacejobs.now/jobs/nominal/mission-operations-engineer-internship-summer-2027?utm_source=github&utm_medium=internship-list) | New York and 1 more |  | Summer 2027 | Oct 9 |
 | **Omitron** | [Orbital Analyst Engineering Internship](https://spacejobs.now/jobs/omitron/orbital-analyst-engineering-internship?utm_source=github&utm_medium=internship-list) | Remote (United States) | $28/hr |  | Oct 9 |
 | **Virginia Space** | [Technical Operations Engineer Intern](https://spacejobs.now/jobs/virginia-space/technical-operations-engineer-intern?utm_source=github&utm_medium=internship-list) | Wallops Island, VA | $22/hr |  | Sep 30 |
 | **Reflect Orbital** | [Mission Operations Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/mission-operations-engineering-intern?utm_source=github&utm_medium=internship-list) | Hawthorne, CA | $27–$31/hr |  | Sep 24 |

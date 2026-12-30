@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical internships at space companies (2027)"
-description: "83 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, BAE Systems, Shield AI and more), updated daily."
+description: "85 open avionics and electrical internships and co-ops at space companies in the US (NASA, Astranis, BAE Systems, Shield AI and more), updated daily."
 ---
 
 # Avionics and electrical internships at space companies (2027)
 
-**83 open in the United States at 40 companies, most at NASA, Astranis, BAE Systems, Shield AI, Lockheed Martin. Updated 29 Dec 2026.**
+**85 open in the United States at 42 companies, most at NASA, Astranis, BAE Systems, Shield AI, Lockheed Martin. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/avionics-electrical?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Data Device Corporation** | [Engineering Intern - Electrical](https://spacejobs.now/jobs/data-device-corporation/engineering-intern-electrical?utm_source=github&utm_medium=internship-list) | Poway, CA | $20–$25/hr |  | Dec 29 |
 | **NASA** | [Gamma-ray detector signal processing for Habitable Worlds Observatory Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/gamma-ray-detector-signal-processing-for-habitable-worlds-observatory-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **Leonardo DRS** | [2027 Summer - Product Engineering Intern - Melbourne FL](https://spacejobs.now/jobs/leonardo-drs/2027-summer-product-engineering-intern-melbourne-fl?utm_source=github&utm_medium=internship-list) | Melbourne, FL |  | Summer 2027 | Dec 27 |
 | **General Atomics** | [Intern - Electrical Engineer](https://spacejobs.now/jobs/general-atomics/intern-electrical-engineer?utm_source=github&utm_medium=internship-list) | Herndon, VA | $30–$32/hr | housing | Dec 27 |
@@ -62,6 +63,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Sierra Lobo** | [Electrical Engineering Intern - Spring 2027](https://spacejobs.now/jobs/sierra-lobo/electrical-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Milan, OH |  | Spring 2027 | Nov 9 |
 | **NASA** | [Testing Division Electrical Engineering Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/testing-division-electrical-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 9 |
 | **York Space Systems** | [Space Vehicle Electrical Engineering Intern](https://spacejobs.now/jobs/york-space-systems/space-vehicle-electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Greenwood Village, CO | $31–$38/hr |  | Nov 6 |
+| **Trinzic** | [Defense & Intel (D&I) - Electrical or Computer Engineering Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-electrical-or-computer-engineering-internship?utm_source=github&utm_medium=internship-list) | Chantilly, VA | $18–$35/hr |  | Nov 5 |
 | **Impulse Space** | [Avionics Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/impulse-space/avionics-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redondo Beach, California | $32/hr | Summer 2027 | Oct 30 |
 | **NASA** | [Lunar Heat Pump: Industrial PLC & Hardware Integration (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/lunar-heat-pump-industrial-plc-hardware-integration-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 30 |
 | **NASA** | [Radiation-Tolerant Crew Laptop (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/radiation-tolerant-crew-laptop-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 22 |

@@ -5,7 +5,7 @@ description: "27 open Lawrence Livermore National Laboratory internships and co-
 
 # Lawrence Livermore National Laboratory internships (2027)
 
-**27 open in the United States. Updated 29 Dec 2026.**
+**27 open in the United States. Updated 30 Dec 2026.**
 
 How Lawrence Livermore National Laboratory's internship program works, who may apply and when: [Lawrence Livermore National Laboratory internships on SpaceJobs.Now](https://spacejobs.now/employers/lawrence-livermore/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

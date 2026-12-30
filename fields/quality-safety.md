@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance internships at space companies (2027)"
-description: "30 open quality and mission assurance internships and co-ops at space companies in the US (BAE Systems, GE Aerospace, Bastion Technologies, Anduril and more), updated daily."
+description: "29 open quality and mission assurance internships and co-ops at space companies in the US (BAE Systems, NASA, Anduril, GE Aerospace and more), updated daily."
 ---
 
 # Quality and mission assurance internships at space companies (2027)
 
-**30 open in the United States at 15 companies, most at BAE Systems, GE Aerospace, Bastion Technologies, Anduril, Lockheed Martin. Updated 29 Dec 2026.**
+**29 open in the United States at 15 companies, most at BAE Systems, NASA, Anduril, GE Aerospace, Lockheed Martin. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/quality-safety?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,7 +20,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **BAE Systems** | [Quality Engineering Intern III (Summer 2027) San Diego, CA](https://spacejobs.now/jobs/bae-systems-space/quality-engineering-intern-iii-summer-2027-san-diego-ca?utm_source=github&utm_medium=internship-list) | San Diego, CA | $49,592–$68,993/yr | Summer 2027 | Dec 26 |
 | **Lockheed Martin** | [NDT Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/ndt-engineering-intern?utm_source=github&utm_medium=internship-list) | Stratford, CT | $22.66–$31.67/hr |  | Dec 22 |
 | **Bastion Technologies** | [Engineering Intern - Part Time (BT-26244)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26244?utm_source=github&utm_medium=internship-list) | New Orleans, LA |  | freshmen and sophomores | Dec 21 |
-| **Bastion Technologies** | [Engineering Intern - Part Time (BT-26245)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26245?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  | freshmen and sophomores | Dec 21 |
 | **Bastion Technologies** | [Engineering Intern - Part Time (BT-26246)](https://spacejobs.now/jobs/bastion-technologies/engineering-intern-part-time-bt-26246?utm_source=github&utm_medium=internship-list) | FL |  | freshmen and sophomores | Dec 21 |
 | **Lockheed Martin** | [Systems Safety Engineer Intern](https://spacejobs.now/jobs/lockheed-martin/systems-safety-engineer-intern?utm_source=github&utm_medium=internship-list) | Grand Prairie, TX | $20.14–$28.15/hr |  | Dec 17 |
 | **Lockheed Martin** | [Reliability Engineer Intern - N5](https://spacejobs.now/jobs/lockheed-martin/reliability-engineer-intern-n5?utm_source=github&utm_medium=internship-list) | Orlando, FL | $23.19–$39.20/hr |  | Dec 16 |
