@@ -1,11 +1,11 @@
 ---
 title: "Muon Space internships 2027: open roles, pay and how to apply"
-description: "7 open Muon Space internships and co-ops in the US (Mechanical, structures and thermal; Software and IT; Avionics and electrical), updated daily."
+description: "7 open Muon Space internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Business and programs), updated daily."
 ---
 
 # Muon Space internships (2027)
 
-**7 open in the United States. Updated 30 Dec 2026.**
+**7 open in the United States. Updated 31 Dec 2026.**
 
 How Muon Space's internship program works, who may apply and when: [Muon Space internships on SpaceJobs.Now](https://spacejobs.now/employers/muon-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

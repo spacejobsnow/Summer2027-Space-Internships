@@ -1,11 +1,11 @@
 ---
 title: "Rocketdyne internships 2027: open roles, pay and how to apply"
-description: "7 open Rocketdyne internships and co-ops in the US (Systems, integration and test; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "7 open Rocketdyne internships and co-ops in the US (Mechanical, structures and thermal; Manufacturing; Systems, integration and test), updated daily."
 ---
 
 # Rocketdyne internships (2027)
 
-**7 open in the United States. Updated 30 Dec 2026.**
+**7 open in the United States. Updated 31 Dec 2026.**
 
 How Rocketdyne's internship program works, who may apply and when: [Rocketdyne internships on SpaceJobs.Now](https://spacejobs.now/employers/rocketdyne/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "152 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, Anduril, Planet and more), updated daily."
+description: "152 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, General Atomics, Planet and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**152 open in the United States at 39 companies, most at NASA, BAE Systems, Anduril, Planet, General Atomics. Updated 30 Dec 2026.**
+**152 open in the United States at 39 companies, most at NASA, BAE Systems, General Atomics, Planet, Anduril. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

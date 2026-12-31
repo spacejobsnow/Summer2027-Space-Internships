@@ -2,7 +2,7 @@
 
 Every open internship and co-op at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list), a free job board for the space industry.
 
-**1212 open in the United States, 232 in Europe, Canada and Asia-Pacific, at 144 companies. 754 name Summer 2027 so far. Updated 30 Dec 2026.**
+**1212 open in the United States, 232 in Europe, Canada and Asia-Pacific, at 144 companies. 754 name Summer 2027 so far. Updated 31 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown where the posting states it; NASA's postings state none, so its rows show the stipend its Space Grant programs publish, marked typical. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
@@ -13,7 +13,7 @@ A role is added when the company posts it and taken off when the company takes i
 - Already have experience? [Aerospace and Defense Engineering Jobs, 2027](https://github.com/founden-bot/2027-Aerospace-Defense-Engineering-Jobs), by specialty, with pay and who may apply
 - Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
 - The same list as data: [data/internships.json](data/internships.json) (CC BY 4.0)
-- The next launch: Falcon 9 Block 5, USSF-494, 4 Jan 2027 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/falcon-9-ussf-494?utm_source=github&utm_medium=internship-list)
+- The next launch: Falcon 9 Block 5, Amazon Leo (LF-05), 7 Jan 2027 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/falcon-9-amazon-leo-lf-05?utm_source=github&utm_medium=internship-list)
 - Track your applications: [Space Internship Tracker 2027](https://west-jet-aee.notion.site/Space-Internship-Tracker-2027-41aa3227c17f80eea5b6e2c782d07180), a free Notion template with every company on this list and the deadlines
 - Run a space club, a rocketry team or a career center? Post the new internships in your Discord every day with the free [SpaceJobs.Now bot](https://discord.com/oauth2/authorize?client_id=1572871323687059558) (`/subscribe`, then internships), or put them in your newsletter or Slack from the [internships RSS feed](https://spacejobs.now/rss/jobs.xml?list=internships&source=github)
 

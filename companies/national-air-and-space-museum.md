@@ -5,7 +5,7 @@ description: "23 open Smithsonian National Air and Space Museum internships and 
 
 # Smithsonian National Air and Space Museum internships (2027)
 
-**23 open in the United States. Updated 30 Dec 2026.**
+**23 open in the United States. Updated 31 Dec 2026.**
 
 How Smithsonian National Air and Space Museum's internship program works, who may apply and when: [Smithsonian National Air and Space Museum internships on SpaceJobs.Now](https://spacejobs.now/employers/national-air-and-space-museum/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

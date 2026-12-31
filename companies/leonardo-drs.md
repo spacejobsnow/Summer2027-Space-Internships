@@ -1,11 +1,11 @@
 ---
 title: "Leonardo DRS internships 2027: open roles, pay and how to apply"
-description: "10 open Leonardo DRS internships and co-ops in the US (Mechanical, structures and thermal; Business and programs; Avionics and electrical), updated daily."
+description: "10 open Leonardo DRS internships and co-ops in the US (Mechanical, structures and thermal; Business and programs; Flight software and GNC), updated daily."
 ---
 
 # Leonardo DRS internships (2027)
 
-**10 open in the United States. Updated 30 Dec 2026.**
+**10 open in the United States. Updated 31 Dec 2026.**
 
 How Leonardo DRS's internship program works, who may apply and when: [Leonardo DRS internships on SpaceJobs.Now](https://spacejobs.now/employers/leonardo-drs/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

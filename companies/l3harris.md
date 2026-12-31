@@ -1,11 +1,11 @@
 ---
 title: "L3Harris internships 2027: open roles, pay and how to apply"
-description: "27 open L3Harris internships and co-ops in the US (Manufacturing; Flight software and GNC; Systems, integration and test), updated daily."
+description: "27 open L3Harris internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Manufacturing), updated daily."
 ---
 
 # L3Harris internships (2027)
 
-**27 open in the United States. Updated 30 Dec 2026.**
+**27 open in the United States. Updated 31 Dec 2026.**
 
 How L3Harris's internship program works, who may apply and when: [L3Harris internships on SpaceJobs.Now](https://spacejobs.now/employers/l3harris/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

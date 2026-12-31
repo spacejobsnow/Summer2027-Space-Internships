@@ -5,7 +5,7 @@ description: "59 open supply chain and facilities internships and co-ops at spac
 
 # Supply chain and facilities internships at space companies (2027)
 
-**59 open in the United States at 28 companies, most at BAE Systems, NASA, Lockheed Martin, General Atomics, Anduril. Updated 30 Dec 2026.**
+**59 open in the United States at 28 companies, most at BAE Systems, NASA, Lockheed Martin, General Atomics, L3Harris. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

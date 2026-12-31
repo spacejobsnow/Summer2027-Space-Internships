@@ -5,7 +5,7 @@ description: "5 open Hemeria internships and co-ops outside the US (Avionics and
 
 # Hemeria internships (2027)
 
-**5 open. Updated 30 Dec 2026.**
+**5 open. Updated 31 Dec 2026.**
 
 How Hemeria's internship program works, who may apply and when: [Hemeria internships on SpaceJobs.Now](https://spacejobs.now/employers/hemeria/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Each role's page says who may apply.
 

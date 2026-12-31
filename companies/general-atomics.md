@@ -5,7 +5,7 @@ description: "38 open General Atomics internships and co-ops in the US (Business
 
 # General Atomics internships (2027)
 
-**38 open in the United States. Updated 30 Dec 2026.**
+**38 open in the United States. Updated 31 Dec 2026.**
 
 How General Atomics's internship program works, who may apply and when: [General Atomics internships on SpaceJobs.Now](https://spacejobs.now/employers/general-atomics/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

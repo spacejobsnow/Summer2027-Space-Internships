@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in New Mexico (2027)"
-description: "5 open space internships and co-ops in New Mexico (U.S. Department of Energy Office of Science, Rocket Lab, Redwire, Los Alamos National Laboratory and more), updated daily."
+description: "5 open space internships and co-ops in New Mexico (U.S. Department of Energy Office of Science, Los Alamos National Laboratory, Rocket Lab, Redwire and more), updated daily."
 ---
 
 # Space and aerospace internships in New Mexico (2027)
 
-**5 open at 4 companies, most at U.S. Department of Energy Office of Science, Rocket Lab, Redwire, Los Alamos National Laboratory. Updated 30 Dec 2026.**
+**5 open at 4 companies, most at U.S. Department of Energy Office of Science, Los Alamos National Laboratory, Rocket Lab, Redwire. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/new-mexico?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

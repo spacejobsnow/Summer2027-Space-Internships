@@ -1,11 +1,11 @@
 ---
 title: "Nominal internships 2027: open roles, pay and how to apply"
-description: "5 open Nominal internships and co-ops in the US (Software and IT; Systems, integration and test; Launch and mission operations), updated daily."
+description: "5 open Nominal internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Launch and mission operations), updated daily."
 ---
 
 # Nominal internships (2027)
 
-**5 open in the United States. Updated 30 Dec 2026.**
+**5 open in the United States. Updated 31 Dec 2026.**
 
 How Nominal's internship program works, who may apply and when: [Nominal internships on SpaceJobs.Now](https://spacejobs.now/employers/nominal/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
