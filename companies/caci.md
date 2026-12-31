@@ -1,6 +1,6 @@
 ---
 title: "CACI internships 2027: open roles, pay and how to apply"
-description: "10 open CACI internships and co-ops in the US (Software and IT; RF, communications and payloads; Science, imaging and Earth data), updated daily."
+description: "10 open CACI internships and co-ops in the US (Software and IT; RF, communications and payloads; Supply chain and facilities), updated daily."
 ---
 
 # CACI internships (2027)

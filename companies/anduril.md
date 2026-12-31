@@ -1,6 +1,6 @@
 ---
 title: "Anduril internships 2027: open roles, pay and how to apply"
-description: "38 open Anduril internships and co-ops in the US (Business and programs; Software and IT; Systems, integration and test), updated daily."
+description: "38 open Anduril internships and co-ops in the US (Business and programs; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Anduril internships (2027)

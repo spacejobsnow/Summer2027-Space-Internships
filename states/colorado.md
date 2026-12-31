@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "69 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro and more), updated daily."
+description: "70 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, York Space Systems and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**69 open at 18 companies, most at Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro, Ursa Major. Updated 31 Dec 2026.**
+**70 open at 19 companies, most at Lockheed Martin, Lunar Outpost, Anduril, York Space Systems, CesiumAstro. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Spacecraft Operations Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA and 1 more | $27–$30/hr | Summer 2027; housing | Dec 31 |
 | **Redwire** | [Summer Simulation Software Engineering Intern - CO](https://spacejobs.now/jobs/redwire/summer-simulation-software-engineering-intern-co?utm_source=github&utm_medium=internship-list) | CO | $28.00–$36.00/hr |  | Dec 29 |
 | **BAE Systems** | [Space Vehicle Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-vehicle-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 29 |
 | **Redwire** | [Intern - Software Engineer - Summer 2027 - Centennial, CO](https://spacejobs.now/jobs/redwire/intern-software-engineer-summer-2027-centennial-co?utm_source=github&utm_medium=internship-list) | Centennial, CO | $28.00–$36.00/hr | Summer 2027 | Dec 28 |
@@ -32,7 +33,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Global Supply Chain - Intern](https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 1 more | $20.14–$28.15/hr |  | Dec 21 |
 | **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 17 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=internship-list) | Littleton, CO | $22.66–$31.67/hr |  | Dec 15 |
-| **Lockheed Martin** | [Data Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 2 more | $22.66–$31.67/hr |  | Dec 15 |
+| **Lockheed Martin** | [Data Engineer-Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado and 3 more | $22.66–$31.67/hr |  | Dec 15 |
 | **Infleqtion** | [Summer 2027 Software Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Boulder, Colorado | $25–$35/hr | Summer 2027 | Dec 15 |
 | **Infleqtion** | [Summer 2027 Test Automation Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-test-automation-engineering-intern?utm_source=github&utm_medium=internship-list) | Louisville, Colorado | $25–$35/hr | Summer 2027 | Dec 15 |
 | **Infleqtion** | [Summer 2027 Mechanical Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Louisville, Colorado | $25–$35/hr | Summer 2027 | Dec 15 |

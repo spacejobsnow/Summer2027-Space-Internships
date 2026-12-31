@@ -1,6 +1,6 @@
 ---
 title: "Shield AI internships 2027: open roles, pay and how to apply"
-description: "17 open Shield AI internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Software and IT), updated daily."
+description: "17 open Shield AI internships and co-ops in the US (Systems, integration and test; Avionics and electrical; Flight software and GNC), updated daily."
 ---
 
 # Shield AI internships (2027)

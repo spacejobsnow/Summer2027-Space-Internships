@@ -1,6 +1,6 @@
 ---
 title: "Infleqtion internships 2027: open roles, pay and how to apply"
-description: "10 open Infleqtion internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Systems, integration and test), updated daily."
+description: "10 open Infleqtion internships and co-ops in the US (Software and IT; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # Infleqtion internships (2027)

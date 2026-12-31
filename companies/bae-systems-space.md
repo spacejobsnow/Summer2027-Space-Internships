@@ -1,11 +1,11 @@
 ---
 title: "BAE Systems internships 2027: open roles, pay and how to apply"
-description: "66 open BAE Systems internships and co-ops in the US (Business and programs; Software and IT; Manufacturing), updated daily."
+description: "64 open BAE Systems internships and co-ops in the US (Business and programs; Software and IT; Manufacturing), updated daily."
 ---
 
 # BAE Systems internships (2027)
 
-**66 open in the United States. Updated 31 Dec 2026.**
+**64 open in the United States. Updated 31 Dec 2026.**
 
 How BAE Systems's internship program works, who may apply and when: [BAE Systems internships on SpaceJobs.Now](https://spacejobs.now/employers/bae-systems-space/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ How BAE Systems's internship program works, who may apply and when: [BAE Systems
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
 | **BAE Systems** | [Space Vehicle Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/space-vehicle-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Boulder, CO | $26.50–$35.75/hr | Summer 2027; freshmen and sophomores | Dec 29 |
-| **BAE Systems** | [Accounting Internship Winter 2027](https://spacejobs.now/jobs/bae-systems-space/accounting-internship-winter-2027?utm_source=github&utm_medium=internship-list) | Kingsport, TN | $37,710–$50,940/yr | Winter 2027 | Dec 29 |
 | **BAE Systems** | [Future Capabilities & Strategy Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/future-capabilities-strategy-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Broomfield, CO | $26.50–$37.75/hr | Summer 2027; freshmen and sophomores | Dec 28 |
 | **BAE Systems** | [Software Engineering Intern III, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-iii-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | San Diego, CA and 1 more | $40,973–$67,640/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Electronic Systems Finance Intern III, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electronic-systems-finance-intern-iii-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $44,724–$60,326/yr | Summer 2027 | Dec 26 |
@@ -23,7 +22,6 @@ How BAE Systems's internship program works, who may apply and when: [BAE Systems
 | **BAE Systems** | [Software Developer Intern III, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/software-developer-intern-iii-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Rome, NY | $46,437–$62,721/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Engineering Intern III, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/engineering-intern-iii-summer-2027?utm_source=github&utm_medium=internship-list) | Endicott, NY | $44,200–$59,700/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Hardware Engineering Intern III, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/hardware-engineering-intern-iii-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | San Diego, CA | $49,592–$68,993/yr | Summer 2027 | Dec 26 |
-| **BAE Systems** | [Logistics Intern III, (Onsite)](https://spacejobs.now/jobs/bae-systems-space/logistics-intern-iii-onsite?utm_source=github&utm_medium=internship-list) | Austin, TX | $49,592–$68,993/yr |  | Dec 26 |
 | **BAE Systems** | [Intellectual Property Legal Intern IV, Spring 2027 (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/intellectual-property-legal-intern-iv-spring-2027-hybrid?utm_source=github&utm_medium=internship-list) | Nashua, NH | $51,889–$70,033/yr | Spring 2027 | Dec 26 |
 | **BAE Systems** | [Facilities Project Management Intern III, (Onsite) Summer 2027](https://spacejobs.now/jobs/bae-systems-space/facilities-project-management-intern-iii-onsite-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $49,592–$68,993/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Facilities Project Management Intern (Onsite) Summer 2027](https://spacejobs.now/jobs/bae-systems-space/facilities-project-management-intern-onsite-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $45,553–$63,330/yr | Summer 2027 | Dec 26 |

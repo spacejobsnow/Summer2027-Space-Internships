@@ -1,11 +1,11 @@
 ---
 title: "Software and IT internships at space companies (2027)"
-description: "187 open software and it internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Lockheed Martin and more), updated daily."
+description: "192 open software and it internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lockheed Martin, Lawrence Livermore National Laboratory and more), updated daily."
 ---
 
 # Software and IT internships at space companies (2027)
 
-**187 open in the United States at 50 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Lockheed Martin, BAE Systems. Updated 31 Dec 2026.**
+**192 open in the United States at 51 companies, most at NASA, MIT Lincoln Laboratory, Lockheed Martin, Lawrence Livermore National Laboratory, BAE Systems. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/ground-software?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Spacecraft Operations Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA and 1 more | $27–$30/hr | Summer 2027; housing | Dec 31 |
+| **Rocket Lab** | [Information Systems Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/information-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Albuquerque, NM |  | Summer 2027; housing | Dec 30 |
 | **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Lynchburg, VA and 6 more |  |  | Dec 30 |
 | **METECS** | [Summer Software Internship](https://spacejobs.now/jobs/metecs/summer-software-internship?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Dec 29 |
 | **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=internship-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | freshmen and sophomores | Dec 28 |
@@ -46,6 +48,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Expanding Earthdata Resources (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/expanding-earthdata-resources-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 23 |
 | **NASA** | [LEIA Data Analysis and Test Support (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/leia-data-analysis-and-test-support-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 23 |
 | **Infleqtion** | [Summer 2027 Internship - Quantum Software (QSW)](https://spacejobs.now/jobs/infleqtion/summer-2027-internship-quantum-software-qsw?utm_source=github&utm_medium=internship-list) | Chicago, Illinois |  | Summer 2027 | Dec 22 |
+| **Lockheed Martin** | [AI Factory Apps team-Intern](https://spacejobs.now/jobs/lockheed-martin/ai-factory-apps-team-intern?utm_source=github&utm_medium=internship-list) | GA and 4 more | $20.14–$28.15/hr |  | Dec 21 |
 | **BAE Systems** | [Software Engineering Intern I, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/software-engineering-intern-i-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Fort Wayne, IN | $36,360–$49,050/yr | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Chunks and Shards and Zarrs, oh my! (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/chunks-and-shards-and-zarrs-oh-my-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
 | **NASA** | [Cloud Security Telemetry & Dashboards (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/cloud-security-telemetry-dashboards-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 21 |
@@ -59,7 +62,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Anduril** | [2027 Software Engineer Intern - Connected Warfare](https://spacejobs.now/jobs/anduril/2027-software-engineer-intern-connected-warfare?utm_source=github&utm_medium=internship-list) | Washington, District of Columbia |  |  | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $20.14–$28.15/hr | Summer 2027 | Dec 16 |
 | **NASA** | [Super Intelligence and Data Lakehouse Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/super-intelligence-and-data-lakehouse-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 16 |
-| **Lockheed Martin** | [Data Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado Springs, CO and 2 more | $22.66–$31.67/hr |  | Dec 15 |
+| **Lockheed Martin** | [Data Engineer-Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=internship-list) | Colorado and 3 more | $22.66–$31.67/hr |  | Dec 15 |
 | **Infleqtion** | [Summer 2027 Embedded Systems Intern - Distributed Online Decoders](https://spacejobs.now/jobs/infleqtion/summer-2027-embedded-systems-intern-distributed-online-decoders?utm_source=github&utm_medium=internship-list) | Louisville, Illinois | $35/hr | Summer 2027 | Dec 15 |
 | **Infleqtion** | [Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC](https://spacejobs.now/jobs/infleqtion/summer-2027-embedded-systems-intern-hardware-acceleration-for-qec?utm_source=github&utm_medium=internship-list) | Louisville, Illinois | $35/hr | Summer 2027 | Dec 15 |
 | **Infleqtion** | [Summer 2027 Software Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-software-engineering-intern?utm_source=github&utm_medium=internship-list) | Boulder, Colorado | $25–$35/hr | Summer 2027 | Dec 15 |
@@ -77,10 +80,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Iridium** | [Data Engineering Internship - Summer 2027](https://spacejobs.now/jobs/iridium/data-engineering-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027 | Dec 10 |
 | **NASA** | [Mission Operations Platform Engineering / IT Systems Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/mission-operations-platform-engineering-it-systems-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 10 |
 | **NASA** | [OpenMDAO and Aviary Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/openmdao-and-aviary-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 10 |
+| **Lockheed Martin** | [IT Health Digital Solutions / AI Intern](https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=internship-list) | Fort Worth, TX and 6 more | $20.14–$28.15/hr |  | Dec 9 |
 | **Lockheed Martin** | [Cyber Security Intern](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern?utm_source=github&utm_medium=internship-list) | Cherry Hill Township, NJ | $22.66–$31.67/hr |  | Dec 9 |
 | **NASA** | [Graphical User Interface Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/graphical-user-interface-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |
 | **NASA** | [Physics-based surrogate model generation for modeling composites (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/physics-based-surrogate-model-generation-for-modeling-composites-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |
 | **CACI** | [Oracle Fusion Supply Chain Management Intern - Summer 2027](https://spacejobs.now/jobs/caci/oracle-fusion-supply-chain-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Stafford, VA and 1 more | $39,900–$79,900/yr | Summer 2027 | Dec 9 |
+| **Lockheed Martin** | [IT Intern](https://spacejobs.now/jobs/lockheed-martin/it-intern?utm_source=github&utm_medium=internship-list) | Virginia and 1 more | $22.66–$31.67/hr |  | Dec 7 |
 | **NASA** | [Database Management and Deployment (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/database-management-and-deployment-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 7 |
 | **NASA** | [IT Modernization Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/it-modernization-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 7 |
 | **Firefly Aerospace** | [Internship - Software Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-software-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |

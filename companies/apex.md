@@ -1,6 +1,6 @@
 ---
 title: "Apex internships 2027: open roles, pay and how to apply"
-description: "7 open Apex internships and co-ops in the US (Software and IT; Flight software and GNC; Mechanical, structures and thermal), updated daily."
+description: "7 open Apex internships and co-ops in the US (Flight software and GNC; Software and IT; Systems, integration and test), updated daily."
 ---
 
 # Apex internships (2027)

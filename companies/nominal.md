@@ -1,6 +1,6 @@
 ---
 title: "Nominal internships 2027: open roles, pay and how to apply"
-description: "5 open Nominal internships and co-ops in the US (Software and IT; Mechanical, structures and thermal; Launch and mission operations), updated daily."
+description: "5 open Nominal internships and co-ops in the US (Software and IT; Launch and mission operations; Systems, integration and test), updated daily."
 ---
 
 # Nominal internships (2027)

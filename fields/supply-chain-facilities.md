@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities internships at space companies (2027)"
-description: "59 open supply chain and facilities internships and co-ops at space companies in the US (BAE Systems, NASA, Lockheed Martin, General Atomics and more), updated daily."
+description: "59 open supply chain and facilities internships and co-ops at space companies in the US (NASA, BAE Systems, Lockheed Martin, General Atomics and more), updated daily."
 ---
 
 # Supply chain and facilities internships at space companies (2027)
 
-**59 open in the United States at 28 companies, most at BAE Systems, NASA, Lockheed Martin, General Atomics, L3Harris. Updated 31 Dec 2026.**
+**59 open in the United States at 28 companies, most at NASA, BAE Systems, Lockheed Martin, General Atomics, Oceaneering. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/supply-chain-facilities?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -15,12 +15,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 |---|---|---|---|---|---|
 | **Cowboy Space** | [Supply Chain Intern](https://spacejobs.now/jobs/cowboy-space/supply-chain-intern?utm_source=github&utm_medium=internship-list) | Kent, Washington | $1,800/wk |  | Dec 29 |
 | **Vast** | [Construction and Facilities Intern](https://spacejobs.now/jobs/vast/construction-and-facilities-intern?utm_source=github&utm_medium=internship-list) | Long Beach, California | $30–$35/hr |  | Dec 29 |
+| **NASA** | [Center Operations Mission Specialist (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/center-operations-mission-specialist-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Mississippi | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 28 |
 | **General Atomics** | [Intern - Architectural Engineering / Landscaping](https://spacejobs.now/jobs/general-atomics/intern-architectural-engineering-landscaping?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Construction Management](https://spacejobs.now/jobs/general-atomics/intern-construction-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Energy Management](https://spacejobs.now/jobs/general-atomics/intern-energy-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Transportation](https://spacejobs.now/jobs/general-atomics/intern-transportation?utm_source=github&utm_medium=internship-list) | San Diego, CA | $22–$25/hr | housing | Dec 27 |
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Fabrication Engineering, Facilities and Logistics (Group 07-72)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-fabrication-engineering-facilities-and-logistics?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 26 |
-| **BAE Systems** | [Logistics Intern III, (Onsite)](https://spacejobs.now/jobs/bae-systems-space/logistics-intern-iii-onsite?utm_source=github&utm_medium=internship-list) | Austin, TX | $49,592–$68,993/yr |  | Dec 26 |
 | **BAE Systems** | [Facilities Project Management Intern III, (Onsite) Summer 2027](https://spacejobs.now/jobs/bae-systems-space/facilities-project-management-intern-iii-onsite-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $49,592–$68,993/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Facilities Project Management Intern (Onsite) Summer 2027](https://spacejobs.now/jobs/bae-systems-space/facilities-project-management-intern-onsite-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $45,553–$63,330/yr | Summer 2027 | Dec 26 |
 | **BAE Systems** | [Supply Chain Intern III, Summer 2027 (Onsite)](https://spacejobs.now/jobs/bae-systems-space/supply-chain-intern-iii-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Fort Wayne, IN | $36,593–$49,357/yr | Summer 2027; freshmen and sophomores | Dec 26 |

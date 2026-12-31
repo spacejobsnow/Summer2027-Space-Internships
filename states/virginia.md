@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Virginia (2027)"
-description: "124 open space internships and co-ops in Virginia (NASA, Virginia Space, Trinzic, General Atomics and more), updated daily."
+description: "125 open space internships and co-ops in Virginia (NASA, Virginia Space, Trinzic, General Atomics and more), updated daily."
 ---
 
 # Space and aerospace internships in Virginia (2027)
 
-**124 open at 21 companies, most at NASA, Virginia Space, Trinzic, General Atomics, Iridium. Updated 31 Dec 2026.**
+**125 open at 21 companies, most at NASA, Virginia Space, Trinzic, General Atomics, Iridium. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/virginia?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -40,6 +40,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Iridium** | [Product Management Internship - Summer 2027](https://spacejobs.now/jobs/iridium/product-management-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 8 |
 | **NASA** | [Computational FTSI for Hypersonic Flows (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/computational-ftsi-for-hypersonic-flows-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 8 |
 | **NASA** | [Hypersonic Wind Tunnel Testing Intern (JHTO) (Summer 2027)](https://spacejobs.now/jobs/nasa/hypersonic-wind-tunnel-testing-intern-jhto-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 8 |
+| **Lockheed Martin** | [IT Intern](https://spacejobs.now/jobs/lockheed-martin/it-intern?utm_source=github&utm_medium=internship-list) | Virginia and 1 more | $22.66–$31.67/hr |  | Dec 7 |
 | **NASA** | [Hypersonic Computational Fluid Dynamics Intern (JHTO) (Summer 2027)](https://spacejobs.now/jobs/nasa/hypersonic-computational-fluid-dynamics-intern-jhto-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 7 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | housing | Dec 4 |

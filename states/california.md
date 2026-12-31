@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in California (2027)"
-description: "333 open space internships and co-ops in California (NASA, Anduril, Astranis, General Atomics and more), updated daily."
+description: "336 open space internships and co-ops in California (NASA, Anduril, General Atomics, Astranis and more), updated daily."
 ---
 
 # Space and aerospace internships in California (2027)
 
-**333 open at 44 companies, most at NASA, Anduril, Astranis, General Atomics, Lawrence Livermore National Laboratory. Updated 31 Dec 2026.**
+**336 open at 45 companies, most at NASA, Anduril, General Atomics, Astranis, Lawrence Livermore National Laboratory. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/california?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **General Atomics** | [Legal Intern (Year-Round)](https://spacejobs.now/jobs/general-atomics/legal-intern-year-round?utm_source=github&utm_medium=internship-list) | San Diego, CA | $39,000–$58,125/yr | housing | Dec 31 |
+| **Rocket Lab** | [Spacecraft Operations Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA and 1 more | $27–$30/hr | Summer 2027; housing | Dec 31 |
+| **Redwire** | [Summer Engineering Cadet (Intern) - Goleta, CA](https://spacejobs.now/jobs/redwire/summer-engineering-cadet-intern-goleta-ca?utm_source=github&utm_medium=internship-list) | Goleta, CA | $28.00–$34.00/hr |  | Dec 30 |
+| **Muon Space** | [Product Management Intern-Information Systems (Summer 2027)](https://spacejobs.now/jobs/muon-space/product-management-intern-information-systems-summer-2027?utm_source=github&utm_medium=internship-list) | San Jose, CA | $40–$50/hr | Summer 2027 | Dec 30 |
 | **Cowboy Space** | [Legal Intern](https://spacejobs.now/jobs/cowboy-space/legal-intern?utm_source=github&utm_medium=internship-list) | San Carlos, California | $1,800/wk |  | Dec 30 |
 | **L3Harris** | [Software Engineering Intern](https://spacejobs.now/jobs/l3harris/software-engineering-intern?utm_source=github&utm_medium=internship-list) | Lynchburg, VA and 6 more |  |  | Dec 30 |
 | **Vast** | [Construction and Facilities Intern](https://spacejobs.now/jobs/vast/construction-and-facilities-intern?utm_source=github&utm_medium=internship-list) | Long Beach, California | $30–$35/hr |  | Dec 29 |
@@ -35,7 +39,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **General Atomics** | [Intern - Social Media](https://spacejobs.now/jobs/general-atomics/intern-social-media?utm_source=github&utm_medium=internship-list) | San Diego, CA | $22–$25/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Tax](https://spacejobs.now/jobs/general-atomics/intern-tax?utm_source=github&utm_medium=internship-list) | San Diego, CA | $22–$25/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Timekeeping & Labor Compliance](https://spacejobs.now/jobs/general-atomics/intern-timekeeping-labor-compliance?utm_source=github&utm_medium=internship-list) | San Diego, CA | $22–$25/hr | housing | Dec 27 |
-| **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Diego, CA | $39,000–$58,125/yr | Summer 2027; housing | Dec 27 |
 | **General Atomics** | [Intern - Aircraft Design Engineer](https://spacejobs.now/jobs/general-atomics/intern-aircraft-design-engineer?utm_source=github&utm_medium=internship-list) | Adelanto, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Electrical Engineer Materials Scientist](https://spacejobs.now/jobs/general-atomics/intern-electrical-engineer-materials-scientist?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Materials and Process Engineer](https://spacejobs.now/jobs/general-atomics/intern-materials-and-process-engineer?utm_source=github&utm_medium=internship-list) | Poway, CA | $30–$32/hr | housing | Dec 27 |
@@ -50,6 +53,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **General Atomics** | [Intern - Construction Management](https://spacejobs.now/jobs/general-atomics/intern-construction-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Energy Management](https://spacejobs.now/jobs/general-atomics/intern-energy-management?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$32/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Transportation](https://spacejobs.now/jobs/general-atomics/intern-transportation?utm_source=github&utm_medium=internship-list) | San Diego, CA | $22–$25/hr | housing | Dec 27 |
+| **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Diego, CA | $39,000–$58,125/yr | Summer 2027; housing | Dec 27 |
 | **General Atomics** | [Intern - Aerospace/ Aeronautical Engineering](https://spacejobs.now/jobs/general-atomics/intern-aerospace-aeronautical-engineering?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$38/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Chemical Engineering](https://spacejobs.now/jobs/general-atomics/intern-chemical-engineering?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$38/hr | housing | Dec 27 |
 | **General Atomics** | [Intern - Nuclear Engineering](https://spacejobs.now/jobs/general-atomics/intern-nuclear-engineering?utm_source=github&utm_medium=internship-list) | San Diego, CA | $30–$38/hr | housing | Dec 27 |
@@ -244,7 +248,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Inversion Space** | [RF Engineer - Summer Internship 2027](https://spacejobs.now/jobs/inversion-space/rf-engineer-summer-internship-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, California | $38–$41/hr | Summer 2027 | Oct 13 |
 | **Anduril** | [2027 Firmware Engineer Intern](https://spacejobs.now/jobs/anduril/2027-firmware-engineer-intern?utm_source=github&utm_medium=internship-list) | Costa Mesa, California | $42–$50/hr |  | Oct 13 |
 | **Anduril** | [2027 Product Designer Intern](https://spacejobs.now/jobs/anduril/2027-product-designer-intern?utm_source=github&utm_medium=internship-list) | Costa Mesa, California | $34–$42/hr |  | Oct 13 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=internship-list) | Pasadena, CA | $21–$26.50/hr | freshmen and sophomores | Oct 13 |
 | **NASA** | [ONSITE - EPIC Test Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/onsite-epic-test-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Edwards AFB, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |
 | **NASA** | [Onsite - Laser Spark Analysis (Undergraduate) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/onsite-laser-spark-analysis-undergraduate-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Moffett Field, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 13 |
 | **NASA** | [Fiber Optic Sensing System - EE/CS Intern Summer 2027](https://spacejobs.now/jobs/nasa/fiber-optic-sensing-system-ee-cs-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Edwards AFB, California | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Oct 13 |

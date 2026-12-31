@@ -1,9 +1,9 @@
-NASA	nasa	317
+NASA	nasa	318
 MIT Lincoln Laboratory	mit-lincoln-laboratory	71
-BAE Systems	bae-systems-space	66
+BAE Systems	bae-systems-space	64
 Thales Alenia Space	thales-alenia-space	52
-Lockheed Martin	lockheed-martin	45
-General Atomics	general-atomics	38
+Lockheed Martin	lockheed-martin	48
+General Atomics	general-atomics	39
 Anduril	anduril	38
 German Aerospace Center (DLR)	dlr	33
 RTX	rtx	33
@@ -14,8 +14,8 @@ L3Harris	l3harris	27
 Lawrence Livermore National Laboratory	lawrence-livermore	27
 Oceaneering	oceaneering	25
 Firefly Aerospace	firefly-aerospace	25
+Rocket Lab	rocket-lab	24
 Smithsonian National Air and Space Museum	national-air-and-space-museum	23
-Rocket Lab	rocket-lab	23
 Rocket Factory Augsburg	rocket-factory-augsburg	23
 Planet	planet	22
 Intuitive Machines	intuitive-machines	21
@@ -34,21 +34,21 @@ Virginia Space	virginia-space	10
 Isar Aerospace	isar-aerospace	9
 Iridium	iridium	9
 Lunar Outpost	lunar-outpost	9
+Muon Space	muon-space	8
 Constellr	constellr	8
 The Exploration Company	the-exploration-company	8
-Honeywell Aerospace	honeywell-aerospace	8
 Rocketdyne	rocketdyne	7
 Impulse Space	impulse-space	7
 Apex	apex	7
 Eutelsat	eutelsat	7
+Honeywell Aerospace	honeywell-aerospace	7
 Starfish Space	starfish-space	7
-Muon Space	muon-space	7
 Voyager Technologies	voyager	7
 Overview Energy	overview-energy	6
 Inversion Space	inversion-space	6
 CesiumAstro	cesiumastro	6
+Redwire	redwire	5
 Hemeria	hemeria	5
-NASA Jet Propulsion Laboratory (JPL)	jpl	5
 Viasat	viasat	5
 York Space Systems	york-space-systems	5
 Ursa Major	ursa-major	5
