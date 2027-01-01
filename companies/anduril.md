@@ -5,7 +5,7 @@ description: "38 open Anduril internships and co-ops in the US (Business and pro
 
 # Anduril internships (2027)
 
-**38 open in the United States. Updated 31 Dec 2026.**
+**38 open in the United States. Updated 1 Jan 2027.**
 
 How Anduril's internship program works, who may apply and when: [Anduril internships on SpaceJobs.Now](https://spacejobs.now/employers/anduril/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

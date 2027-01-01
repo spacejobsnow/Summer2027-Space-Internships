@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "132 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, MIT Lincoln Laboratory, Lockheed Martin and more), updated daily."
+description: "132 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, MIT Lincoln Laboratory, Astranis and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**132 open in the United States at 39 companies, most at NASA, RTX, MIT Lincoln Laboratory, Lockheed Martin, Astranis. Updated 31 Dec 2026.**
+**132 open in the United States at 39 companies, most at NASA, RTX, MIT Lincoln Laboratory, Astranis, Lockheed Martin. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

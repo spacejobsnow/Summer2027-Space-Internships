@@ -5,7 +5,7 @@ description: "133 open science, imaging and earth data internships and co-ops at
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**133 open in the United States at 40 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, Anduril. Updated 31 Dec 2026.**
+**133 open in the United States at 40 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, Anduril. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

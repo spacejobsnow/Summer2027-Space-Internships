@@ -5,7 +5,7 @@ description: "25 open Oceaneering internships and co-ops in the US (Software and
 
 # Oceaneering internships (2027)
 
-**25 open in the United States. Updated 31 Dec 2026.**
+**25 open in the United States. Updated 1 Jan 2027.**
 
 How Oceaneering's internship program works, who may apply and when: [Oceaneering internships on SpaceJobs.Now](https://spacejobs.now/employers/oceaneering/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

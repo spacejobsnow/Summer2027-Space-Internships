@@ -5,7 +5,7 @@ description: "38 open space internships and co-ops in Florida (NASA, Lockheed Ma
 
 # Space and aerospace internships in Florida (2027)
 
-**38 open at 13 companies, most at NASA, Lockheed Martin, Leonardo DRS, CACI, RTX. Updated 31 Dec 2026.**
+**38 open at 13 companies, most at NASA, Lockheed Martin, Leonardo DRS, CACI, L3Harris. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/florida?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

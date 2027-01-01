@@ -5,7 +5,7 @@ description: "10 open Leonardo DRS internships and co-ops in the US (Business an
 
 # Leonardo DRS internships (2027)
 
-**10 open in the United States. Updated 31 Dec 2026.**
+**10 open in the United States. Updated 1 Jan 2027.**
 
 How Leonardo DRS's internship program works, who may apply and when: [Leonardo DRS internships on SpaceJobs.Now](https://spacejobs.now/employers/leonardo-drs/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

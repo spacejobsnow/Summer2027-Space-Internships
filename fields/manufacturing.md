@@ -5,7 +5,7 @@ description: "61 open manufacturing internships and co-ops at space companies in
 
 # Manufacturing internships at space companies (2027)
 
-**61 open in the United States at 23 companies, most at NASA, BAE Systems, MIT Lincoln Laboratory, ATI, Firefly Aerospace. Updated 31 Dec 2026.**
+**61 open in the United States at 23 companies, most at NASA, BAE Systems, MIT Lincoln Laboratory, ATI, L3Harris. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

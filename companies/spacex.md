@@ -5,7 +5,7 @@ description: "13 open SpaceX internships and co-ops in the US (Business and prog
 
 # SpaceX internships (2027)
 
-**13 open in the United States. Updated 31 Dec 2026.**
+**13 open in the United States. Updated 1 Jan 2027.**
 
 How SpaceX's internship program works, who may apply and when: [SpaceX internships on SpaceJobs.Now](https://spacejobs.now/employers/spacex/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
