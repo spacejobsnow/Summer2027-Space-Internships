@@ -1,11 +1,11 @@
 ---
 title: "Propulsion internships at space companies (2027)"
-description: "24 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Firefly Aerospace, Quantum Space and more), updated daily."
+description: "22 open propulsion internships and co-ops at space companies in the US (NASA, Rocket Lab, Firefly Aerospace, Intuitive Machines and more), updated daily."
 ---
 
 # Propulsion internships at space companies (2027)
 
-**24 open in the United States at 8 companies, most at NASA, Rocket Lab, Firefly Aerospace, Quantum Space, Ursa Major. Updated 1 Jan 2027.**
+**22 open in the United States at 7 companies, most at NASA, Rocket Lab, Firefly Aerospace, Intuitive Machines, Ursa Major. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/propulsion?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -24,7 +24,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Propulsion Chilldown Spray Characterization Summer 2027 Intern](https://spacejobs.now/jobs/nasa/propulsion-chilldown-spray-characterization-summer-2027-intern?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 2 |
 | **NASA** | [Turbomachinery Internship (Summer 2027)](https://spacejobs.now/jobs/nasa/turbomachinery-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 17 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
-| **GE Aerospace** | [Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027](https://spacejobs.now/jobs/ge-aerospace/propulsion-performance-engineering-intern-bohemia-ny-summer-2027?utm_source=github&utm_medium=internship-list) | Bohemia, NY | $24/hr | Summer 2027; housing | Nov 5 |
 | **NASA** | [Investigation of Rotating Detonation Rocket Engine Injection and Thrust Dynamics (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/investigation-of-rotating-detonation-rocket-engine-injection-and-thrust-dynamics-summer?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 4 |
 | **NASA** | [High-speed Propulsion System Layout and Design (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/high-speed-propulsion-system-layout-and-design-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 30 |
 | **NASA** | [On-Orbit Satellite Servicing R&D (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/on-orbit-satellite-servicing-r-d-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 28 |
@@ -35,5 +34,4 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [SU27 In-Space Propellant Transfer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/su27-in-space-propellant-transfer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 16 |
 | **NASA** | [SU27 PMDs (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/su27-pmds-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Oct 15 |
 | **Rocket Lab** | [Propulsion Analyst Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/propulsion-analyst-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027; housing | Sep 16 |
-| **Rocket Lab** | [Turbomachinery Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/turbomachinery-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027; housing | Sep 9 |
 | **Rocket Lab** | [Fluid Component Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/fluid-component-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027; housing | Sep 9 |

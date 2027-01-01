@@ -1,11 +1,11 @@
 ---
 title: "Business and programs internships at space companies (2027)"
-description: "155 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, General Atomics, Planet and more), updated daily."
+description: "153 open business and programs internships and co-ops at space companies in the US (NASA, BAE Systems, General Atomics, Planet and more), updated daily."
 ---
 
 # Business and programs internships at space companies (2027)
 
-**155 open in the United States at 39 companies, most at NASA, BAE Systems, General Atomics, Planet, Anduril. Updated 1 Jan 2027.**
+**153 open in the United States at 38 companies, most at NASA, BAE Systems, General Atomics, Planet, Anduril. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/business-programs?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -88,7 +88,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Iridium** | [Procurement Contracts Internship - Summer 2027](https://spacejobs.now/jobs/iridium/procurement-contracts-internship-summer-2027?utm_source=github&utm_medium=internship-list) | Chandler, AZ | $26/hr | Summer 2027; freshmen and sophomores | Dec 5 |
 | **Starfish Space** | [Finance Intern](https://spacejobs.now/jobs/starfish-space/finance-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200–$1,400/wk • Multiple Ranges |  | Dec 5 |
 | **Iridium** | [Digital Media & Communications Internship - Summer 2027](https://spacejobs.now/jobs/iridium/digital-media-communications-internship-summer-2027?utm_source=github&utm_medium=internship-list) | McLean, VA | $26/hr | Summer 2027 | Dec 4 |
-| **RTX** | [MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)](https://spacejobs.now/jobs/rtx/mba-intern-collins-aerospace-strategy-business-development-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $95,500–$181,700/yr | Summer 2027 | Dec 4 |
 | **BAE Systems** | [Eclipse RF Business and Site Operations Intern/Co-op (Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/eclipse-rf-business-and-site-operations-intern-co-op-spring-2027?utm_source=github&utm_medium=internship-list) | Dallas, TX | $38,500–$52,000/yr | Spring 2027 | Dec 3 |
 | **BAE Systems** | [Business Development Operations Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/business-development-operations-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Nashua, NH | $42,350–$57,200/yr | Summer 2027 | Dec 3 |
 | **NASA** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/project-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 3 |
@@ -106,7 +105,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Earth Systems Science Training and Interpretation (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/earth-systems-science-training-and-interpretation-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Greenbelt, Maryland | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 1 |
 | **Anduril** | [2027 Division Operations Intern](https://spacejobs.now/jobs/anduril/2027-division-operations-intern?utm_source=github&utm_medium=internship-list) | Costa Mesa, California | $28–$40/hr |  | Nov 30 |
 | **Anduril** | [2027 Business Systems Engineer Intern - AES](https://spacejobs.now/jobs/anduril/2027-business-systems-engineer-intern-aes?utm_source=github&utm_medium=internship-list) | Costa Mesa, California |  |  | Nov 30 |
-| **GE Aerospace** | [US Communications Intern - Summer 2027](https://spacejobs.now/jobs/ge-aerospace/us-communications-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Evendale, OH | $22/hr | Summer 2027; housing | Nov 30 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Golden, CO | $24.00/hr | Summer 2027 | Nov 25 |
 | **NASA** | [Center Data Analysis & SharePoint Integrator (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/center-data-analysis-sharepoint-integrator-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Huntsville, Alabama | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 25 |
 | **First Resonance** | [Product Management Intern (Summer 2027)](https://spacejobs.now/jobs/first-resonance/product-management-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Los Angeles, CA | $30–$35/hr | Summer 2027 | Nov 23 |

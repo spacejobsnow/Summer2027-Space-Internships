@@ -1,6 +1,6 @@
 ---
 title: "Redwire internships 2027: open roles, pay and how to apply"
-description: "5 open Redwire internships and co-ops in the US (Systems, integration and test; Flight software and GNC; Manufacturing), updated daily."
+description: "5 open Redwire internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Manufacturing), updated daily."
 ---
 
 # Redwire internships (2027)

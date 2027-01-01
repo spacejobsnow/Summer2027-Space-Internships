@@ -1,6 +1,6 @@
 ---
 title: "Muon Space internships 2027: open roles, pay and how to apply"
-description: "8 open Muon Space internships and co-ops in the US (Business and programs; Systems, integration and test; Flight software and GNC), updated daily."
+description: "8 open Muon Space internships and co-ops in the US (Business and programs; Flight software and GNC; Systems, integration and test), updated daily."
 ---
 
 # Muon Space internships (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Rocketdyne internships 2027: open roles, pay and how to apply"
-description: "7 open Rocketdyne internships and co-ops in the US (Systems, integration and test; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "7 open Rocketdyne internships and co-ops in the US (Mechanical, structures and thermal; Systems, integration and test; Manufacturing), updated daily."
 ---
 
 # Rocketdyne internships (2027)

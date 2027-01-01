@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "141 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, General Atomics, Intuitive Machines, MIT Lincoln Laboratory and more), updated daily."
+description: "141 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, General Atomics, Intuitive Machines, Southwest Research Institute and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**141 open in the United States at 42 companies, most at NASA, General Atomics, Intuitive Machines, MIT Lincoln Laboratory, ATI. Updated 1 Jan 2027.**
+**141 open in the United States at 42 companies, most at NASA, General Atomics, Intuitive Machines, Southwest Research Institute, Oceaneering. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -43,6 +43,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **L3Harris** | [Material Process Engineering Intern](https://spacejobs.now/jobs/l3harris/material-process-engineering-intern?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 19 |
 | **NASA** | [Thermal Technology Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/thermal-technology-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 18 |
 | **Viasat** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/viasat/mechanical-engineer-intern?utm_source=github&utm_medium=internship-list) | Duluth, GA | $20.91–$56.97/hr | housing | Dec 16 |
+| **NASA** | [DEPRD Thermal Analyst (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/deprd-thermal-analyst-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 16 |
 | **GE Aerospace** | [GE Aerospace Research - Mechanical Components and Systems Internship, 2027](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-mechanical-components-and-systems-internship-2027?utm_source=github&utm_medium=internship-list) | Niskayuna, NY | $1,000–$2,200/wk | housing | Dec 16 |
 | **Mercury Systems** | [Mechanical Engineering Co-Op](https://spacejobs.now/jobs/mercury-systems/mechanical-engineering-co-op?utm_source=github&utm_medium=internship-list) | Andover, MA |  |  | Dec 15 |
 | **Trinzic** | [Mechanical Engineer Summer Intern](https://spacejobs.now/jobs/trinzic/mechanical-engineer-summer-intern?utm_source=github&utm_medium=internship-list) | Greenbelt, MD |  | housing | Dec 15 |
@@ -54,6 +55,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **L3Harris** | [Structural Engineer Internship](https://spacejobs.now/jobs/l3harris/structural-engineer-internship?utm_source=github&utm_medium=internship-list) | Huntsville, AL |  |  | Dec 11 |
 | **Firefly Aerospace** | [Internship - Ground Support Equipment - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-ground-support-equipment-summer-2027?utm_source=github&utm_medium=internship-list) | TX · Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Firefly Aerospace** | [Internship - Materials & Processes - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-materials-processes-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 9 |
+| **Firefly Aerospace** | [Internship - Mechanical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mechanical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 9 |
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://spacejobs.now/jobs/varda/structures-engineering-internship-spring-2027?utm_source=github&utm_medium=internship-list) | El Segundo, California | $33.00/hr | Spring 2027; housing | Dec 9 |
 | **NASA** | [Advanced Thermoplastic Composites for Aircraft Manufacturing (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-thermoplastic-composites-for-aircraft-manufacturing-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |
 | **NASA** | [Material International Space Station Experiment (MISSE) (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/material-international-space-station-experiment-misse-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 9 |
@@ -65,7 +67,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Hypersonic Computational Fluid Dynamics Intern (JHTO) (Summer 2027)](https://spacejobs.now/jobs/nasa/hypersonic-computational-fluid-dynamics-intern-jhto-summer-2027?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 7 |
 | **NASA** | [Polymer Aerogels for Thermal Management in Extreme Environments (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/polymer-aerogels-for-thermal-management-in-extreme-environments-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 7 |
 | **Firefly Aerospace** | [Internship - Manufacturing (Tooling Design) - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-manufacturing-tooling-design-summer-2027?utm_source=github&utm_medium=internship-list) | Briggs, TX |  | Summer 2027 | Dec 7 |
-| **Firefly Aerospace** | [Internship - Mechanical Engineering - Summer 2027](https://spacejobs.now/jobs/firefly-aerospace/internship-mechanical-engineering-summer-2027?utm_source=github&utm_medium=internship-list) | Cedar Park, TX |  | Summer 2027 | Dec 7 |
 | **Redwire** | [Mechanical Engineering Intern - Summer 2027 - Albuquerque, NM](https://spacejobs.now/jobs/redwire/mechanical-engineering-intern-summer-2027-albuquerque-nm?utm_source=github&utm_medium=internship-list) | Albuquerque, NM |  | Summer 2027 | Dec 4 |
 | **NASA** | [Space Suit, Portable Life Support, and Crew Survival Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/space-suit-portable-life-support-and-crew-survival-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Houston, Texas | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Dec 4 |
 | **Starfish Space** | [Mechanical Engineering Intern](https://spacejobs.now/jobs/starfish-space/mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Tukwila, Washington | $1,200–$1,400/wk • Multiple Ranges | freshmen and sophomores | Dec 3 |
@@ -98,7 +99,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **GE Aerospace** | [GE Aerospace Research - Composites Internship, 2027](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-composites-internship-2027?utm_source=github&utm_medium=internship-list) | Niskayuna, NY | $1,000–$2,200/wk | housing | Nov 17 |
 | **Intuitive Machines** | [Logistics and Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/logistics-and-mechanisms-engineering-intern?utm_source=github&utm_medium=internship-list) | Glen Burnie, MD |  |  | Nov 13 |
 | **NASA** | [Polymer Composites Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/polymer-composites-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 10 |
-| **GE Aerospace** | [Design Engineering Intern - Bohemia, NY - Summer 2027](https://spacejobs.now/jobs/ge-aerospace/design-engineering-intern-bohemia-ny-summer-2027?utm_source=github&utm_medium=internship-list) | Bohemia, NY | $24/hr | Summer 2027; housing | Nov 10 |
 | **ATI** | [R&D Intern - Summer 2027](https://spacejobs.now/jobs/ati/r-d-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cudahy, WI |  | Summer 2027; freshmen and sophomores; housing | Nov 10 |
 | **Venus Aerospace** | [Summer 2027 Internship](https://spacejobs.now/jobs/venus-aerospace/summer-2027-internship?utm_source=github&utm_medium=internship-list) | Houston, TX | $26/hr to $30/hr | Summer 2027 | Nov 9 |
 | **Shield AI** | [Summer 2027 - Mechanical Engineering Intern](https://spacejobs.now/jobs/shield-ai/summer-2027-mechanical-engineering-intern?utm_source=github&utm_medium=internship-list) | Seattle, WA | $35–$75/hr | Summer 2027; housing | Nov 9 |

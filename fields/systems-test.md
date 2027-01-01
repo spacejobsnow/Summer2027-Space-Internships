@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test internships at space companies (2027)"
-description: "132 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, MIT Lincoln Laboratory, Astranis and more), updated daily."
+description: "131 open systems, integration and test internships and co-ops at space companies in the US (NASA, RTX, MIT Lincoln Laboratory, Lockheed Martin and more), updated daily."
 ---
 
 # Systems, integration and test internships at space companies (2027)
 
-**132 open in the United States at 39 companies, most at NASA, RTX, MIT Lincoln Laboratory, Astranis, Lockheed Martin. Updated 1 Jan 2027.**
+**131 open in the United States at 38 companies, most at NASA, RTX, MIT Lincoln Laboratory, Lockheed Martin, Astranis. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/systems-test?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -79,7 +79,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Intuitive Machines** | [Avionics Engineer – Test Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-test-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Intuitive Machines** | [Integrated Testing Intern](https://spacejobs.now/jobs/intuitive-machines/integrated-testing-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  | freshmen and sophomores | Nov 16 |
 | **NASA** | [Landing and Impact Research (LandIR) Test Engineer (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/landing-and-impact-research-landir-test-engineer-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 13 |
-| **GE Aerospace** | [Digital Systems Engineering Intern - Bohemia, NY - Summer 2027](https://spacejobs.now/jobs/ge-aerospace/digital-systems-engineering-intern-bohemia-ny-summer-2027?utm_source=github&utm_medium=internship-list) | Bohemia, NY | $24/hr | Summer 2027; housing | Nov 13 |
 | **Shield AI** | [2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)](https://spacejobs.now/jobs/shield-ai/2027-summer-intern-solution-systems-engineer-6537-6540-6541?utm_source=github&utm_medium=internship-list) | San Diego, CA and 1 more |  | Summer 2027; housing | Nov 12 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 12 |
 | **Rocketdyne** | [Systems Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/systems-engineer-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Mason, OH |  | Summer 2027; housing | Nov 12 |

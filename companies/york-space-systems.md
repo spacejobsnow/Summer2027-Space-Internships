@@ -1,6 +1,6 @@
 ---
 title: "York Space Systems internships 2027: open roles, pay and how to apply"
-description: "5 open York Space Systems internships and co-ops in the US (Flight software and GNC; Software and IT; Avionics and electrical), updated daily."
+description: "5 open York Space Systems internships and co-ops in the US (Flight software and GNC; Mechanical, structures and thermal; Avionics and electrical), updated daily."
 ---
 
 # York Space Systems internships (2027)

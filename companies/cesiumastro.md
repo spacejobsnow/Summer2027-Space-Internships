@@ -1,6 +1,6 @@
 ---
 title: "CesiumAstro internships 2027: open roles, pay and how to apply"
-description: "6 open CesiumAstro internships and co-ops in the US (Avionics and electrical; Systems, integration and test; RF, communications and payloads), updated daily."
+description: "6 open CesiumAstro internships and co-ops in the US (Avionics and electrical; Supply chain and facilities; Systems, integration and test), updated daily."
 ---
 
 # CesiumAstro internships (2027)

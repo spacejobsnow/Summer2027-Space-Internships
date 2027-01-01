@@ -40,17 +40,17 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/l3harris
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/lawrence-livermore
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/oceaneering
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/firefly-aerospace
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-lab
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/national-air-and-space-museum
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-factory-augsburg
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocket-lab
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/planet
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/intuitive-machines
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/shield-ai
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ge-aerospace
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ati
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/mercury-systems
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spacex
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/trinzic
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ge-aerospace
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/varda
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/leonardo-drs
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/southwest-research-institute
@@ -67,7 +67,6 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/rocketdyne
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/impulse-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/apex
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/eutelsat
-https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/honeywell-aerospace
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/starfish-space
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/voyager
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/overview-energy
@@ -81,3 +80,4 @@ https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/ursa-major
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/spaceium
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/reflect-orbital
 https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/nominal
+https://spacejobsnow.github.io/Summer2027-Space-Internships/companies/honeywell-aerospace

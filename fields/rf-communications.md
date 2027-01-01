@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads internships at space companies (2027)"
-description: "30 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, Southwest Research Institute, NASA, RTX and more), updated daily."
+description: "31 open rf, communications and payloads internships and co-ops at space companies in the US (MIT Lincoln Laboratory, NASA, Southwest Research Institute, RTX and more), updated daily."
 ---
 
 # RF, communications and payloads internships at space companies (2027)
 
-**30 open in the United States at 14 companies, most at MIT Lincoln Laboratory, Southwest Research Institute, NASA, RTX, Inversion Space. Updated 1 Jan 2027.**
+**31 open in the United States at 14 companies, most at MIT Lincoln Laboratory, NASA, Southwest Research Institute, RTX, Intuitive Machines. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/rf-communications?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -31,6 +31,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern 2027, Tactical Satellite Communications (Group 06-64)](https://spacejobs.now/jobs/mit-lincoln-laboratory/summer-research-program-intern-2027-tactical-satellite-communications-group-06-64?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25–$43.50/hr | Summer 2027; freshmen and sophomores; housing | Dec 23 |
 | **MIT Lincoln Laboratory** | [Tactical Satellite Communications Co-Op, Spring 2027 (Group 06-64)](https://spacejobs.now/jobs/mit-lincoln-laboratory/tactical-satellite-communications-co-op-spring-2027-group-06-64?utm_source=github&utm_medium=internship-list) | Lexington, MA | $25.50–$43.50/hr | Spring 2027; freshmen and sophomores | Dec 23 |
 | **Planet** | [Intern, RF Engineer](https://spacejobs.now/jobs/planet/intern-rf-engineer?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $40–$60/hr |  | Dec 18 |
+| **NASA** | [Quantum Technologies Research (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/quantum-technologies-research-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 18 |
 | **NASA** | [Quantum Sensing of RF Signals (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/quantum-sensing-of-rf-signals-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 15 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=internship-list) | Charlottesville, VA | $17–$22/hr | housing | Dec 4 |
 | **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $42,000–$88,000/yr | Summer 2027 | Nov 30 |

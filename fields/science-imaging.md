@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data internships at space companies (2027)"
-description: "133 open science, imaging and earth data internships and co-ops at space companies in the US (NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum and more), updated daily."
+description: "134 open science, imaging and earth data internships and co-ops at space companies in the US (NASA, Lawrence Livermore National Laboratory, MIT Lincoln Laboratory, Smithsonian National Air and Space Museum and more), updated daily."
 ---
 
 # Science, imaging and Earth data internships at space companies (2027)
 
-**133 open in the United States at 40 companies, most at NASA, MIT Lincoln Laboratory, Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, Anduril. Updated 1 Jan 2027.**
+**134 open in the United States at 41 companies, most at NASA, Lawrence Livermore National Laboratory, MIT Lincoln Laboratory, Smithsonian National Air and Space Museum, Anduril. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/science-imaging?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Term and notes | Posted |
 |---|---|---|---|---|---|
+| **University of Alabama in Huntsville** | [Heliophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-alabama-in-huntsville/heliophysics-research-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Huntsville, AL | $7,000 for 10 weeks | Summer 2027 | Jan 1 |
 | **NASA** | [Data Viz: Mars Science and Engineering Capacity Project (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/data-viz-mars-science-and-engineering-capacity-project-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **NASA** | [Visualizing MEP Science Instrument Capabilities (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/visualizing-mep-science-instrument-capabilities-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Washington, DC | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Dec 28 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Student Analyst - Student Engineer - Computer Vision Software Student](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-student-analyst-student-engineer-computer-vision-software-student?utm_source=github&utm_medium=internship-list) | San Antonio, TX |  | graduate students | Dec 27 |

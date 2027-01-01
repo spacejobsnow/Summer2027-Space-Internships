@@ -1,11 +1,11 @@
 ---
 title: "RTX internships 2027: open roles, pay and how to apply"
-description: "33 open RTX internships and co-ops in the US (Systems, integration and test; Software and IT; Business and programs), updated daily."
+description: "32 open RTX internships and co-ops in the US (Systems, integration and test; Software and IT; Business and programs), updated daily."
 ---
 
 # RTX internships (2027)
 
-**33 open in the United States. Updated 1 Jan 2027.**
+**32 open in the United States. Updated 1 Jan 2027.**
 
 How RTX's internship program works, who may apply and when: [RTX internships on SpaceJobs.Now](https://spacejobs.now/employers/rtx/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -21,7 +21,6 @@ How RTX's internship program works, who may apply and when: [RTX internships on 
 | **RTX** | [Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)](https://spacejobs.now/jobs/rtx/advanced-technology-aiss-engineering-intern-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Tewksbury, MA | $37,000–$82,000/yr | Summer 2027; freshmen and sophomores | Dec 9 |
 | **RTX** | [Statistics & Data Analytics Intern - Summer 2027](https://spacejobs.now/jobs/rtx/statistics-data-analytics-intern-summer-2027?utm_source=github&utm_medium=internship-list) | East Hartford, CT | $37,000–$82,000/yr | Summer 2027 | Dec 6 |
 | **RTX** | [Next Gen Systems - Intern Summer 2027 - Onsite](https://spacejobs.now/jobs/rtx/next-gen-systems-intern-summer-2027-onsite?utm_source=github&utm_medium=internship-list) | Cedar Rapids, IA | $37,000–$82,000/yr | Summer 2027 | Dec 5 |
-| **RTX** | [MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)](https://spacejobs.now/jobs/rtx/mba-intern-collins-aerospace-strategy-business-development-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $95,500–$181,700/yr | Summer 2027 | Dec 4 |
 | **RTX** | [Engineering Intern Summer 2027 – Agile Software Development - Onsite](https://spacejobs.now/jobs/rtx/engineering-intern-summer-2027-agile-software-development-onsite?utm_source=github&utm_medium=internship-list) | East Hartford, CT | $37,000–$82,000/yr | Summer 2027 | Dec 2 |
 | **RTX** | [Spectrum Dominance Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/spectrum-dominance-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $42,000–$88,000/yr | Summer 2027 | Nov 30 |
 | **RTX** | [MBA Intern: Corporate Strategy & Development (Summer 2027)](https://spacejobs.now/jobs/rtx/mba-intern-corporate-strategy-development-summer-2027?utm_source=github&utm_medium=internship-list) | Arlington, VA | $95,500–$181,700/yr | Summer 2027 | Nov 23 |

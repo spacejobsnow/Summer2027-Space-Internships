@@ -1,6 +1,6 @@
 ---
 title: "Intuitive Machines internships 2027: open roles, pay and how to apply"
-description: "21 open Intuitive Machines internships and co-ops in the US (Mechanical, structures and thermal; Systems, integration and test; Launch and mission operations), updated daily."
+description: "21 open Intuitive Machines internships and co-ops in the US (Mechanical, structures and thermal; Launch and mission operations; Systems, integration and test), updated daily."
 ---
 
 # Intuitive Machines internships (2027)

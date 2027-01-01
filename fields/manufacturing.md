@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing internships at space companies (2027)"
-description: "61 open manufacturing internships and co-ops at space companies in the US (NASA, BAE Systems, MIT Lincoln Laboratory, ATI and more), updated daily."
+description: "58 open manufacturing internships and co-ops at space companies in the US (NASA, BAE Systems, MIT Lincoln Laboratory, ATI and more), updated daily."
 ---
 
 # Manufacturing internships at space companies (2027)
 
-**61 open in the United States at 23 companies, most at NASA, BAE Systems, MIT Lincoln Laboratory, ATI, L3Harris. Updated 1 Jan 2027.**
+**58 open in the United States at 22 companies, most at NASA, BAE Systems, MIT Lincoln Laboratory, ATI, L3Harris. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/manufacturing?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -44,9 +44,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA** | [Additive Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Cleveland, Ohio | $8,200–$9,900 for 10 weeks (typical) | Summer 2027 | Nov 23 |
 | **Intuitive Machines** | [Avionics Production/Project Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-production-project-engineer-intern?utm_source=github&utm_medium=internship-list) | Houston, TX |  |  | Nov 16 |
 | **Rocketdyne** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/project-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Redmond, WA | $27–$40/hr | Summer 2027; housing | Nov 12 |
-| **GE Aerospace** | [Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027](https://spacejobs.now/jobs/ge-aerospace/test-and-manufacturing-operations-intern-bohemia-ny-summer-2027?utm_source=github&utm_medium=internship-list) | Bohemia, NY | $24/hr | Summer 2027; housing | Nov 12 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | housing | Nov 6 |
-| **Honeywell Aerospace** | [High School Intern (AZ) - Assembly & Test Technician (US Persons)](https://spacejobs.now/jobs/honeywell-aerospace/high-school-intern-az-assembly-test-technician-us-persons?utm_source=github&utm_medium=internship-list) | Phoenix, AZ and 1 more | $18–$22/hr |  | Nov 6 |
 | **NASA** | [Advanced Optical Structure and Device Development (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/advanced-optical-structure-and-device-development-summer-2027-internship?utm_source=github&utm_medium=internship-list) | Hampton, Virginia | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 3 |
 | **NASA** | [Fabrication Technician & Operations Mentor for FIRST Robotics “The Pink Team” (Summer 2027 internship)](https://spacejobs.now/jobs/nasa/fabrication-technician-operations-mentor-for-first-robotics-the-pink-team-summer-2027?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 3 |
 | **NASA** | [KSC Makerspace Technician Intern (Summer 2027)](https://spacejobs.now/jobs/nasa/ksc-makerspace-technician-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Merritt Island, Florida | $8,200–$9,900 for 10 weeks (typical) | Summer 2027; freshmen and sophomores | Nov 3 |
@@ -71,6 +69,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Astranis** | [Propulsion Manufacturing Intern (Summer 2027)](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | San Francisco, CA | $29.00/hr | Summer 2027 | Sep 18 |
 | **Rocket Lab** | [Manufacturing Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Wallops Island, VA and 2 more | $25–$28/hr | Summer 2027; housing | Sep 17 |
 | **Mercury Systems** | [2027 Manufacturing Engineer Co-Op](https://spacejobs.now/jobs/mercury-systems/2027-manufacturing-engineer-co-op?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Sep 17 |
-| **Rocket Lab** | [Manufacturing Engineering Intern Spring 2027](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineering-intern-spring-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Spring 2027; housing | Sep 16 |
 | **Rocket Lab** | [Additive Manufacturing Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/additive-manufacturing-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Long Beach, CA | $28.00/hr | Summer 2027; housing | Sep 9 |
 | **Anduril** | [2027 Manufacturing Engineer Intern](https://spacejobs.now/jobs/anduril/2027-manufacturing-engineer-intern?utm_source=github&utm_medium=internship-list) | Atlanta, Georgia and 7 more | $30–$40/hr |  | Jun 11 |

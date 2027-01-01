@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Arizona (2027)"
-description: "24 open space internships and co-ops in Arizona (Honeywell Aerospace, Mercury Systems, Iridium, RTX and more), updated daily."
+description: "23 open space internships and co-ops in Arizona (Mercury Systems, Iridium, Honeywell Aerospace, RTX and more), updated daily."
 ---
 
 # Space and aerospace internships in Arizona (2027)
 
-**24 open at 9 companies, most at Honeywell Aerospace, Mercury Systems, Iridium, RTX, L3Harris. Updated 1 Jan 2027.**
+**23 open at 9 companies, most at Mercury Systems, Iridium, Honeywell Aerospace, RTX, L3Harris. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/arizona?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -24,7 +24,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **RTX** | [Electrical Engineering Electromagnetic Environmental Effects Intern (Summer 2027)](https://spacejobs.now/jobs/rtx/electrical-engineering-electromagnetic-environmental-effects-intern-summer-2027?utm_source=github&utm_medium=internship-list) | Tucson, AZ | $37,000–$82,000/yr | Summer 2027 | Nov 23 |
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Nov 12 |
 | **Viasat** | [Industrial Engineer Intern](https://spacejobs.now/jobs/viasat/industrial-engineer-intern?utm_source=github&utm_medium=internship-list) | Tempe, AZ and 1 more | $20.91–$56.97/hr | housing | Nov 6 |
-| **Honeywell Aerospace** | [High School Intern (AZ) - Assembly & Test Technician (US Persons)](https://spacejobs.now/jobs/honeywell-aerospace/high-school-intern-az-assembly-test-technician-us-persons?utm_source=github&utm_medium=internship-list) | Phoenix, AZ and 1 more | $18–$22/hr |  | Nov 6 |
 | **Mercury Systems** | [2027 Manufacturing Engineering Intern](https://spacejobs.now/jobs/mercury-systems/2027-manufacturing-engineering-intern?utm_source=github&utm_medium=internship-list) | Phoenix, AZ |  |  | Oct 5 |
 | **L3Harris** | [Intern, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
 | **L3Harris** | [Intern, Manufacturing Engineering (Tempe, AZ)](https://spacejobs.now/jobs/l3harris/intern-manufacturing-engineering-tempe-az?utm_source=github&utm_medium=internship-list) | Tempe, AZ |  |  | Sep 30 |
