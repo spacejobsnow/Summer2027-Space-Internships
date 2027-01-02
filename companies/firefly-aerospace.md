@@ -1,11 +1,11 @@
 ---
 title: "Firefly Aerospace internships 2027: open roles, pay and how to apply"
-description: "25 open Firefly Aerospace internships and co-ops in the US (Systems, integration and test; Manufacturing; Mechanical, structures and thermal), updated daily."
+description: "25 open Firefly Aerospace internships and co-ops in the US (Systems, integration and test; Mechanical, structures and thermal; Manufacturing), updated daily."
 ---
 
 # Firefly Aerospace internships (2027)
 
-**25 open in the United States. Updated 1 Jan 2027.**
+**25 open in the United States. Updated 2 Jan 2027.**
 
 How Firefly Aerospace's internship program works, who may apply and when: [Firefly Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/firefly-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

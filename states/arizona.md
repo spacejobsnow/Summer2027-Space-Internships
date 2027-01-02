@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Arizona (2027)"
-description: "23 open space internships and co-ops in Arizona (Mercury Systems, Iridium, Honeywell Aerospace, RTX and more), updated daily."
+description: "23 open space internships and co-ops in Arizona (Honeywell Aerospace, Mercury Systems, Iridium, RTX and more), updated daily."
 ---
 
 # Space and aerospace internships in Arizona (2027)
 
-**23 open at 9 companies, most at Mercury Systems, Iridium, Honeywell Aerospace, RTX, L3Harris. Updated 1 Jan 2027.**
+**23 open at 9 companies, most at Honeywell Aerospace, Mercury Systems, Iridium, RTX, Rocket Lab. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/arizona?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

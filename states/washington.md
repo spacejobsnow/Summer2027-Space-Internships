@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Washington (2027)"
-description: "34 open space internships and co-ops in Washington (Shield AI, Anduril, Starfish Space, Rocketdyne and more), updated daily."
+description: "34 open space internships and co-ops in Washington (Starfish Space, Shield AI, Anduril, Rocketdyne and more), updated daily."
 ---
 
 # Space and aerospace internships in Washington (2027)
 
-**34 open at 10 companies, most at Shield AI, Anduril, Starfish Space, Rocketdyne, Amazon Leo. Updated 1 Jan 2027.**
+**34 open at 10 companies, most at Starfish Space, Shield AI, Anduril, Rocketdyne, Amazon Leo. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/washington?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

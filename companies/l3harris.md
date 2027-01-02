@@ -5,7 +5,7 @@ description: "27 open L3Harris internships and co-ops in the US (Flight software
 
 # L3Harris internships (2027)
 
-**27 open in the United States. Updated 1 Jan 2027.**
+**27 open in the United States. Updated 2 Jan 2027.**
 
 How L3Harris's internship program works, who may apply and when: [L3Harris internships on SpaceJobs.Now](https://spacejobs.now/employers/l3harris/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

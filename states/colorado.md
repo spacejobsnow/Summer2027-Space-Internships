@@ -1,11 +1,11 @@
 ---
 title: "Space and aerospace internships in Colorado (2027)"
-description: "70 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro and more), updated daily."
+description: "70 open space internships and co-ops in Colorado (Lockheed Martin, Lunar Outpost, Anduril, Ursa Major and more), updated daily."
 ---
 
 # Space and aerospace internships in Colorado (2027)
 
-**70 open at 19 companies, most at Lockheed Martin, Lunar Outpost, Anduril, CesiumAstro, Ursa Major. Updated 1 Jan 2027.**
+**70 open at 19 companies, most at Lockheed Martin, Lunar Outpost, Anduril, Ursa Major, York Space Systems. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/colorado?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

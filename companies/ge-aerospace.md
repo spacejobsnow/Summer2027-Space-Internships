@@ -5,7 +5,7 @@ description: "11 open GE Aerospace internships and co-ops in the US (Quality and
 
 # GE Aerospace internships (2027)
 
-**11 open in the United States. Updated 1 Jan 2027.**
+**11 open in the United States. Updated 2 Jan 2027.**
 
 How GE Aerospace's internship program works, who may apply and when: [GE Aerospace internships on SpaceJobs.Now](https://spacejobs.now/employers/ge-aerospace/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

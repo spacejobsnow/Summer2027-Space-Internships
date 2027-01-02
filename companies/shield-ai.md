@@ -5,7 +5,7 @@ description: "17 open Shield AI internships and co-ops in the US (Systems, integ
 
 # Shield AI internships (2027)
 
-**17 open in the United States. Updated 1 Jan 2027.**
+**17 open in the United States. Updated 2 Jan 2027.**
 
 How Shield AI's internship program works, who may apply and when: [Shield AI internships on SpaceJobs.Now](https://spacejobs.now/employers/shield-ai/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

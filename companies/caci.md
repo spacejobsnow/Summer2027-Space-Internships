@@ -1,11 +1,11 @@
 ---
 title: "CACI internships 2027: open roles, pay and how to apply"
-description: "10 open CACI internships and co-ops in the US (Software and IT; Science, imaging and Earth data; Supply chain and facilities), updated daily."
+description: "10 open CACI internships and co-ops in the US (Software and IT; RF, communications and payloads; Science, imaging and Earth data), updated daily."
 ---
 
 # CACI internships (2027)
 
-**10 open in the United States. Updated 1 Jan 2027.**
+**10 open in the United States. Updated 2 Jan 2027.**
 
 How CACI's internship program works, who may apply and when: [CACI internships on SpaceJobs.Now](https://spacejobs.now/employers/caci/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

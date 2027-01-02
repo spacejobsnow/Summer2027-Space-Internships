@@ -2,7 +2,7 @@
 
 Every open internship and co-op at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships?utm_source=github&utm_medium=internship-list), a free job board for the space industry.
 
-**1209 open in the United States, 232 in Europe, Canada and Asia-Pacific, at 145 companies. 753 name Summer 2027 so far. Updated 1 Jan 2027.**
+**1209 open in the United States, 232 in Europe, Canada and Asia-Pacific, at 145 companies. 753 name Summer 2027 so far. Updated 2 Jan 2027.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown where the posting states it; NASA's postings state none, so its rows show the stipend its Space Grant programs publish, marked typical. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 

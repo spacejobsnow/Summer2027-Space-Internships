@@ -1,11 +1,11 @@
 ---
 title: "Redwire internships 2027: open roles, pay and how to apply"
-description: "5 open Redwire internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Manufacturing), updated daily."
+description: "5 open Redwire internships and co-ops in the US (Flight software and GNC; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # Redwire internships (2027)
 
-**5 open in the United States. Updated 1 Jan 2027.**
+**5 open in the United States. Updated 2 Jan 2027.**
 
 How Redwire's internship program works, who may apply and when: [Redwire internships on SpaceJobs.Now](https://spacejobs.now/employers/redwire/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

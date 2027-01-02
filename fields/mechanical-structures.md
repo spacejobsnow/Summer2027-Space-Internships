@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal internships at space companies (2027)"
-description: "141 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, General Atomics, Intuitive Machines, Southwest Research Institute and more), updated daily."
+description: "141 open mechanical, structures and thermal internships and co-ops at space companies in the US (NASA, General Atomics, Intuitive Machines, Firefly Aerospace and more), updated daily."
 ---
 
 # Mechanical, structures and thermal internships at space companies (2027)
 
-**141 open in the United States at 42 companies, most at NASA, General Atomics, Intuitive Machines, Southwest Research Institute, Oceaneering. Updated 1 Jan 2027.**
+**141 open in the United States at 42 companies, most at NASA, General Atomics, Intuitive Machines, Firefly Aerospace, Southwest Research Institute. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-internships/mechanical-structures?utm_source=github&utm_medium=internship-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "CesiumAstro internships 2027: open roles, pay and how to apply"
-description: "6 open CesiumAstro internships and co-ops in the US (Avionics and electrical; Supply chain and facilities; Systems, integration and test), updated daily."
+description: "6 open CesiumAstro internships and co-ops in the US (Avionics and electrical; Systems, integration and test; Mechanical, structures and thermal), updated daily."
 ---
 
 # CesiumAstro internships (2027)
 
-**6 open in the United States. Updated 1 Jan 2027.**
+**6 open in the United States. Updated 2 Jan 2027.**
 
 How CesiumAstro's internship program works, who may apply and when: [CesiumAstro internships on SpaceJobs.Now](https://spacejobs.now/employers/cesiumastro/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "RTX internships 2027: open roles, pay and how to apply"
-description: "32 open RTX internships and co-ops in the US (Systems, integration and test; Software and IT; Business and programs), updated daily."
+description: "32 open RTX internships and co-ops in the US (Systems, integration and test; Software and IT; Flight software and GNC), updated daily."
 ---
 
 # RTX internships (2027)
 
-**32 open in the United States. Updated 1 Jan 2027.**
+**32 open in the United States. Updated 2 Jan 2027.**
 
 How RTX's internship program works, who may apply and when: [RTX internships on SpaceJobs.Now](https://spacejobs.now/employers/rtx/internships?utm_source=github&utm_medium=internship-list). Each role below opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
